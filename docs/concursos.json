@@ -138,6 +138,32 @@
   "gazetteName": "Diário Oficial dos Municípios do Estado do Rio Grande do Sul"
  },
  {
+  "id": "c0aa01c088f7",
+  "title": "Prefeitura Municipal de Costa - Concurso Público nº 001/2026",
+  "deadline": "Inscrições: 14/12/2026 a 10/01/2027",
+  "state": "MS",
+  "salary": "",
+  "vacancies": "",
+  "description": "CEP: 79550-000 EDITAL DE ABERTURA O MUNICÍPIO DE COSTA RICA/MS, por intermédio da Comissão Especial de Fiscalização do Concurso Público, designada pela Portaria nº 16.419/2026, TORNA PÚBLICO que, no período de 14/12/2026 a 10/01/2027, estarão abertas as inscrições para o Concurso Público redigo pelo Edital n. 001/2026 de 27 de novembro de 2026, destinado à seleção de pessoal para o preenchimento de vagas e formação de cadastro de reserva para o cargo de Guarda Civil Municipal de Costa Rica/MS. As inscrições terão início às 9h do primeiro dia e término às 23h59 do último dia, observado o horário oficial de Brasília/DF. O Edital completo e seus respectivos anexos estarão disponíveis no placar oficial da Prefeitura Municipal de Costa Rica/MS, bem como nos endereços eletrônicos <www.inepbrasil.selecao.net.br> e <www.costarica.ms.gov.br/portal/editais/3>, sendo também publicados no Diário Ofici\n\nFonte: Diário Oficial de Costa Rica/MS, 27/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.inepbrasil.selecao.net.br",
+  "linkKind": "banca",
+  "kind": "concurso",
+  "source": "querido_diario",
+  "city": "Costa Rica",
+  "published": "2026-11-27",
+  "registrationStarts": "2026-12-14",
+  "registrationEnds": "2027-01-10",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/5003256/2026-11-27/5bcbf46c259428af20bc617b342da97f0724a51f.pdf",
+  "banca": "Seleção",
+  "roles": [
+   "Guarda Civil Municipal de Costa Rica/MS"
+  ],
+  "education": null,
+  "areas": [
+   "seguranca"
+  ]
+ },
+ {
   "id": "a007600a676a",
   "title": "Prefeitura Municipal de Piedade do Rio Grande - Processo Seletivo nº 004/2026",
   "deadline": "Inscrições: 27/01/2027 a 10/02/2027",
@@ -163,6 +189,59 @@
   "collector": "sigpub:amm-mg",
   "sphere": "municipal",
   "gazetteName": "Diário Oficial dos Municípios Mineiros"
+ },
+ {
+  "id": "a00036802933",
+  "title": "Município de Campo Mourão - Processo Seletivo nº 02/2026",
+  "deadline": "Inscrições: 01/12/2026 a 21/12/2026",
+  "state": "PR",
+  "salary": "",
+  "vacancies": "",
+  "description": "ão municipal aplicável. 4. DAS INSCRIÇÕES 4.1 As inscrições serão realizadas das 00h00min do dia 01/12/2026 até às 23h59min do dia 21/12/2026, segundo o horário oficial de Brasília. 4.1.1 Não haverá cobrança de taxa de inscrição. 4.2 As inscrições para o Processo Seletivo Simplificado do Município de Campo Mourão serão realizadas somente via internet, por meio do endereço eletrônico https://campomourao.atende.net/autoatendimento/servicos/inscricao-concurso-publico-e-processo-seletivo/ no período e horário estabelecidos no item 4.1. 4.2.1 Não serão aceitas inscrições efetuadas de forma diversa da estabelecida no item 4.2. 4.2.2 Para efetuar sua inscrição, o interessado deverá observar o seguinte: a) é de responsabilidade do candidato acessar o edital, ler, compreender e tomar ciência integral do mesmo; b) acessar o endereço eletrônico https://campomourao.atende.net/autoatendimento/servicos/inscri\n\nFonte: Diário Oficial de Campo Mourão/PR, 27/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://campomourao.atende.net/autoatendimento/servicos/inscricao-concurso-publico-e-processo-seletivo/",
+  "linkKind": "edital",
+  "kind": "processo_seletivo",
+  "source": "querido_diario",
+  "city": "Campo Mourão",
+  "published": "2026-11-27",
+  "registrationStarts": "2026-12-01",
+  "registrationEnds": "2026-12-21",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/4104303/2026-11-27/94e6ead18926fe1b22c247f64f18263a4bb521f2.pdf",
+  "banca": null,
+  "roles": null,
+  "education": [
+   "fundamental",
+   "medio",
+   "superior"
+  ],
+  "areas": null
+ },
+ {
+  "id": "571b1a1943ed",
+  "title": "Município de Petrolina - Processo Seletivo",
+  "deadline": "Inscrições: veja o edital",
+  "state": "PE",
+  "salary": "",
+  "vacancies": "",
+  "description": "o contrato rescindido por descumprimento de cláusulas contratuais ou infração disciplinar, desde que a ocorrência tenha sido devidamente apurada em sindicância. O prazo será contado da data da rescisão contratual. 4. DAS INSCRIÇÕES 4.1 As inscrições para o processo seletivo simplificado encontrar-se-ão abertas no período descrito no Calendário de Eventos (Anexo I), e terão os seguintes valores: a) Para as funções de Nível Superior: R$ 150,00 (cento e cinquenta reais). A ss in ad o po r 1 pe ss oa : R O S A N E D A C O S T A S A N T O S P ar a ve rif ic ar a v al id ad e da s as si na tu ra s, a ce ss e ht tp s: //p et ro lin a. 1d oc .c om .b r/ ve rif ic ac ao /B C D D -B 2B F -F F 0F -5 D 15 e in fo rm e o có di go B C D D -B 2B F -F F 0F -5 D 15 Edição 5.168 | Ano 16 27 de novembro de 2026 Página 19 Certificação Digital: YKY4CH\n\nFonte: Diário Oficial de Petrolina/PE, 27/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.facape.br/concursos",
+  "linkKind": "edital",
+  "kind": "processo_seletivo",
+  "source": "querido_diario",
+  "city": "Petrolina",
+  "published": "2026-11-27",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/2611101/2026-11-27/0b59678aebb1fbd0505b0c8e3eed264bf9ac6e11.pdf",
+  "banca": null,
+  "roles": null,
+  "education": [
+   "fundamental",
+   "medio",
+   "tecnico",
+   "superior"
+  ],
+  "areas": null
  },
  {
   "id": "4ff2e6166885",
@@ -2031,7 +2110,7 @@
   "salary": "Faixa salarial: R$ 2.150,12 - R$ 6.679,65",
   "vacancies": "",
   "description": "06 de novembro de 2026 KARINA LOCATELLI TAVARES DE DEUS Diretora do Departamento de Gestão e Desenvolvimento de Pessoas PREFEITURA MUNICIPAL DE CAMPINAS CONCURSO PÚBLICO - GUARDA MUNICIPAL EDITAL Nº 02/2026 A Prefeitura Municipal de Campinas torna pública a realização de Concurso Público para provimento de cargos públicos efetivos de Guarda Municipal - 3ª Classe, sob o regi- me estatutário, de acordo com o disposto neste Edital e seus Anexos, nas Leis Municipais nº 12.986/2007 e 14.810/2014; nas Leis Complementares Municipais nº 216/2019, 325/2021, 422/2023, 525/2025, 575/2026, 576/2026, 608/2026 bem como nos Decretos Municipais nº 16.779/2009, 19.452/2017, 24.498/2026 e 24.671/2026. SUMÁRIO I - Das Disposições Preliminares II - Do Cargo III - Dos Requisitos para Investidura no Cargo IV - Das Inscrições V - Da Isenção do Valor da Inscrição VI - Da Inscrição e Participação nas Listas de Pessoas Pretas ou Pardas\n\nFonte: Diário Oficial de Campinas/SP, 11/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.vunesp.com.br/PCAM2602",
+  "url": "https://indepac.selecao.net.br/",
   "linkKind": "banca",
   "kind": "concurso",
   "source": "querido_diario",
@@ -3816,60 +3895,6 @@
   ],
   "areas": [
    "administrativa"
-  ]
- },
- {
-  "id": "b702d9b87a23",
-  "title": "Município de Rio de Janeiro - Processo Seletivo nº 044/2026",
-  "deadline": "Inscrições: veja o edital",
-  "state": "RJ",
-  "salary": "",
-  "vacancies": "",
-  "description": "geiro (original e cópia). **EM CASO DE ALTERAÇÃO DE NOME, OS DOCUMENTOS APRESENTADOS DEVERÃO CONTER O NOME ATUALIZADO (CÓPIAS E ORIGINAIS) EMPRESA PÚBLICA DE SAÚDE DO RIO DE JANEIRO S/A - RIOSAÚDE COMUNICADO DE REABERTURA EXCEPCIONAL DO PERÍODO DE INSCRIÇÕES DO PROCESSO SELETIVO SIMPLIFICADO REGIDO PELO EDITAL CO-RSU Nº 044/2026 A EMPRESA PÚBLICA DE SAÚDE DO RIO DE JANEIRO S/A - RioSaúde, no uso de suas atribuições le- gais, comunica a reabertura excepcional do período de inscrições do Processo Seletivo Simplificado re- gido pelo Edital CO-RSU nº 044/2026, autorizado no Processo Administrativo nº SEI 006900.000149/2026-79 de 09/01/2026 e com a respectiva publicação no Diário Oficial do Município do Rio de Janeiro - D.O. RIO de 07/05/2026, destinado à contratação temporária de profissionais médicos para as unidades geridas pela Rio- Saúde, exclusivamente para as seguintes categorias: CATEGORIA CARGA HORÁRIA SEMA\n\nFonte: Diário Oficial de Rio de Janeiro/RJ, 14/10/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://data.queridodiario.ok.org.br/3304557/2026-11-11/9b3f82d4cd033f235ad3affd49c7b305068946e3.pdf",
-  "linkKind": "diario",
-  "kind": "processo_seletivo",
-  "source": "querido_diario",
-  "city": "Rio de Janeiro",
-  "published": "2026-10-14",
-  "registrationStarts": null,
-  "registrationEnds": null,
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/3304557/2026-10-14/40754d9b14fd56e8c6115dce5887892ff4b7b77c.pdf",
-  "banca": null,
-  "roles": null,
-  "education": null,
-  "areas": [
-   "saude"
-  ]
- },
- {
-  "id": "67c6505893af",
-  "title": "Município de Rio de Janeiro - Processo Seletivo",
-  "deadline": "Inscrições: veja o edital",
-  "state": "RJ",
-  "salary": "Salário: R$ 3.935,10",
-  "vacancies": "Vagas 103",
-  "description": "RO DE 2026 EDITAL DE PROCESSO SELETIVO SIMPLIFICADO DESTI- NADO À CONTRATAÇÃO DE PESSOAL POR TEMPO DETER- MINADO PARA A SECRETARIA MUNICIPAL DE EDUCAÇÃO 1. INTRODUÇÃO 1.1 O MUNICÍPIO DO RIO DE JANEIRO, por meio da SECRETARIA MUNICIPAL DE EDUCAÇÃO, torna pública a realização de Processo Seletivo Simplificado destinado à contratação de Professores por tempo determinado para atendimento de necessidade temporária de excepcional interesse público na área da Educação, com fun- damento no inciso III, do art. 2º, da Lei Municipal nº 8.666, de 08 de novembro de 2024, para as unidades esco- lares, na forma descrita, caracterizada e especificada neste Edital. Assinado Digitalmente por EMPRESA MUNICIPAL DE ARTES GRÁFICAS S/A - 68.697.333/0001-55 Data: Quarta-feira, 14 de Outubro de 2026 às 3:47:56 Código de Autenticação: a9739240 Diário Oficial do Município do Rio de Janeiro D.O.RIO Ano XL • No 144 • Rio de Janeiro Quarta-feira, 14 de O\n\nFonte: Diário Oficial de Rio de Janeiro/RJ, 14/10/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://data.queridodiario.ok.org.br/3304557/2026-10-14/40754d9b14fd56e8c6115dce5887892ff4b7b77c.pdf",
-  "linkKind": "diario",
-  "kind": "processo_seletivo",
-  "source": "querido_diario",
-  "city": "Rio de Janeiro",
-  "published": "2026-10-14",
-  "registrationStarts": null,
-  "registrationEnds": null,
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/3304557/2026-10-14/40754d9b14fd56e8c6115dce5887892ff4b7b77c.pdf",
-  "banca": null,
-  "roles": [
-   "Professor",
-   "Em Conformidade com o Disposto No Inciso III",
-   "Do Art"
-  ],
-  "education": [
-   "fundamental"
-  ],
-  "areas": [
-   "educacao"
   ]
  },
  {
