@@ -1,5 +1,31 @@
 [
  {
+  "id": "c0aa01c088f7",
+  "source": "querido_diario",
+  "territoryId": "5003256",
+  "city": "Costa Rica",
+  "state": "MS",
+  "organization": "Prefeitura Municipal de Costa",
+  "orgType": "prefeitura",
+  "kind": "concurso",
+  "number": "1/2026",
+  "title": "Prefeitura Municipal de Costa - Concurso Público nº 001/2026",
+  "published": "2026-11-27"
+ },
+ {
+  "id": "a00036802933",
+  "source": "querido_diario",
+  "territoryId": "4104303",
+  "city": "Campo Mourão",
+  "state": "PR",
+  "organization": "Município de Campo Mourão",
+  "orgType": "prefeitura",
+  "kind": "processo_seletivo",
+  "number": "2/2026",
+  "title": "Município de Campo Mourão - Processo Seletivo nº 02/2026",
+  "published": "2026-11-27"
+ },
+ {
   "id": "0cfa370f7a78",
   "source": "querido_diario",
   "territoryId": "3528007",

@@ -1,5 +1,19 @@
 [
  {
+  "id": "upd-2af729bd6f6b",
+  "examId": "def2d08ca416",
+  "type": "homologacao",
+  "title": "Concurso homologado",
+  "organization": "Prefeitura Municipal de Candeias",
+  "edital": "Processo Seletivo nº 001/2026",
+  "state": "MG",
+  "city": "Candeias",
+  "published": "2026-11-26",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3112000/2026-11-26/ec30f6d2dd0d70a1a7038f3f23c220a48974221d.pdf",
+  "excerpt": "__________________________________________________________________________________________ Avenida 17 de Dezembro, 240, Centro – CEP 37.280-000 – CANDEIAS/MG Telefone: (35) 3475-0119 DECRETO N.º 4451, DE 26 DE NOVEMBRO DE 2026. Homologa o resultado final do Processo Seletivo Simplificado nº 001/2026 realizado pela Secretaria Municipal de Desenvolvimento Social. O PREFEITO MUNICIPAL DE CANDEIAS/MG, no uso de suas atribuições legais que lhe confere a Lei Orgânica Municipal e, considerando os termo",
+  "source": "querido_diario"
+ },
+ {
   "id": "upd-83d1b93d3021",
   "examId": "9d52a5bd95ac",
   "type": "resultado",
