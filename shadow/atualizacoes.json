@@ -1,5 +1,19 @@
 [
  {
+  "id": "upd-8fb7271bf085",
+  "examId": "56f6c3154a16",
+  "type": "resultado",
+  "title": "Resultado publicado",
+  "organization": "Município de Pindorama",
+  "edital": "Processo Seletivo nº 002/2026",
+  "state": "SP",
+  "city": "Pindorama",
+  "published": "2026-12-03",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3538105/2026-12-03/4cfb2ec9f0a714c2a802bcb86599975a5442355e.pdf",
+  "excerpt": "Quinta-feira, 03 de Dezembro de 2026 Edição Nº 1166 Página 1 Poder Executivo Quinta-feira, 03 de Dezembro de 2026 Edição Nº 1166 Página 2 PROCESSO SELETIVO Nº 002/2026 – PREFEITURA MUNICIPAL DE PINDORAMA (SP) EDITAL DO RESULTADO PRELIMINAR RETIFICADO APÓS PRAZO DE RECURSOS GERALDO FELIPPE JÚNIOR, Prefeito do município de Pindorama, Estado de São Paulo, no uso das suas atribuições que lhe são conferidas por lei, TORNA PÚBLICO o presente Edital para divulgar o que segue: 1. O Resultado Preliminar ",
+  "source": "querido_diario"
+ },
+ {
   "id": "upd-e0311c765f9d",
   "examId": "a266eabedcac",
   "type": "convocacao",
