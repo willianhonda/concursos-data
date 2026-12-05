@@ -1,5 +1,25 @@
 [
  {
+  "id": "7b2610969797",
+  "title": "Prefeitura de Confins - Processo Seletivo nº 03/2026",
+  "deadline": "Inscrições: 12/11/2026 a 07/12/2026",
+  "state": "MG",
+  "salary": "",
+  "vacancies": "Vagas 171",
+  "description": "Prefeitura de Confins: processo seletivo nº 03/2026 com inscrições abertas, organizado por IBGP. Cargos, requisitos e valores no edital.\n\nFonte: IBGP Concursos, 05/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.ibgpconcursos.com.br/",
+  "linkKind": "banca",
+  "kind": "processo_seletivo",
+  "source": "banca",
+  "city": "Confins",
+  "published": "2026-12-05",
+  "registrationStarts": "2026-11-12",
+  "registrationEnds": "2026-12-07",
+  "banca": "IBGP",
+  "sphere": "municipal",
+  "collector": "ibgp"
+ },
+ {
   "id": "fb12d357146c",
   "title": "Prefeitura de Antônio Prado de Minas - Concurso Público nº 01/2026",
   "deadline": "Inscrições: 03/11/2026 a 30/12/2026",
@@ -126,6 +146,38 @@
   "gazetteName": "Diário Oficial dos Municípios Mineiros"
  },
  {
+  "id": "c63f871dcb22",
+  "title": "Município de Cachoeira do Sul - Processo Seletivo nº 23/2026",
+  "deadline": "Inscrições: 07/12/2026 a 16/12/2026",
+  "state": "RS",
+  "salary": "Faixa salarial: R$ 1.621,00 - R$ 1.684,95",
+  "vacancies": "",
+  "description": "CONTRATAÇÃO EMERGENCIAL DE EDUCADORES- CUIDADORES E AJUDANTES DE EDUCADOR CUIDADOR PARA SECRETARIA MUNICIPAL DO DESENVOLVIMENTO SOCIAL O Sr. Leandro Tittelmaier Balardin, Prefeito Municipal de Cachoeira do Sul, no uso das suas atribuições legais, torna público que estarão abertas, a contar da data de publicação do Edital de Abertura, as inscrições para realização de Processo Seletivo Público destinado ao provimento de emprego público temporário e formação de Cadastro Reserva (CR), o qual reger-se-á pela Lei Orgânica do Município, o Estatuto dos Servidores Municipais e demais legislações vigentes pertinentes ao quadro de empregos referidos neste Processo Seletivo, certame que observará o disposto na na Lei Municipal nº 5.265, de 13 de Novembro de 2026 e demais regramentos pertinentes, além do estatuído nesse Edital de Abertura. 1.DAS DISPOSIÇÕES PRELIMINARES O processo seletivo será regido por este edital e se destina à contratação de 06 (seis) Educadores Cuidadores e 08 (oito) Ajudantes de Educador Cuidador, para\n\nFonte: Diário Oficial de Cachoeira do Sul/RS, 04/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://data.queridodiario.ok.org.br/4303004/2026-12-04/6e3da86cdaa991d8dedd995c2e08cecd29958fd6.pdf",
+  "linkKind": "diario",
+  "kind": "processo_seletivo",
+  "source": "querido_diario",
+  "city": "Cachoeira do Sul",
+  "published": "2026-12-04",
+  "registrationStarts": "2026-12-07",
+  "registrationEnds": "2026-12-16",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/4303004/2026-12-04/6e3da86cdaa991d8dedd995c2e08cecd29958fd6.pdf",
+  "banca": null,
+  "roles": [
+   "Educador Cuidador: Ficha de",
+   "Ajudante de Educador Cuidador: Ficha de"
+  ],
+  "education": [
+   "fundamental",
+   "medio",
+   "superior"
+  ],
+  "areas": [
+   "educacao",
+   "assistencia_social"
+  ]
+ },
+ {
   "id": "c4d45c22a2a7",
   "title": "Universidade Federal do Delta do Parnaíba - Concurso Público (Edital nº 29/2026)",
   "deadline": "Inscrições: 07/12/2026 a 06/01/2027",
@@ -157,6 +209,36 @@
   ],
   "areas": [
    "educacao"
+  ]
+ },
+ {
+  "id": "c2b03dec6309",
+  "title": "Prefeitura do Município de Pinhais - Concurso Público nº 002/2026",
+  "deadline": "Inscrições: veja o edital",
+  "state": "PR",
+  "salary": "Faixa salarial: R$ 2.916,87 - R$ 9.862,30",
+  "vacancies": "",
+  "description": "rso Público do Município de Pinhais, Estado do Paraná, no uso de suas atribuições legais, mediante as condições estipuladas neste Edital, em conformidade com a Constituição Federal e com as demais normas infraconstitucionais atinentes à matéria, TORNA PÚBLICA a realização do Concurso Público n.º 002/2026, sob o regime estatutário, visando a formação de cadastro de reserva e o provimento de vagas do quadro de servidores efetivos da Administração Pública Municipal. 1. DAS DISPOSIÇÕES PRELIMINARES 1.1 O Concurso Público a que se refere o presente Edital será executado pela Fundação FAFIPA – Campus de Paranavaí, CNPJ: 05.566.804/0001-76, com sede administrativa na Av. Paraná, 794 A - Esquina com Rua Guaporé, 1° Andar - Centro CEP: 87.705-190, Paranavaí – PR, endereço eletrônico www.fundacaofafipa.org.br e correio eletrônico candidato@fundacaofafipa.org.br. 1.2 A seleção visa o preenchimento de vagas e a formaçã\n\nFonte: Diário Oficial de Pinhais/PR, 04/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "http://www.fundacaofafipa.org.br/concursoHYPERLINK%20%22http",
+  "linkKind": "edital",
+  "kind": "concurso",
+  "source": "querido_diario",
+  "city": "Pinhais",
+  "published": "2026-12-04",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/4119152/2026-12-04/6c330b31c36f40b610c983e646550b0f29cea2e5.pdf",
+  "banca": "Fundação Fafipa",
+  "roles": null,
+  "education": [
+   "medio",
+   "tecnico",
+   "superior"
+  ],
+  "areas": [
+   "saude",
+   "educacao",
+   "assistencia_social"
   ]
  },
  {
@@ -215,6 +297,35 @@
   ]
  },
  {
+  "id": "aecf7ad11df9",
+  "title": "Prefeitura Municipal de Mogi Guaçu - Concurso Público nº 1/2026 (retificação)",
+  "deadline": "Inscrições: 03/12/2026 a 15/12/2026",
+  "state": "SP",
+  "salary": "",
+  "vacancies": "",
+  "description": "AÇÃO N° 1 1 A PREFEITURA MUNICIPAL DE MOGI GUAÇU, Estado de São Paulo, por meio da Comissão Permanente e Organizadora de Concursos Públicos e Processos Seletivos, no uso de suas atribuições legais e com fundamento no item 13.2 do Edital de Abertura de Inscrições, TORNA PÚBLICA a RETIFICAÇÃO do Edital de Abertura de Inscrições do Concurso Público nº 1/2026, publicado em 14 de novembro de 2026, nos termos a seguir. CONSIDERANDO o Ofício nº 6.375/2026 – UGI Mogi Guaçu, de 25 de novembro de 2026, por meio do qual o Conselho Regional de Engenharia e Agronomia do Estado de São Paulo (CREA-SP) requereu a adequação da remuneração inicial prevista para o emprego público de Engenheiro de Segurança do Trabalho ao salário-mínimo profissional estabelecido pela Lei Federal nº 4.950-A, de 22 de abril de 1966, e pelo art. 82 da Lei Federal nº 5.194, de 24 de dezembro de 1966; CONSIDERANDO que o vencimento básico do referido emprego é fixado em lei municipal, não sendo possível sua alt\n\nFonte: Diário Oficial de Mogi Guaçu/SP, 04/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.publiconsult.com.br",
+  "linkKind": "banca",
+  "kind": "concurso",
+  "source": "querido_diario",
+  "city": "Mogi Guaçu",
+  "published": "2026-12-04",
+  "registrationStarts": "2026-12-03",
+  "registrationEnds": "2026-12-15",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3530706/2026-12-04/8e6ff43c754da01609c3a8e4d8b5461a3bec8c31.pdf",
+  "banca": "Publiconsult",
+  "roles": [
+   "Engenheiro de Segurança do Trabalho (código 4)",
+   "Ficam Suprimidas Todas As Referências a Ele No",
+   "Engenheiro de Segurança do Trabalho)\"",
+   "Engenheiro de Segurança do Trabalho"
+  ],
+  "education": null,
+  "areas": [
+   "engenharia"
+  ]
+ },
+ {
   "id": "9d2f88a5f022",
   "title": "Município de Porto Mauá - Processo Seletivo nº 13/2026",
   "deadline": "Inscrições: veja o edital",
@@ -269,6 +380,42 @@
    "superior"
   ],
   "areas": null
+ },
+ {
+  "id": "9561ec44c2c2",
+  "title": "Prefeitura do Município de Pinhais - Concurso Público nº 003/2026",
+  "deadline": "Inscrições: veja o edital",
+  "state": "PR",
+  "salary": "Faixa salarial: R$ 2.052,98 - R$ 6.285,82",
+  "vacancies": "",
+  "description": "rso Público do Município de Pinhais, Estado do Paraná, no uso de suas atribuições legais, mediante as condições estipuladas neste Edital, em conformidade com a Constituição Federal e com as demais normas infraconstitucionais atinentes à matéria, TORNA PÚBLICA a realização do Concurso Público n.º 003/2026, sob o regime estatutário, visando a formação de cadastro de reserva e o provimento de vagas do quadro de servidores efetivos da Administração Pública Municipal. 1. DAS DISPOSIÇÕES PRELIMINARES 1.1 O Concurso Público a que se refere o presente Edital será executado pela Fundação FAFIPA – Campus de Paranavaí, CNPJ: 05.566.804/0001-76, com sede administrativa na Av. Paraná, 794 A - Esquina com Rua Guaporé, 1° Andar - Centro CEP: 87.705-190, Paranavaí – PR, endereço eletrônico www.fundacaofafipa.org.br e correio eletrônico candidato@fundacaofafipa.org.br. 1.2 A seleção visa o preenchimento de vagas e a formaçã\n\nFonte: Diário Oficial de Pinhais/PR, 04/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "http://www.fundacaofafipa.org.br/concurso",
+  "linkKind": "edital",
+  "kind": "concurso",
+  "source": "querido_diario",
+  "city": "Pinhais",
+  "published": "2026-12-04",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/4119152/2026-12-04/6c330b31c36f40b610c983e646550b0f29cea2e5.pdf",
+  "banca": "Fundação Fafipa",
+  "roles": [
+   "Procurador",
+   "Assistente Administrativo e Auxiliar Operacional",
+   "Pedagogo e Pedagogo da Educação Especial",
+   "Auxiliar Operacional e Cuidador I"
+  ],
+  "education": [
+   "fundamental",
+   "medio",
+   "superior"
+  ],
+  "areas": [
+   "educacao",
+   "juridica",
+   "administrativa",
+   "assistencia_social"
+  ]
  },
  {
   "id": "8df91060fbfb",
@@ -428,6 +575,37 @@
   "gazetteName": "Diário Oficial dos Municípios Mineiros"
  },
  {
+  "id": "2fcd10ace295",
+  "title": "Município de Ourinhos - Concurso Público",
+  "deadline": "Inscrições: veja o edital",
+  "state": "SP",
+  "salary": "",
+  "vacancies": "",
+  "description": "na classe a que pertence. 1. CARGO DE Agente Comunitário de Saúde - ESF 2. Requisitos para provimento: • Instrução - Ensino Médio Completo. Residência na área de abrangência da Unidade de Saúde a que estiver vinculada à equipe, desde a data da publicação do Edital do Concurso Público. Conclusão, com aproveitamento, do curso de formação inicial, com carga horária mínima de quarenta horas. Parágrafo único. Na hipótese de inexistência de candidato inscrito que atenda ao requisito de escolaridade previsto neste item, poderá ser admitida a contratação de candidato com ensino fundamental, que deverá comprovar a conclusão do ensino médio no prazo máximo de 3 (três) anos. 3. Recrutamento: • Externo: no mercado de trabalho, mediante concurso público. 4. Perspectivas de desenvolvimento funcional: • Progressão: para o padrão de vencimentos imediatamente superior no cargo a que pertence. 5. Atribuições típicas\n\nFonte: Diário Oficial de Ourinhos/SP, 04/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://data.queridodiario.ok.org.br/3534708/2026-12-04/cae8c42558b2e63782958d538b09776db56f1f89.pdf",
+  "linkKind": "diario",
+  "kind": "concurso",
+  "source": "querido_diario",
+  "city": "Ourinhos",
+  "published": "2026-12-04",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3534708/2026-12-04/cae8c42558b2e63782958d538b09776db56f1f89.pdf",
+  "banca": null,
+  "roles": [
+   "Agente Comunitário de Saúde - ESF 2",
+   "Agente de Combate ÀS Endemias - Esf: 2"
+  ],
+  "education": [
+   "fundamental",
+   "medio",
+   "tecnico"
+  ],
+  "areas": [
+   "saude"
+  ]
+ },
+ {
   "id": "28935c2c4f85",
   "title": "Estado de Minas Gerais - Processo Seletivo (Edital nº 14/2026)",
   "deadline": "Inscrições: veja o edital",
@@ -448,6 +626,34 @@
   "roles": null,
   "education": null,
   "areas": null
+ },
+ {
+  "id": "0d9cd0c81042",
+  "title": "Prefeitura Municipal de Charqueada - Concurso Público nº 004/2026",
+  "deadline": "Inscrições: 04/12/2026 a 20/12/2026",
+  "state": "SP",
+  "salary": "Faixa salarial: R$ 2.500,00 - R$ 9.000,00",
+  "vacancies": "",
+  "description": "/ Processo Seletivo PREFEITURA DO MUNICÍPIO DE CHARQUEADA ESTADO DE SÃO PAULO 1 EDITAL DE ABERTURA CONCURSO PÚBLICO Nº 004/2026 A Prefeitura Municipal de Charqueada, Estado de São Paulo, torna público que realizará, na forma prevista no artigo 37 da Constituição Federal, a abertura de inscrições ao CONCURSO PÚBLICO DE PROVAS para o preenchimento de vagas dos empregos abaixo especificados providos pelo Regime Celetista. O Concurso Público será regido pelas instruções especiais constantes do presente instrumento elaborado em conformidade com os ditames da Legislação Federal e Municipal, vigentes e pertinentes. CAPÍTULO 1 - DAS DISPOSIÇÕES PRELIMINARES 1.1- A organização, aplicação e correção do Concurso Público serão de responsabilidade da CONSESP – Concursos, Residências Médicas, Avaliações e Pesquisas Ltda. 1.2- É de responsabilidade exclusiva do candidato acompanhar as publicações de TODOS os atos, editais, resultados, convocações\n\nFonte: Diário Oficial de Charqueada/SP, 04/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.consesp.com.br",
+  "linkKind": "banca",
+  "kind": "concurso",
+  "source": "querido_diario",
+  "city": "Charqueada",
+  "published": "2026-12-04",
+  "registrationStarts": "2026-12-04",
+  "registrationEnds": "2026-12-20",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3511706/2026-12-04/ffe2da2ed122a5500dd2f5879731a9a857c67392.pdf",
+  "banca": "Consesp",
+  "roles": null,
+  "education": [
+   "medio"
+  ],
+  "areas": [
+   "saude",
+   "educacao",
+   "assistencia_social"
+  ]
  },
  {
   "id": "d9638df89390",
@@ -654,19 +860,19 @@
  {
   "id": "88d29ce44500",
   "title": "Prefeitura Municipal de União Paulista - Concurso Público nº 01/2026",
-  "deadline": "Inscrições: veja o edital",
+  "deadline": "Inscrições: 05/12/2026 a 10/12/2026",
   "state": "SP",
   "salary": "",
   "vacancies": "",
   "description": "1 Concurso Público nº. 01/2026 Município de União Paulista A PREFEITURA MUNICIPAL DE UNIÃO PAULISTA, devidamente inscrita no CNPJ n°. 45.726.445/0001-91, com sede na Rua 21 de Março, n°. 881, Centro, na cidade de União Paulista/SP, TORNA PÚBLICO que na data do DIA 05 DE DEZEMBRO DE 2026, ocorrerá a Abertura das Inscrições do Concurso Público para os cargos de Motorista, Agente de Combate às Endemias, Professor de Educação Infantil, Psicólogo e Médico Clinico Geral. O Edital Poderá ser acessado através dos links abaixo, que especifica: https://portal.fenix.selecao.site/ Prefeitura Municipal - Editais As inscrições estarão abertas do dia 05 ao dia 28 deste mês, e poderão ser realizadas diretamente no site da empresa Fenix (https://portal.fenix.selecao.site/). União Paulista/SP, 03 de dezembro de 2026 Kendrea Alves Papile Cavatão Prefeita Municipal Quinta-feira, 03 de Dezembro de 2026 Edição Nº 405 Página 1 Poder ExecutivoDiversos\n\nFonte: Diário Oficial de União Paulista/SP, 03/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://data.queridodiario.ok.org.br/3555703/2026-12-03/1d509100054d08a10c09f375e3dba3aa3cb6757e.pdf",
-  "linkKind": "diario",
+  "url": "https://portal.fenix.selecao.site/",
+  "linkKind": "orgao",
   "kind": "concurso",
   "source": "querido_diario",
   "city": "União Paulista",
   "published": "2026-12-03",
-  "registrationStarts": null,
-  "registrationEnds": null,
+  "registrationStarts": "2026-12-05",
+  "registrationEnds": "2026-12-10",
   "gazetteUrl": "https://data.queridodiario.ok.org.br/3555703/2026-12-03/1d509100054d08a10c09f375e3dba3aa3cb6757e.pdf",
   "banca": null,
   "roles": [
@@ -676,7 +882,11 @@
    "Psicólogo",
    "Médico Clinico Geral"
   ],
-  "education": null,
+  "education": [
+   "fundamental",
+   "medio",
+   "superior"
+  ],
   "areas": [
    "saude",
    "educacao",
@@ -1775,34 +1985,6 @@
   ]
  },
  {
-  "id": "5b67c6a94d8e",
-  "title": "Prefeitura Municipal de Ourinhos - Concurso Público nº 02/2026",
-  "deadline": "Inscrições: 30/11/2026 a 04/12/2026",
-  "state": "SP",
-  "salary": "Faixa salarial: R$ 2.155,21 - R$ 2.370,41",
-  "vacancies": "Vagas 1",
-  "description": "EDITAL CONCURSO PÚBLICO Nº 02/2026 ABERTURA DE INSCRIÇÕES A Prefeitura Municipal de Ourinhos, Estado de São Paulo, por seu Prefeito, que a este subscreve, FAZ SABER que se encontram abertas as inscrições para o Concurso Público de Provas e Títulos, aos cargos/empregos de: PROFESSOR SUBSTITUTO I, PROFESSOR SUBSTITUTO II - ARTE, PROFESSOR SUBSTITUTO II - CIÊNCIAS, PROFESSOR SUBSTITUTO II - EDUCAÇÃO FÍSICA, PROFESSOR SUBSTITUTO II - GEOGRAFIA, PROFESSOR SUBSTITUTO II - HISTÓRIA, PROFESSOR SUBSTITUTO II - INFORMÁTICA, PROFESSOR SUBSTITUTO II - INGLÊS, PROFESSOR SUBSTITUTO II - LÍNGUA PORTUGUESA e PROFESSOR SUBSTITUTO II - MATEMÁTICA nos termos da Lei Complementar Nº 911 de outubro de 2015 e alterações e das disposições contidas neste Edital. 1. CARGO/EMPREGO - VAGAS - ESCOLARIDADE/REQUISITO - TIPO DE PROVA - CARGA HORÁRIA -\n\nFonte: Diário Oficial de Ourinhos/SP, 30/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.omconcursos.com.br",
-  "linkKind": "banca",
-  "kind": "concurso",
-  "source": "querido_diario",
-  "city": "Ourinhos",
-  "published": "2026-11-30",
-  "registrationStarts": "2026-11-30",
-  "registrationEnds": "2026-12-04",
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/3534708/2026-11-30/bf70b1a93149be5c7f0e1ac26ea036bb85d26c26.pdf",
-  "banca": null,
-  "roles": null,
-  "education": [
-   "medio",
-   "superior"
-  ],
-  "areas": [
-   "educacao",
-   "ti"
-  ]
- },
- {
   "id": "534e0ca32673",
   "title": "Município de Vera Cruz - Concurso Público nº 02/2026",
   "deadline": "Inscrições: 01/12/2026 a 03/01/2027",
@@ -1997,33 +2179,6 @@
   "gazetteName": "Diário Oficial dos Municípios do Estado do Rio Grande do Sul"
  },
  {
-  "id": "cedc37b535e8",
-  "title": "Município de Erechim - Processo Seletivo nº 320/2026",
-  "deadline": "Inscrições: 02/12/2026 a 04/12/2026",
-  "state": "RS",
-  "salary": "",
-  "vacancies": "",
-  "description": "SIMPLIFICADO Nº 320/2026 EDITAL 001/2026 A Secretária Municipal de Administração de Erechim, Estado do Rio Grande do Sul, no uso de suas atribuições previstas no Decreto nº 5111/2021, torna público, para conhecimento de todos os interessados que estão abertas as inscrições para Contratação por Tempo Determinado , através de processo seletivo simplificado, conforme Lei Municipal nº 7.905/2026, como segue: - ATÉ 02 (DOIS) MECÂNICOS – MECÂNICA PESADA 40H; O Edital com todas as informações necessárias, encontra-se publicado no site: https://www.pmerechim.rs.gov.br//concursos/97/processos-seletivos-e-contratos-temporarios---2026. As inscrições serão realizadas nos dias 02/12/2026 a 04/12/2026, na Secretaria Municipal de Obras Públicas, Habitação e Segurança Pública, Setor de RH, Rua Machado de Assis, nº 196 – Bairro José Bonifácio – Erechim – RS, conforme Item 1 do presente Edital. Erechim, 26 de Novembro de 2\n\nFonte: Diário Oficial dos Municípios do Estado do Rio Grande do Sul, 27/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.pmerechim.rs.gov.br//concursos/97/processos-seletivos-e-contratos-temporarios---2026",
-  "linkKind": "edital",
-  "kind": "processo_seletivo",
-  "source": "diario_municipal",
-  "city": "Erechim",
-  "published": "2026-11-27",
-  "registrationStarts": "2026-12-02",
-  "registrationEnds": "2026-12-04",
-  "gazetteUrl": "https://www.diariomunicipal.com.br/famurs/materia/86555F7C",
-  "banca": null,
-  "roles": null,
-  "education": null,
-  "areas": [
-   "operacional"
-  ],
-  "collector": "sigpub:famurs",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios do Estado do Rio Grande do Sul"
- },
- {
   "id": "c0aa01c088f7",
   "title": "Prefeitura Municipal de Costa - Concurso Público nº 001/2026",
   "deadline": "Inscrições: 14/12/2026 a 10/01/2027",
@@ -2031,7 +2186,7 @@
   "salary": "",
   "vacancies": "",
   "description": "CEP: 79550-000 EDITAL DE ABERTURA O MUNICÍPIO DE COSTA RICA/MS, por intermédio da Comissão Especial de Fiscalização do Concurso Público, designada pela Portaria nº 16.419/2026, TORNA PÚBLICO que, no período de 14/12/2026 a 10/01/2027, estarão abertas as inscrições para o Concurso Público redigo pelo Edital n. 001/2026 de 27 de novembro de 2026, destinado à seleção de pessoal para o preenchimento de vagas e formação de cadastro de reserva para o cargo de Guarda Civil Municipal de Costa Rica/MS. As inscrições terão início às 9h do primeiro dia e término às 23h59 do último dia, observado o horário oficial de Brasília/DF. O Edital completo e seus respectivos anexos estarão disponíveis no placar oficial da Prefeitura Municipal de Costa Rica/MS, bem como nos endereços eletrônicos <www.inepbrasil.selecao.net.br> e <www.costarica.ms.gov.br/portal/editais/3>, sendo também publicados no Diário Ofici\n\nFonte: Diário Oficial de Costa Rica/MS, 27/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.inepbrasil.selecao.net.br",
+  "url": "https://inepbrasil.selecao.net.br",
   "linkKind": "banca",
   "kind": "concurso",
   "source": "querido_diario",
@@ -2044,7 +2199,10 @@
   "roles": [
    "Guarda Civil Municipal de Costa Rica/MS"
   ],
-  "education": null,
+  "education": [
+   "medio",
+   "tecnico"
+  ],
   "areas": [
    "seguranca"
   ]
@@ -2476,39 +2634,6 @@
   ]
  },
  {
-  "id": "4df78cd06d1f",
-  "title": "Prefeitura Municipal de Cerro Azul - Processo Seletivo nº 007/2026",
-  "deadline": "Inscrições: 26/11/2026 a 04/12/2026",
-  "state": "PR",
-  "salary": "Salário: R$ 5.210,92",
-  "vacancies": "Vagas 1",
-  "description": "ADO PARA CONTRATAÇÃO DE ASSISTENTE SOCIAL POR TEMPO DETERMINADO. Abertura de Processo Seletivo Simplificado para Contratação de Assistente Social por tempo determinado. Edital de Abertura nº 001/2026 O MUNICÍPIO DE CERRO AZUL, ESTADO DO PARANÁ, torna pública a realização do Processo Seletivo Simplificado, para contratação de profissionais por tempo determinado, observando o disposto na Lei Municipal nº 003/2002 e Lei Complementar nº 001/2025. O Edital de Abertura do Processo Seletivo Simplificado e os demais atos relacionados serão publicados no Diário Oficial dos Municípios do Estado do Paraná - AMP e Site Oficial da Prefeitura Municipal de Cerro Azul, por meio da Comissão Organizadora instituída pela Portaria Nº 1378, de 06 de Novembro de 2026, TORNA PÚBLICA a realização do Processo Seletivo Simplificado nº 007/2026, destinado a selecionar candidatos para o cargo de ASSISTENTE SOCIAL para atender a necessidade temporária de ex\n\nFonte: Diário Oficial dos Municípios do Paraná, 26/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.cerroazul.pr.gov.br",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "diario_municipal",
-  "city": "Cerro Azul",
-  "published": "2026-11-26",
-  "registrationStarts": "2026-11-26",
-  "registrationEnds": "2026-12-04",
-  "gazetteUrl": "https://www.diariomunicipal.com.br/amp/materia/409B82C5",
-  "banca": null,
-  "roles": [
-   "Assistente Social",
-   "Opção do Candidato",
-   "Comprovada"
-  ],
-  "education": [
-   "superior"
-  ],
-  "areas": [
-   "assistencia_social"
-  ],
-  "collector": "sigpub:amp",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios do Paraná"
- },
- {
   "id": "39bdfe961ab8",
   "title": "Universidade Federal de Ciência e Inovação de Minas Gerais - Processo Seletivo (Edital nº 842/2026)",
   "deadline": "Inscrições: 27/11/2026 a 06/12/2026",
@@ -2718,33 +2843,6 @@
   ]
  },
  {
-  "id": "9eef0b495bd9",
-  "title": "Município de Erechim - Processo Seletivo nº 317/2026",
-  "deadline": "Inscrições: 02/12/2026 a 04/12/2026",
-  "state": "RS",
-  "salary": "",
-  "vacancies": "",
-  "description": "SIMPLIFICADO Nº 317/2026 EDITAL 001/2026 A Secretária Municipal de Administração de Erechim, Estado do Rio Grande do Sul, no uso de suas atribuições previstas no Decreto nº 5111/2021, torna público, para conhecimento de todos os interessados que estão abertas as inscrições para Contratação por Tempo Determinado , através de processo seletivo simplificado, conforme Lei Municipal nº 7.898/2026, como segue: - ATÉ 02 (DOIS) MÉDICOS(AS) GINECOLOGISTAS/OBSTETRAS 12H; O Edital com todas as informações necessárias, encontra-se publicado no site: https://www.pmerechim.rs.gov.br//concursos/97/processos-seletivos-e-contratos-temporarios---2026. As inscrições serão realizadas nos dias 02/12/2026 a 04/12/2026, na Secretaria Municipal de Saúde, Avenida Santo Dal Bosco, 200 – Bairro Centro – Erechim – RS, conforme Item 1 do presente Edital. Erechim, 24 de Novembro de 2026. Registre-se e Publique-se ALINE DA COSTA Se\n\nFonte: Diário Oficial dos Municípios do Estado do Rio Grande do Sul, 25/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.pmerechim.rs.gov.br//concursos/97/processos-seletivos-e-contratos-temporarios---2026",
-  "linkKind": "edital",
-  "kind": "processo_seletivo",
-  "source": "diario_municipal",
-  "city": "Erechim",
-  "published": "2026-11-25",
-  "registrationStarts": "2026-12-02",
-  "registrationEnds": "2026-12-04",
-  "gazetteUrl": "https://www.diariomunicipal.com.br/famurs/materia/765EF6B6",
-  "banca": null,
-  "roles": null,
-  "education": null,
-  "areas": [
-   "saude"
-  ],
-  "collector": "sigpub:famurs",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios do Estado do Rio Grande do Sul"
- },
- {
   "id": "471b0e971dfd",
   "title": "Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais - Processo Seletivo (Edital nº 1225/2026)",
   "deadline": "Inscrições: 30/11/2026 a 22/01/2027",
@@ -2852,57 +2950,6 @@
   ]
  },
  {
-  "id": "d061298d690f",
-  "title": "Instituto Federal de Educação, Ciência e Tecnologia de Goiás - Processo Seletivo (Edital nº 8/2026)",
-  "deadline": "Inscrições: 23/11/2026 a 04/12/2026",
-  "state": "GO",
-  "salary": "Faixa salarial: R$ 1.192,00 - R$ 8.340,33",
-  "vacancies": "",
-  "description": "EDITAL Nº 8, DE 19 DE NOVEMBRO DE 2026 Processo Seletivo Simplificado - PROFESSOR SUBSTITUTO O Diretor-Geral do Câmpus Aparecida de Goiânia do Instituto Federal de Educação, Ciência e Tecnologia de Goiás,no uso desuas atribuições legais e regimentais, conferidas pela Portaria n° 5336/2025, publicada no DOU de 14/10/2025,torna público que, estarão abertas as inscrições para o Processo Seletivo Simplificado, para atender à necessidade temporária de excepcional interesse público, destinado à contratação, por tempo determinado, de PROFESSOR SUBSTITUTO, para ministrar aulas no Câmpus Aparecida de Goiânia do IFG, com carga horária de 20 (vinte) e/ou 40 (quarenta) horas semanais, cujas remunerações básicas estão relacionadas abaixo, nos termos dos dispositivos da Lei n.º 8.745/1993 e alterações introduzidas pelas seguintes regulamentações: Lei n.º 9.849/1999, Lei nº 11.784/2008, Lei nº 12.425\n\nFonte: Diário Oficial da União, Seção 3, 24/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "http://www.ifg.edu.br/concurso/index.php/concursos",
-  "linkKind": "edital",
-  "kind": "processo_seletivo",
-  "source": "dou",
-  "city": null,
-  "published": "2026-11-24",
-  "registrationStarts": "2026-11-23",
-  "registrationEnds": "2026-12-04",
-  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/11/2026&jornal=530&pagina=28",
-  "banca": null,
-  "roles": null,
-  "education": [
-   "superior"
-  ],
-  "areas": [
-   "educacao"
-  ]
- },
- {
-  "id": "c0f995004786",
-  "title": "Município de Alto Paraíso de Goiás - Processo Seletivo nº 002/2026",
-  "deadline": "Inscrições: 02/12/2026 a 04/12/2026",
-  "state": "GO",
-  "salary": "",
-  "vacancies": "Vagas 26",
-  "description": "FUNDO MUNICIPAL DE SAUDE - AVISO DE PUBLICAÇÃO DO EDITAL Nº 002/2026 PROCESSO SELETIVO SIMPLIFICADO O Município de Alto Paraíso de Goiás – GO, por meio da Secretaria Municipal de Saúde e da Comissão de Processo Seletivo Simplificado, torna pública a abertura de processo seletivo para contratação temporária de pessoal, com 26 (vinte e seis) vagas para chamamento imediato e formação de cadastro de reserva. A seleção será realizada mediante análise curricular. As inscrições são gratuitas e deverão ser realizadas presencialmente, de 02 a 04 de dezembro de 2026, das 8h às 12h e das 14h às 17h, no Protocolo da Prefeitura Municipal, situado na Praça do Centro Administrativo, nº 01, Centro, Alto Paraíso de Goiás – GO, mediante apres\n\nFonte: Diario Municipal de Goiás, 24/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.diariomunicipal.com.br/agm/materia/9CC27491",
-  "linkKind": "diario",
-  "kind": "processo_seletivo",
-  "source": "diario_municipal",
-  "city": "Alto Paraíso de Goiás",
-  "published": "2026-11-24",
-  "registrationStarts": "2026-12-02",
-  "registrationEnds": "2026-12-04",
-  "gazetteUrl": "https://www.diariomunicipal.com.br/agm/materia/9CC27491",
-  "banca": null,
-  "roles": null,
-  "education": null,
-  "areas": null,
-  "collector": "sigpub:agm",
-  "sphere": "municipal",
-  "gazetteName": "Diario Municipal de Goiás"
- },
- {
   "id": "a905270b1a7a",
   "title": "Secretaria Executiva - Concurso Público (Edital nº 18/2026)",
   "deadline": "Inscrições: veja o edital",
@@ -2926,32 +2973,6 @@
    "saude",
    "administrativa"
   ]
- },
- {
-  "id": "880829d97c11",
-  "title": "Instituto Federal de Educação, Ciência e Tecnologia de Goiás - Processo Seletivo (Edital nº 9/2026)",
-  "deadline": "Inscrições: 23/11/2026 a 04/12/2026",
-  "state": "GO",
-  "salary": "Faixa salarial: R$ 1.192,00 - R$ 5.215,39",
-  "vacancies": "",
-  "description": "EDITAL Nº 9, DE 19 DE NOVEMBRO DE 2026 Processo Seletivo Simplificado O Diretor-Geral do Câmpus Aparecida de Goiânia do Instituto Federal de Educação, Ciência e Tecnologia de Goiás,no uso desuas atribuições legais e regimentais, conferidas pela Portaria n° 5336/2025, publicada no DOU de 14/10/2025, torna público que estarão abertas as inscrições para o Processo Seletivo Simplificado, destinado à contratação, por tempo determinado, de PROFISSIONAL TRADUTOR/INTÉRPRETE DA LÍNGUA BRASILEIRA DE SINAIS - LIBRAS/TEMPORÁRIO, objetivando atender à necessidade temporária de excepcional interesse público para atuar nos câmpus do IFG, com carga horária de 40 (quarenta) horas semanais, cujas remunerações básicas estão relacionadas abaixo, nos termos dos dispositivos da Lei n.º 8.745/1993 e alterações posteriores. QUADRO DE REMUNERAÇÃO BÁSICA PARA O CARGO DE SERVIDOR TEMPORÁRIO: REMUNERAÇÃO: Confo\n\nFonte: Diário Oficial da União, Seção 3, 24/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "http://www.ifg.edu.br/concursos/tradutor",
-  "linkKind": "edital",
-  "kind": "processo_seletivo",
-  "source": "dou",
-  "city": null,
-  "published": "2026-11-24",
-  "registrationStarts": "2026-11-23",
-  "registrationEnds": "2026-12-04",
-  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/11/2026&jornal=530&pagina=29",
-  "banca": null,
-  "roles": [
-   "Servidor Temporário: Remuneração"
-  ],
-  "education": [
-   "superior"
-  ],
-  "areas": null
  },
  {
   "id": "7194d174d45a",
@@ -3400,32 +3421,6 @@
   "roles": null,
   "education": null,
   "areas": null
- },
- {
-  "id": "97785c907172",
-  "title": "Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais - Processo Seletivo (Edital nº 295/2026)",
-  "deadline": "Inscrições: 25/11/2026 a 04/12/2026",
-  "state": "MG",
-  "salary": "",
-  "vacancies": "",
-  "description": "EDITAL Nº 295, DE 18 DE NOVEMBRO DE 2026 PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO DE PROFESSOR VISITANTE/VISITANTE O DIRETOR-GERAL DO CAMPUS JANUÁRIA, DO INSTITUTO FEDERAL DO NORTE DE MINAS GERAIS, no uso de suas atribuições legais, torna pública a abertura de inscrições para o Processo Seletivo Simplificado, objetivando a contratação de PROFESSOR VISITANTE/PROFESSOR VISITANTE ESTRANGEIRO, por prazo determinado, na forma da Lei nº 8.745/1993, conforme abaixo especificado: 1 - DA ÁREA / VAGA / CARGA HORÁRIA SEMANAL / HABILITAÇÃO EXIGIDA Área de Atuação N de Vagas Carga Horária Habilitação Exigida Sociologia 01 40h I - Graduação (Bacharelado ou Licenciatura) em Sociologia ou Antropologia ou Ciência Política ou Ciências Sociais; Graduação (Bacharelado ou Licenciatura) em Sociologia ou Antropologia ou Ciência Política ou Ciências Sociais com aperfeiçoamento; Graduação (Ba\n\nFonte: Diário Oficial da União, Seção 3, 23/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://ifnmg.edu.br/professor-visitante",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "dou",
-  "city": null,
-  "published": "2026-11-23",
-  "registrationStarts": "2026-11-25",
-  "registrationEnds": "2026-12-04",
-  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=23/11/2026&jornal=530&pagina=40",
-  "banca": "Instituto Federal do Norte de Minas Gerais e Regido por Este Edital",
-  "roles": null,
-  "education": [
-   "superior"
-  ],
-  "areas": [
-   "educacao"
-  ]
  },
  {
   "id": "8ee788e5202b",
@@ -4039,34 +4034,6 @@
   ],
   "areas": [
    "educacao"
-  ]
- },
- {
-  "id": "998c81c2b1f9",
-  "title": "Município de Eldorado - Processo Seletivo",
-  "deadline": "Inscrições: 03/12/2026 a 04/12/2026",
-  "state": "SP",
-  "salary": "Salário: R$ 2.792,39",
-  "vacancies": "",
-  "description": "ituações de vacância, afastamento ou insuficiência de titulares de cargo, mediante contratação temporária, conforme a necessidade do Departamento Municipal de Educação; TORNA PÚBLICAS as normas e condições seguintes. 1 - DAS INSCRIÇÕES 1. As inscrições para o Processo Seletivo Simplificado serão realizadas nas seguintes condições: PERÍODO: 03/12/2026 a 04/12/2026. HORÁRIO: das 8h às 11h e das 13h30 às 16h. LOCAL: Departamento Municipal de Educação. ENDEREÇO: Rua Nove de Julho, nº 204, Centro, Eldorado/SP. 2. A inscrição será gratuita, efetuada pelo interessado ou por procurador devidamente constituído, mediante entrega da Ficha de Inscrição (Anexo li), previamente preenchida e assinada, e da documentação exigida neste Edital. Prefeitura Munlclpaf da E•tAncla Turiatlca de E.lclorado Praça Nossa Senhota da Gula N- 348 - CEP 11 960-000 • Eklor�SP CNPJ 45 08988510001--85 • Fone/Fax (13) 3871-6100 www.eldora\n\nFonte: Diário Oficial de Eldorado/SP, 18/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.eldorado.sp.gov",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "querido_diario",
-  "city": "Eldorado",
-  "published": "2026-11-18",
-  "registrationStarts": "2026-12-03",
-  "registrationEnds": "2026-12-04",
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/3514809/2026-11-18/c863b479a4b51bf96be3e88c4a473fe7c4de04c8.pdf",
-  "banca": null,
-  "roles": null,
-  "education": [
-   "fundamental",
-   "superior"
-  ],
-  "areas": [
-   "educacao",
-   "juridica"
   ]
  },
  {
@@ -5010,33 +4977,6 @@
   "gazetteName": "Diário Oficial dos Municípios do Paraná"
  },
  {
-  "id": "91d88ca9a07e",
-  "title": "Fundação Hospitalar Getúlio Vargas - Processo Seletivo nº 007/2026",
-  "deadline": "Inscrições: 06/11/2026 a 04/12/2026",
-  "state": "RS",
-  "salary": "",
-  "vacancies": "",
-  "description": "FUNDAÇÃO HOSPITALAR GETULIO VARGAS PROCESSO SELETIVO SIMPLIFICADO PROCESSO SELETIVO SIMPLIFICADO N° 007/2026 EDITAL DE ABERTURA A FUNDAÇÃO HOSPITALAR GETÚLIO VARGAS – FHGV, torna pública a abertura de inscrições e estabelece normas relativas à realização de PROCESSO SELETIVO SIMPLIFICADO - PSS, através de aplicação de provas de títulos de caráter competitivo, destinado a contratação de trabalhadores por prazo determinado em regime celetista e formação de cadastro de reserva para as unidades administradas pela Fundação Hospitalar Getúlio Vargas no município de Sapucaia do Sul-RS , razão esgotamento das listas dos certames vigentes para o emprego e insuficiência de aprovados no concurso público e processo seletivo simplificado vigente, o qual reger-se-á pelas Instruções Especiais contidas em Edital e nas demais disposições legais vigentes, conforme segue: FUNÇÕES: Médico Anestesiologista , Médico Cardiologista, Mé\n\nFonte: Diário Oficial dos Municípios do Estado do Rio Grande do Sul, 06/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.fhgv.com.br",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "diario_municipal",
-  "city": "Sapucaia do Sul",
-  "published": "2026-11-06",
-  "registrationStarts": "2026-11-06",
-  "registrationEnds": "2026-12-04",
-  "gazetteUrl": "https://www.diariomunicipal.com.br/famurs/materia/7EA50EC5",
-  "banca": null,
-  "roles": null,
-  "education": null,
-  "areas": [
-   "saude"
-  ],
-  "collector": "sigpub:famurs",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios do Estado do Rio Grande do Sul"
- },
- {
   "id": "458f8d6285ce",
   "title": "Município de Riacho da Cruz - Processo Seletivo",
   "deadline": "Inscrições: veja o edital",
@@ -5229,45 +5169,6 @@
   "roles": null,
   "education": null,
   "areas": null
- },
- {
-  "id": "66c902cf6d39",
-  "title": "Município de Campo Belo - Processo Seletivo",
-  "deadline": "Inscrições: 30/11/2026 a 04/12/2026",
-  "state": "MG",
-  "salary": "",
-  "vacancies": "",
-  "description": "e contratar temporariamente servidores, vinculado ao regime geral de previdência social, para trabalhar nas Escolas, CEMEIs e SME com fundamento na lei municipal nº 4.122 de 22 de novembro de 2022, mediante os seguintes termos a seguir expostos: 1. Ficam abertas as inscrições a todos que, mediante o preenchimento dos requisitos deste Edital, se interessarem na inscrição do Processo Seletivo Simplificado – PSS para contratação temporária de: Auxiliar de Serviços Gerais, Monitor de Educação, Monitor do Transporte Escolar, Motorista do Transporte Escolar, Profissional de Apoio, Professor de Educação Básica – regência, Professor de Educação Básica I - função de Apoio, Professor de Educação Básica I - função de Apoio/Libras, Professor Educação Básica I - função Inglês, Professor de Educação Física, Orientador Educacional, Supervisor Pedagógico e Secretário Escolar, para trabalhar na Rede Pública Municipal de Ensino de\n\nFonte: Diário Oficial de Campo Belo/MG, 03/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://data.queridodiario.ok.org.br/3111200/2026-11-03/7a0700a815af8fd9f85c000bcbdce97e281ddd59.pdf",
-  "linkKind": "diario",
-  "kind": "processo_seletivo",
-  "source": "querido_diario",
-  "city": "Campo Belo",
-  "published": "2026-11-03",
-  "registrationStarts": "2026-11-30",
-  "registrationEnds": "2026-12-04",
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/3111200/2026-11-03/7a0700a815af8fd9f85c000bcbdce97e281ddd59.pdf",
-  "banca": null,
-  "roles": [
-   "Apoio",
-   "Professor de Educação Básica I - Função de Apoio/Libras",
-   "Professor Educação Básica I - Função Inglês",
-   "Professor de Educação Física",
-   "Orientador Educacional",
-   "Supervisor Pedagógico",
-   "Secretário Escolar",
-   "Supervisor Pedagógico e Secretário Escolar",
-   "De Acordo com a Demanda da Secret"
-  ],
-  "education": [
-   "fundamental",
-   "medio",
-   "superior"
-  ],
-  "areas": [
-   "educacao",
-   "administrativa"
-  ]
  },
  {
   "id": "d4bb465f4f01",
@@ -6071,32 +5972,6 @@
   "collector": "sigpub:arom",
   "sphere": "municipal",
   "gazetteName": "Diário Oficial dos Municípios do Estado de Rondônia"
- },
- {
-  "id": "95fbcbc6ade8",
-  "title": "Fundação de Ensino de Contagem - Processo Seletivo nº 11/2026",
-  "deadline": "Inscrições: veja o edital",
-  "state": "MG",
-  "salary": "Salário: R$ 4.012,49",
-  "vacancies": "Vagas 10",
-  "description": "ESSO SELETIVO PÚBLICO PARA INGRESSO NO PROGRAMA DE RESIDÊNCIA JURÍDICA DA PROCURADORIA-GERAL DO MUNICÍPIO DE CONTAGEM Edital nº 11/2026 1 A Procuradoria-Geral do Município de Contagem, no uso das atribuições que lhe confere a legislação vigente, torna pública a abertura do Processo Seletivo para ingresso no Programa de Residência Jurídica, instituído pela Lei Municipal nº 5.740/2026 e regulamentado pela Portaria PGM nº 12/2026, pela Portaria PGM nº 13/2026 e pela Portaria Conjunta nº 14/2026, observadas as disposições deste Edital e seus anexos. 1. DAS DISPOSIÇÕES PRELIMINARES 1.1. O presente Processo Seletivo Público será regido por este Edital, seus Anexos, retificações e demais atos complementares, sendo a Fundação de Ensino de Contagem – FUNEC responsável por sua condução, podendo ser contatada pelo e-mail funec.concurso@funec.contagem.mg.gov.br. 1.1.1. Este Edital disciplina o Processo Seletivo destinado ao preenchimen\n\nFonte: Diário Oficial de Contagem/MG, 20/10/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://portal.contagem.mg.gov.br/portal/editais/3",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "querido_diario",
-  "city": "Contagem",
-  "published": "2026-10-20",
-  "registrationStarts": null,
-  "registrationEnds": null,
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/3118601/2026-10-20/d4de7a7a17dec66b919babe16a0935a324c8c0c4.pdf",
-  "banca": null,
-  "roles": [
-   "Associar Uma Pessoa Ou Entidade a Uma Chave Pública"
-  ],
-  "education": [
-   "superior"
-  ],
-  "areas": null
  },
  {
   "id": "cbfbc6ea34f9",
