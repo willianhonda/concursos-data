@@ -1,5 +1,18 @@
 [
  {
+  "id": "c63f871dcb22",
+  "source": "querido_diario",
+  "territoryId": "4303004",
+  "city": "Cachoeira do Sul",
+  "state": "RS",
+  "organization": "Município de Cachoeira do Sul",
+  "orgType": "prefeitura",
+  "kind": "processo_seletivo",
+  "number": "23/2026",
+  "title": "Município de Cachoeira do Sul - Processo Seletivo nº 23/2026",
+  "published": "2026-12-04"
+ },
+ {
   "id": "c4d45c22a2a7",
   "source": "dou",
   "territoryId": null,
@@ -10,6 +23,19 @@
   "kind": "concurso",
   "number": "29/2026",
   "title": "Universidade Federal do Delta do Parnaíba - Concurso Público (Edital nº 29/2026)",
+  "published": "2026-12-04"
+ },
+ {
+  "id": "c2b03dec6309",
+  "source": "querido_diario",
+  "territoryId": "4119152",
+  "city": "Pinhais",
+  "state": "PR",
+  "organization": "Prefeitura do Município de Pinhais",
+  "orgType": "prefeitura",
+  "kind": "concurso",
+  "number": "2/2026",
+  "title": "Prefeitura do Município de Pinhais - Concurso Público nº 002/2026",
   "published": "2026-12-04"
  },
  {
@@ -39,6 +65,19 @@
   "published": "2026-12-04"
  },
  {
+  "id": "aecf7ad11df9",
+  "source": "querido_diario",
+  "territoryId": "3530706",
+  "city": "Mogi Guaçu",
+  "state": "SP",
+  "organization": "Prefeitura Municipal de Mogi Guaçu",
+  "orgType": "prefeitura",
+  "kind": "concurso",
+  "number": "1/2026",
+  "title": "Prefeitura Municipal de Mogi Guaçu - Concurso Público nº 1/2026",
+  "published": "2026-12-04"
+ },
+ {
   "id": "97d375bb71d3",
   "source": "dou",
   "territoryId": null,
@@ -49,6 +88,19 @@
   "kind": "concurso",
   "number": "340/2026",
   "title": "Fundação Escola Nacional de Administração Pública - Concurso Público (Edital nº 340/2026)",
+  "published": "2026-12-04"
+ },
+ {
+  "id": "9561ec44c2c2",
+  "source": "querido_diario",
+  "territoryId": "4119152",
+  "city": "Pinhais",
+  "state": "PR",
+  "organization": "Prefeitura do Município de Pinhais",
+  "orgType": "prefeitura",
+  "kind": "concurso",
+  "number": "3/2026",
+  "title": "Prefeitura do Município de Pinhais - Concurso Público nº 003/2026",
   "published": "2026-12-04"
  },
  {
@@ -88,6 +140,19 @@
   "kind": "processo_seletivo",
   "number": "14/2026",
   "title": "Estado de Minas Gerais - Processo Seletivo (Edital nº 14/2026)",
+  "published": "2026-12-04"
+ },
+ {
+  "id": "0d9cd0c81042",
+  "source": "querido_diario",
+  "territoryId": "3511706",
+  "city": "Charqueada",
+  "state": "SP",
+  "organization": "Prefeitura Municipal de Charqueada",
+  "orgType": "prefeitura",
+  "kind": "concurso",
+  "number": "4/2026",
+  "title": "Prefeitura Municipal de Charqueada - Concurso Público nº 004/2026",
   "published": "2026-12-04"
  },
  {
