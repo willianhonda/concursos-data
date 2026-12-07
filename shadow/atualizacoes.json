@@ -1,5 +1,19 @@
 [
  {
+  "id": "upd-f70f0f505bc6",
+  "examId": "56f6c3154a16",
+  "type": "resultado",
+  "title": "Resultado publicado",
+  "organization": "Município de Pindorama",
+  "edital": "Processo Seletivo nº 002/2026",
+  "state": "SP",
+  "city": "Pindorama",
+  "published": "2026-12-07",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3538105/2026-12-07/c90a331dc01ebe1d41b8d5bf4dfa453d779a370f.pdf",
+  "excerpt": "o Nº 1168 Página 12 Segunda-feira, 07 de Dezembro de 2026 Edição Nº 1168 Página 13 Segunda-feira, 07 de Dezembro de 2026 Edição Nº 1168 Página 14 PROCESSO SELETIVO Nº 002/2026 – PREFEITURA MUNICIPAL DE PINDORAMA (SP) EDITAL DE CLASSIFICAÇÃO FINAL GERALDO FELIPPE JUNIOR, Prefeito do município de Pindorama, Estado de São Paulo, no uso de suas atribuições legais e em consonância com a Legislação vigente e pertinente, TORNA PÚBLICO a Classificação Final do Processo Seletivo N° 002/2026. Professor de",
+  "source": "querido_diario"
+ },
+ {
   "id": "upd-f415117a1a9f",
   "examId": "1630362603c4",
   "type": "gabarito",
