@@ -1,5 +1,19 @@
 [
  {
+  "id": "upd-437a06da6796",
+  "examId": "a905270b1a7a",
+  "type": "resultado",
+  "title": "Resultado publicado",
+  "organization": "Secretaria Executiva",
+  "edital": "Concurso Público (Edital nº 18/2026)",
+  "state": "MG",
+  "city": null,
+  "published": "2026-12-10",
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=2",
+  "excerpt": "EDITAL Nº 19/2026 EDITAL Nº 19/2026 RESULTADO PRELIMINAR DA DISTRIBUIÇÃO DOS SERVIDORES PÚBLICOS FEDERAIS ORIUNDOS DO CONCURSO PÚBLICO NACIONAL UNIFICADO PARA AS VAGAS REGIONALIZADAS O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA AGRICULTURA E PECUÁRIA, SUBSTITUTO, no uso da competência que lhe foi subdelegada pela Portaria MAPA nº 548, de 16 de janeiro de 2023, e tendo em vista o disposto no art. 9º, caput, inciso I, e no art. 10 da Lei nº 8.112, de 11 de dezembro de 1990, na Portaria MGI Nº 3.114, de",
+  "source": "dou"
+ },
+ {
   "id": "upd-f70f0f505bc6",
   "examId": "56f6c3154a16",
   "type": "resultado",
@@ -11,6 +25,34 @@
   "published": "2026-12-07",
   "gazetteUrl": "https://data.queridodiario.ok.org.br/3538105/2026-12-07/c90a331dc01ebe1d41b8d5bf4dfa453d779a370f.pdf",
   "excerpt": "o Nº 1168 Página 12 Segunda-feira, 07 de Dezembro de 2026 Edição Nº 1168 Página 13 Segunda-feira, 07 de Dezembro de 2026 Edição Nº 1168 Página 14 PROCESSO SELETIVO Nº 002/2026 – PREFEITURA MUNICIPAL DE PINDORAMA (SP) EDITAL DE CLASSIFICAÇÃO FINAL GERALDO FELIPPE JUNIOR, Prefeito do município de Pindorama, Estado de São Paulo, no uso de suas atribuições legais e em consonância com a Legislação vigente e pertinente, TORNA PÚBLICO a Classificação Final do Processo Seletivo N° 002/2026. Professor de",
+  "source": "querido_diario"
+ },
+ {
+  "id": "upd-b5ecd797a0fb",
+  "examId": "d6c45d59c3a9",
+  "type": "gabarito",
+  "title": "Gabarito publicado",
+  "organization": "Prefeitura Municipal de Itápolis",
+  "edital": "Processo Seletivo nº 004/2026",
+  "state": "SP",
+  "city": "Itápolis",
+  "published": "2026-12-07",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3522703/2026-12-07/2ef477034126d4a950f7715b1ddc25a8908353be.pdf",
+  "excerpt": "o site: www.itapolis.sp.gov.br Compilado e também disponível em: https://www.itapolis.sp.gov.br/diario-oficial/3745/ 1 PROCESSO SELETIVO Nº 004/2026 – PREFEITURA MUNICIPAL DE ITÁPOLIS (SP) EDITAL DE DIVULGAÇÃO DE GABARITOS E PRAZO DE RECURSO VLADIMIR DO CARMO REGGIANI, Prefeito do município de Itápolis, Estado de São Paulo, no uso das suas atribuições que lhe são conferidas por lei, TORNA PÚBLICO o presente Edital para divulgar o que segue: 1. O Gabarito da Prova Objetiva, que foi realizada no d",
+  "source": "querido_diario"
+ },
+ {
+  "id": "upd-69dc73aaa8d9",
+  "examId": "00e26c589a9b",
+  "type": "convocacao",
+  "title": "Convocação publicada",
+  "organization": "Prefeitura Municipal de Capela",
+  "edital": "Processo Seletivo nº 001/2026",
+  "state": "SE",
+  "city": "Capela",
+  "published": "2026-12-07",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/2801306/2026-12-07/54a35210c280cc8b8fe3645a6bf6ed4096c7c8d3.pdf",
+  "excerpt": "● PORTARIA 25-2026 SAAE - PORTARIA 25-2026 SAAE ● Processo Seletivo Simplificado N.º 001/2026. - EDITAL N.º 001/2026. ● AVISO DE RETIFICAÇÃO DO EDITAL DE CONVOCAÇÃO Nº 001/2026 - SME E DA CONVOCAÇÃO PARA VOTAÇÃO. - CACS-FUNDEB I QUADRIÊNIO 2027-2030 | SEGMENTO DE ESTUDANTES DA EDUCAÇÃO BÁSICA PÚBLICA. ● RELAÇÃO DEFINITIVA DE CANDIDATURAS HABILITADA E CONVOCAÇÃO PARA VOTAÇÃO. - Edital de Convocação nº 001/2026 - SME | CACS-FUNDEB 2027-2030 | PAIS OU RESPONSÁVEIS LEGAIS POR ALUNOS. ● RELAÇÃO DEFIN",
   "source": "querido_diario"
  },
  {
