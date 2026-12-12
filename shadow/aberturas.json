@@ -1,5 +1,70 @@
 [
  {
+  "id": "d8e5feed6416",
+  "source": "dou",
+  "territoryId": null,
+  "city": null,
+  "state": "SC",
+  "organization": "Instituto Federal de Educação, Ciência e Tecnologia Catarinense",
+  "orgType": null,
+  "kind": "processo_seletivo",
+  "number": "104/2026",
+  "title": "Instituto Federal de Educação, Ciência e Tecnologia Catarinense - Processo Seletivo (Edital nº 104/2026)",
+  "published": "2026-12-11"
+ },
+ {
+  "id": "b0dae01bc4d8",
+  "source": "dou",
+  "territoryId": null,
+  "city": null,
+  "state": "AP",
+  "organization": "Fundação Universidade Federal do Amapá",
+  "orgType": null,
+  "kind": "processo_seletivo",
+  "number": "13/2026",
+  "title": "Fundação Universidade Federal do Amapá - Processo Seletivo (Edital nº 13/2026)",
+  "published": "2026-12-11"
+ },
+ {
+  "id": "5570d6b0ab3e",
+  "source": "dou",
+  "territoryId": null,
+  "city": null,
+  "state": "PA",
+  "organization": "Instituto Federal de Educação, Ciência e Tecnologia do Pará",
+  "orgType": null,
+  "kind": "processo_seletivo",
+  "number": "8/2026",
+  "title": "Instituto Federal de Educação, Ciência e Tecnologia do Pará - Processo Seletivo (Edital nº 8/2026)",
+  "published": "2026-12-11"
+ },
+ {
+  "id": "4f075cdc2f08",
+  "source": "querido_diario",
+  "territoryId": "2700000",
+  "city": "Viçosa",
+  "state": "AL",
+  "organization": "Prefeitura Municipal de Canapi",
+  "orgType": "prefeitura",
+  "kind": "concurso",
+  "number": "1/2026",
+  "title": "Prefeitura Municipal de Canapi - Concurso Público nº 001/2026",
+  "published": "2026-12-11"
+ },
+ {
+  "id": "fca9f052fd80",
+  "source": "querido_diario",
+  "territoryId": "2931301",
+  "city": "Tapiramutá",
+  "state": "BA",
+  "organization": "Prefeitura Municipal de Tapiramutá",
+  "orgType": "prefeitura",
+  "kind": "processo_seletivo",
+  "number": "2/2026",
+  "title": "Prefeitura Municipal de Tapiramutá - Processo Seletivo nº 002/2026",
+  "published": "2026-12-10"
+ },
+ {
   "id": "cd1e847826a3",
   "source": "dou",
   "territoryId": null,
@@ -23,6 +88,19 @@
   "kind": "processo_seletivo",
   "number": "1/2026",
   "title": "Empresa de Trens Urbanos de Porto Alegre S - Processo Seletivo (Edital nº 1/2026)",
+  "published": "2026-12-10"
+ },
+ {
+  "id": "952f9ff31a04",
+  "source": "querido_diario",
+  "territoryId": "3145208",
+  "city": "Nova Serrana",
+  "state": "MG",
+  "organization": "Prefeitura Municipal de Nova Serrana",
+  "orgType": "prefeitura",
+  "kind": "processo_seletivo",
+  "number": "2/2026",
+  "title": "Prefeitura Municipal de Nova Serrana - Processo Seletivo nº 002/2026",
   "published": "2026-12-10"
  },
  {
@@ -76,6 +154,19 @@
   "number": "864/2026",
   "title": "Universidade Federal de Ciência e Inovação de Minas Gerais - Processo Seletivo (Edital nº 864/2026)",
   "published": "2026-12-10"
+ },
+ {
+  "id": "debe910430a2",
+  "source": "querido_diario",
+  "territoryId": "3538105",
+  "city": "Pindorama",
+  "state": "SP",
+  "organization": "Município de Pindorama",
+  "orgType": "prefeitura",
+  "kind": "processo_seletivo",
+  "number": "3/2026",
+  "title": "Município de Pindorama - Processo Seletivo nº 003/2026",
+  "published": "2026-12-09"
  },
  {
   "id": "dafa1a2444a3",
@@ -140,6 +231,19 @@
   "kind": "concurso",
   "number": "10/2026",
   "title": "Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais - Concurso Público (Edital nº 10/2026)",
+  "published": "2026-12-09"
+ },
+ {
+  "id": "10bbf0df8bc9",
+  "source": "querido_diario",
+  "territoryId": "4322707",
+  "city": "Vera Cruz",
+  "state": "RS",
+  "organization": "Câmara Municipal de Vereadores",
+  "orgType": "camara",
+  "kind": "concurso",
+  "number": "417/2026",
+  "title": "Câmara Municipal de Vereadores - Concurso Público nº 417/2026",
   "published": "2026-12-09"
  },
  {
@@ -335,6 +439,19 @@
   "kind": "processo_seletivo",
   "number": "38/2026",
   "title": "Fundação Universidade Federal de Ouro Preto - Processo Seletivo (Edital nº 38/2026)",
+  "published": "2026-12-07"
+ },
+ {
+  "id": "9a8d186a3c76",
+  "source": "querido_diario",
+  "territoryId": "3534401",
+  "city": "Osasco",
+  "state": "SP",
+  "organization": "Município de Osasco",
+  "orgType": "prefeitura",
+  "kind": "processo_seletivo",
+  "number": "3/2026",
+  "title": "Município de Osasco - Processo Seletivo nº 003/2026",
   "published": "2026-12-07"
  },
  {

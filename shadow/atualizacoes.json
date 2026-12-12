@@ -1,5 +1,61 @@
 [
  {
+  "id": "upd-9831d7d4b302",
+  "examId": "e21a379e6d4a",
+  "type": "convocacao",
+  "title": "Convocação publicada",
+  "organization": "Prefeitura Municipal de Ipiaú",
+  "edital": "Processo Seletivo nº 003/2026",
+  "state": "BA",
+  "city": "Ipiaú",
+  "published": "2026-12-11",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/2913903/2026-12-11/0f57710b50cef8f0c68db551ac8c1206fdab2122.pdf",
+  "excerpt": "de Planejamento e Administração Rua Ângelo Jaqueira n.º 01, centro, CEP 45570 –000 – Ipiaú-Ba. PORTARIA CONJUNTA SEAD/SMS Nº 010/2026 PROCESSO SELETIVO SIMPLIFICADO Nº 003/2026 PROCESSO ADMINISTRATIVO Nº 105/2026 CONVOCAÇÃO DE CLASSIFICADOS 1ª CONVOCAÇÃO DE CANDIDATOS CLASSIFICADOS NO PROCESSO SELETIVO SIMPLIFICADO PARA A CONTRATAÇÃO EMERGENCIAL TEMPORÁRIA DE PROFISSIONAIS DA ÁREA DA SAÚDE, PARA ATUAR NA CIDADE DE IPIAÚ DESTINADA À SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE IPIAÚ (EDITAL PSS/",
+  "source": "querido_diario"
+ },
+ {
+  "id": "upd-0be40685597a",
+  "examId": "1630362603c4",
+  "type": "resultado",
+  "title": "Resultado publicado",
+  "organization": "Município de Mogi Guaçu",
+  "edital": "Processo Seletivo nº 001/2026",
+  "state": "SP",
+  "city": "Mogi Guaçu",
+  "published": "2026-12-11",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3530706/2026-12-11/4a2672bb431d8dc1155b47c1571c10cf2fa8d9b9.pdf",
+  "excerpt": "- Mogi Mirim - Itapira - Estiva Gerbi - Conchal Rua José Alves, nº 403 - Centro - Mogi Mirim/SP Telefone: 19.3818-4505 / 19.3891-4489 PROCESSO SELETIVO EDITAL Nº 001/2026 EDITAL DE DIVULGAÇÃO DO RESULTADO DOS RECURSOS REFERENTES À NOTA DA PROVA OBJETIVA E DA AVALIAÇÃO DE TÍTULOS O CONSÓRCIO INTERMUNICIPAL DE SAÚDE “08 DE ABRIL”, por intermédio do seu Presidente Sr. Márcio Roberto Pavan, Prefeito Municipal de Estiva Gerbi, no uso de suas atribuições e prerrogativas legais, TORNA PÚBLICO aos candi",
+  "source": "querido_diario"
+ },
+ {
+  "id": "upd-b51390b2cdda",
+  "examId": "492ff1defc61",
+  "type": "resultado",
+  "title": "Resultado publicado",
+  "organization": "Prefeitura Municipal de Santo Antônio do Paraíso",
+  "edital": "Processo Seletivo nº 03/2026",
+  "state": "PR",
+  "city": "Santo Antônio do Paraíso",
+  "published": "2026-12-10",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/4124301/2026-12-10/f7f49647b9a8c8bc0fa1a18031bcf8594dccc305.pdf",
+  "excerpt": "alização e aprovação na prova prática caso sejam posteriormente convocados, quando necessário. 3. DO RESULTADO FINAL – CARGO DE PSICÓLOGO – 30 HORAS 3.1. Considerando que para o cargo de Psicólogo – 30 horas não há previsão de prova prática, a classificação final permanece conforme a pontuação obtida na avaliação de títulos e experiência profissional, após análise dos recursos administrativos. Classificação Inscrição Nome do candidato Pontuação 1º 19 Myllena Karolina Faria Souza 70 2º 06 Andress",
+  "source": "querido_diario"
+ },
+ {
+  "id": "upd-a3f69642d1fb",
+  "examId": "56f6c3154a16",
+  "type": "homologacao",
+  "title": "Concurso homologado",
+  "organization": "Prefeitura do Município de Pindorama",
+  "edital": "Processo Seletivo nº 002/2026",
+  "state": "SP",
+  "city": "Pindorama",
+  "published": "2026-12-10",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3538105/2026-12-10/80234299c8d0e2c4c782147656e06f687efd7bf9.pdf",
+  "excerpt": "PROCESSO SELETIVO Nº 002/2026 – PREFEITURA MUNICIPAL DE PINDORAMA/SP EDITAL DE HOMOLOGAÇÃO FINAL GAÇÃO A PREFEITURA DO MUNICÍPIO DE PINDORAMA, Estado de São Paulo, no uso de suas atribuições legais e em consonância com a Legislação vigente e pertinente, a vista do resultado apresentado pela CMM Assessoria e Consultoria em Gestão Pública Ltda., HOMOLOGA o Processo Seletivo Nº 002/2026 – Pindorama/SP, para o preenchimento das funções de Professor de Educação Básica II – Arte, Professor de Educação",
+  "source": "querido_diario"
+ },
+ {
   "id": "upd-437a06da6796",
   "examId": "a905270b1a7a",
   "type": "resultado",
@@ -12,6 +68,20 @@
   "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=530&pagina=2",
   "excerpt": "EDITAL Nº 19/2026 EDITAL Nº 19/2026 RESULTADO PRELIMINAR DA DISTRIBUIÇÃO DOS SERVIDORES PÚBLICOS FEDERAIS ORIUNDOS DO CONCURSO PÚBLICO NACIONAL UNIFICADO PARA AS VAGAS REGIONALIZADAS O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA AGRICULTURA E PECUÁRIA, SUBSTITUTO, no uso da competência que lhe foi subdelegada pela Portaria MAPA nº 548, de 16 de janeiro de 2023, e tendo em vista o disposto no art. 9º, caput, inciso I, e no art. 10 da Lei nº 8.112, de 11 de dezembro de 1990, na Portaria MGI Nº 3.114, de",
   "source": "dou"
+ },
+ {
+  "id": "upd-256b20b27fbd",
+  "examId": "a266eabedcac",
+  "type": "convocacao",
+  "title": "Convocação publicada",
+  "organization": "Município de Sobradinho",
+  "edital": "Processo Seletivo nº 167/2026",
+  "state": "RS",
+  "city": "Sobradinho",
+  "published": "2026-12-10",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/4320701/2026-12-10/c5954dbd069a0f5b12049c0951f3c04c82acf207.pdf",
+  "excerpt": "Diário Oficial do Município Edição Nº 1028 - Ordinária Sobradinho - Rio Grande do Sul, 10 de Dezembro de 2026 MUNICIPIO DE SOBRADINHO Decreto Decreto 8723/2026, de 10/12/2026 TORNA SEM EFEITO O DECRETO Nº 8.692, DE 24/11/2026, QUE NOMEIA LAURA NUNES MIGUEL, APROVADA EM CONCURSO PÚBLICO PARA EXERCER O CARGO DE ENFERMEIRO. Luiz Affonso Trevisan, Prefeito Municipal de Sobradinho, Estado do Rio Grande do Sul, no uso de suas atribuições legais, torna sem efeito o Decreto nº 8.692, de 24/11/2026, que ",
+  "source": "querido_diario"
  },
  {
   "id": "upd-f70f0f505bc6",
