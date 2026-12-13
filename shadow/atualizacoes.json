@@ -1,5 +1,33 @@
 [
  {
+  "id": "upd-bed16e7233b8",
+  "examId": "48c621235c5a",
+  "type": "homologacao",
+  "title": "Concurso homologado",
+  "organization": "Prefeitura Municipal de Palmital",
+  "edital": "Processo Seletivo nº 001/2026",
+  "state": "SP",
+  "city": "Palmital",
+  "published": "2026-12-11",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3535309/2026-12-11/082829e75b5c72c729d2aaa2d65556a6de5922a3.pdf",
+  "excerpt": "O DO DEPARTAMENTO DE ADMINISTRAÇÃO DA PREFEITURA MUNICIPAL DE PALMITAL, em 10 de dezembro de 2026. ELIZABETI ORTEGA BEVILACQUA Diretora do Departamento de Administração- =DECRETO Nº 5.434 DE 10 DE DEZEMBRO DE 2026= Dispõe sobre a homologação do Resultado Final do Processo Seletivo nº 01/2026 e dá outras providências. LUÍS GUSTAVO MENDES MORAES, PREFEITO MUNICIPAL DE PALMITAL, ESTADO DE SÃO PAULO, no uso de suas atribuições legais, e CONSIDERANDO que foram realizadas as provas escritas nos termos",
+  "source": "querido_diario"
+ },
+ {
+  "id": "upd-aa40511ed6f7",
+  "examId": "4e32329ef1f8",
+  "type": "resultado",
+  "title": "Resultado publicado",
+  "organization": "Município de Sobradinho",
+  "edital": "Processo Seletivo nº 165/2026",
+  "state": "RS",
+  "city": "Sobradinho",
+  "published": "2026-12-11",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/4320701/2026-12-11/98df98bcd3344b9b79095ecf789c77c96580b9cb.pdf",
+  "excerpt": "de Anos Iniciais e Professor de Educação Infantil: EDITAL 187.2026 - PUBLICAÇÃO DA RELAÇÃO PRELIMINAR DE INSCRITOS - PROF ANOS INICIAIS E ED INFANTIL.pdf Edital 188/2026, de 11/12/2026 EDITAL Nº 188/2026 DE PUBLICAÇÃO DO RESULTADO PRELIMINAR DO PROCESSO SELETIVO SIMPLIFICADO – EDITAL Nº 165/2026, SELEÇÃO PÚBLICA Nº 21/2026 PARA CONTRATAÇÃO POR TEMPO DETERMINADO DE MÉDICO - ESF E FARMACÊUTICO. O Prefeito Municipal de Sobradinho, Estado do Rio Grande do Sul, no uso de suas atribuições legais, torn",
+  "source": "querido_diario"
+ },
+ {
   "id": "upd-9831d7d4b302",
   "examId": "e21a379e6d4a",
   "type": "convocacao",
@@ -11,6 +39,34 @@
   "published": "2026-12-11",
   "gazetteUrl": "https://data.queridodiario.ok.org.br/2913903/2026-12-11/0f57710b50cef8f0c68db551ac8c1206fdab2122.pdf",
   "excerpt": "de Planejamento e Administração Rua Ângelo Jaqueira n.º 01, centro, CEP 45570 –000 – Ipiaú-Ba. PORTARIA CONJUNTA SEAD/SMS Nº 010/2026 PROCESSO SELETIVO SIMPLIFICADO Nº 003/2026 PROCESSO ADMINISTRATIVO Nº 105/2026 CONVOCAÇÃO DE CLASSIFICADOS 1ª CONVOCAÇÃO DE CANDIDATOS CLASSIFICADOS NO PROCESSO SELETIVO SIMPLIFICADO PARA A CONTRATAÇÃO EMERGENCIAL TEMPORÁRIA DE PROFISSIONAIS DA ÁREA DA SAÚDE, PARA ATUAR NA CIDADE DE IPIAÚ DESTINADA À SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE IPIAÚ (EDITAL PSS/",
+  "source": "querido_diario"
+ },
+ {
+  "id": "upd-66522b443139",
+  "examId": "d31677c3aa4a",
+  "type": "resultado",
+  "title": "Resultado publicado",
+  "organization": "Prefeitura Municipal de General Salgado",
+  "edital": "Concurso Público nº 01/2026",
+  "state": "SP",
+  "city": "General Salgado",
+  "published": "2026-12-11",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3516903/2026-12-11/6e6f5cb08ff7b05526c176c2a5a40332fe749347.pdf",
+  "excerpt": "tos Oficiais PREFEITURA MUNICIPAL DE GENERAL SALGADO Avenida Antonino José de Carvalho, nº 940 – Caixa Postal 11 CEP: 15.300-007 – General Salgado - SP. Telefone / Fax: (0**17) 3461-3380 – E-mail: prefeitura@generalsalgado.sp.gov.br RESULTADO FINAL A PREFEITURA MUNICIPAL DE GENERAL SALGADO, na forma prevista no artigo 37, II, da Constituição Federal, torna pública o RESULTADO FINAL, da prova objetiva, dos candidatos inscritos, nos termos do Edital de Abertura das inscrições do Concurso Público n",
+  "source": "querido_diario"
+ },
+ {
+  "id": "upd-1c919ddccea1",
+  "examId": "48c621235c5a",
+  "type": "resultado",
+  "title": "Resultado publicado",
+  "organization": "Município de Palmital",
+  "edital": "Processo Seletivo nº 001/2026",
+  "state": "SP",
+  "city": "Palmital",
+  "published": "2026-12-11",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3535309/2026-12-11/082829e75b5c72c729d2aaa2d65556a6de5922a3.pdf",
+  "excerpt": "diante acesso restrito à \"Área do Candidato\", no endereço eletrônico www.glconsultoria.com.br. PALMITAL/SP, 10 de dezembro de 2026. LUIS GUSTAVO MENDES MORAES PREFEITO MUNICIPAL DE PALMITAL/SP PROCESSO SELETIVO SIMPLIFICADO N° 001/2026 Edital do Resultado Final Palmital/SP, 10 de dezembro de 2026 O MUNICÍPIO DE PALMITAL/SP torna público o EDITAL DO RESULTADO FINAL do PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026 conforme segue: 1. DO RESULTADO FINAL MONITOR DE CRECHE S E S S Ã O I I - A T O S D O P",
   "source": "querido_diario"
  },
  {
