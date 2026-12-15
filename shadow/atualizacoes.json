@@ -1,5 +1,19 @@
 [
  {
+  "id": "upd-85ae20ae2f46",
+  "examId": "a905270b1a7a",
+  "type": "resultado",
+  "title": "Resultado publicado",
+  "organization": "Secretaria Executiva",
+  "edital": "Concurso Público (Edital nº 18/2026)",
+  "state": "MG",
+  "city": null,
+  "published": "2026-12-15",
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=530&pagina=2",
+  "excerpt": "EDITAL Nº 20/2026 EDITAL Nº 20/2026 RESULTADO FINAL DA DISTRIBUIÇÃO DOS SERVIDORES PÚBLICOS FEDERAIS ORIUNDOS DO CONCURSO PÚBLICO NACIONAL UNIFICADO PARA AS VAGAS REGIONALIZADAS O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA AGRICULTURA E PECUÁRIA, SUBSTITUTO, no uso da competência que lhe foi subdelegada pela Portaria MAPA nº 548, de 16 de janeiro de 2023, e tendo em vista o disposto no art. 9º, caput, inciso I, e no art. 10 da Lei nº 8.112, de 11 de dezembro de 1990, na Portaria MGI Nº 3.114, de 25 d",
+  "source": "dou"
+ },
+ {
   "id": "upd-bed16e7233b8",
   "examId": "48c621235c5a",
   "type": "homologacao",
