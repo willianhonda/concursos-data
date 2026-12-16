@@ -1,5 +1,85 @@
 [
  {
+  "id": "99c8c2130790",
+  "title": "Município de Caraúbas - Processo Seletivo",
+  "deadline": "Inscrições: veja o edital",
+  "state": "RN",
+  "salary": "",
+  "vacancies": "Vagas 263",
+  "description": "Portaria nº 269/2026 – GP, de 04 de novembro de 2026, no uso de suas atribuições legais e em conformidade com o art. 37, inciso IX, da Constituição Federal, e com as Leis Municipais nº 394, de 27 de junho de 1997, e nº 1.002, de 1º de julho de 2013, torna pública a abertura de inscrições para o Processo Seletivo Público Simplificado – PSPS Público Simplificado – PSPS nº 002/2026, destinado à seleção de profissionais para contratação temporária, visando atender às necessidades excepcionais de interesse público da Secretaria Municipal do Desenvolvimento da Educação e do Desporto de Caraúbas/RN, mediante as condições estabelecidas neste Edital. 1 DAS DISPOSIÇÕES INICIAIS 1.1 O Processo Seletivo Público Simplificado – PSPS, de que trata este Edital, destina-se à seleção de profissionais para contratação temporária, visando ao atendimento das necessidades da Secretaria Municipal do Desenvolvimento da Educação e do Desporto de Caraúbas/RN, observadas a\n\nFonte: Diário Oficial dos Municípios do Estado do Rio Grande do Norte, 16/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.funvapi.com.br",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "diario_municipal",
+  "city": "Caraúbas",
+  "published": "2026-12-16",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "https://www.diariomunicipal.com.br/femurn/materia/DCA60A2B",
+  "banca": null,
+  "roles": null,
+  "education": null,
+  "areas": null,
+  "collector": "sigpub:femurn",
+  "sphere": "municipal",
+  "gazetteName": "Diário Oficial dos Municípios do Estado do Rio Grande do Norte"
+ },
+ {
+  "id": "72b5ffe3c9fb",
+  "title": "Município de Japaraiba - Processo Seletivo nº 03/2026",
+  "deadline": "Inscrições: veja o edital",
+  "state": "MG",
+  "salary": "Salário: R$ 3.492,02",
+  "vacancies": "Vagas 20",
+  "description": "e Administração e Governo, no uso de suas atribuições e com fundamento no art. 37, inciso IX, da Constituição da República; nos arts. 23 a 26 da Lei Complementar Municipal nº 016/2006; e nos arts. 232 a 238 da Lei Complementar Municipal nº 028/2009, torna pública a abertura de Processo Seletivo Simplificado para a contratação de pessoal por prazo determinado , para atender a necessidade temporária de excepcional interesse público da Secretaria Municipal de Saúde, nas condições estabelecidas neste Edital. 1. DISPOSIÇÕES PRELIMINARES 1.1 O Processo Seletivo Simplificado destina-se à seleção de candidatos para contratação temporária na função de Farmacêutico 40 horas , com lotação na Farmácia Municipal da Secretaria Municipal de Saúde, em substituição a profissional do quadro efetivo afastada, e à formação de cadastro de reserva. 1.2 Motivação. A contratação atende a necessidade temporária de excepcional interesse públ\n\nFonte: Diário Oficial dos Municípios Mineiros, 16/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.japaraiba.mg.gov.br",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "diario_municipal",
+  "city": "Japaraiba",
+  "published": "2026-12-16",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "https://www.diariomunicipal.com.br/amm-mg/materia/14D4F9D3",
+  "banca": null,
+  "roles": [
+   "Farmacêutico 40 Horas",
+   "Atuação Como Farmacêutico em Farmácia Ou Drogaria",
+   "Pública Ou Privada",
+   "0 Ponto por Mês Completo 70 Pontos A2"
+  ],
+  "education": [
+   "superior"
+  ],
+  "areas": [
+   "saude",
+   "operacional"
+  ],
+  "collector": "sigpub:amm-mg",
+  "sphere": "municipal",
+  "gazetteName": "Diário Oficial dos Municípios Mineiros"
+ },
+ {
+  "id": "3283868df777",
+  "title": "DPE DEFENSOR RN - Concurso Público",
+  "deadline": "Inscrições: 15/12/2026 a 13/01/2027",
+  "state": "RN",
+  "salary": "Salário até R$ 32.379,22",
+  "vacancies": "Vagas 10",
+  "description": "DPE DEFENSOR RN: concurso público com inscrições abertas, organizado por Cebraspe. Cargos, requisitos e valores no edital.\n\nFonte: Cebraspe, 16/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.cebraspe.org.br/concursos/DPE_RN_26_DEFENSOR",
+  "linkKind": "banca",
+  "kind": "concurso",
+  "source": "banca",
+  "city": null,
+  "published": "2026-12-16",
+  "registrationStarts": "2026-12-15",
+  "registrationEnds": "2027-01-13",
+  "banca": "Cebraspe",
+  "sphere": "estadual",
+  "collector": "cebraspe"
+ },
+ {
   "id": "f90f23c3db3e",
   "title": "Município de Palmeira - Processo Seletivo",
   "deadline": "Inscrições: 16/12/2026 a 20/01/2027",
@@ -2211,35 +2291,6 @@
   "areas": null
  },
  {
-  "id": "9a047c9ebb1c",
-  "title": "Prefeitura Municipal de Tunas - Processo Seletivo nº 031/2026",
-  "deadline": "Inscrições: 09/12/2026 a 15/12/2026",
-  "state": "RS",
-  "salary": "",
-  "vacancies": "",
-  "description": "PREFEITURA MUNICIPAL DE TUNAS - PROCESSO SELETIVO EXTRATO DE EDITAL – ABERTURA DE PROCESSO SELETIVO PROCESSO SELETIVO SIMPLIFICADO Nº 031/2026 O Município de Tunas, informa que realizará PROCESSO SELETIVO SIMPLIFICADO ANÁLISE DE CURRÍCULOS/CADASTRO RESERVA para o cargo de PROFESSORES. INSCRIÇÕES: No Setor de Recursos Humanos, na Prefeitura Municipal de Tunas, situada na Rua Carolina Schimitt, dos dias 09/12/2026 à 15/12/2026 , das 8h30min às 11h30min e das 13h30min às 17h. Maiores informações poderão ser obtidas através do telefone (51) 92003-2206. O Edital na íntegra estará disponível a partir de 09/12/2026 no mural de publicações oficiais da Prefeitura Municipal e Site do Município. Tunas, 04 de dezembro de 2026 . Paulo Henriq\n\nFonte: Diário Oficial dos Municípios do Estado do Rio Grande do Sul, 07/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.diariomunicipal.com.br/famurs/materia/DD891A62",
-  "linkKind": "diario",
-  "kind": "processo_seletivo",
-  "source": "diario_municipal",
-  "city": "Tunas",
-  "published": "2026-12-07",
-  "registrationStarts": "2026-12-09",
-  "registrationEnds": "2026-12-15",
-  "gazetteUrl": "https://www.diariomunicipal.com.br/famurs/materia/DD891A62",
-  "banca": null,
-  "roles": [
-   "Professores"
-  ],
-  "education": null,
-  "areas": [
-   "educacao"
-  ],
-  "collector": "sigpub:famurs",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios do Estado do Rio Grande do Sul"
- },
- {
   "id": "88d41388f130",
   "title": "Fundação Universidade Federal do Amapá - Concurso Público (Edital nº 11/2026)",
   "deadline": "Inscrições: 04/01/2027 a 11/01/2027",
@@ -2267,33 +2318,6 @@
   "areas": [
    "educacao"
   ]
- },
- {
-  "id": "82706aa6eb25",
-  "title": "Prefeitura Municipal de Tunas - Processo Seletivo nº 032/2026",
-  "deadline": "Inscrições: 09/12/2026 a 15/12/2026",
-  "state": "RS",
-  "salary": "",
-  "vacancies": "",
-  "description": "PREFEITURA MUNICIPAL DE TUNAS - PROCESSO SELETIVO EXTRATO DE EDITAL – ABERTURA DE PROCESSO SELETIVO PROCESSO SELETIVO SIMPLIFICADO Nº 032/2026 O Município de Tunas, informa que realizará PROCESSO SELETIVO SIMPLIFICADO ANÁLISE DE CURRÍCULOS/CADASTRO RESERVA para o cargo de MONITOR ESCOLAR. INSCRIÇÕES: No Setor de Recursos Humanos, na Prefeitura Municipal de Tunas, situada na Rua Carolina Schimitt, dos dias 09/12/2026 à 15/12/2026 , das 8h30min às 11h30min e das 13h30min às 17h. Maiores informações poderão ser obtidas através do telefone (51) 92003-2206. O Edital na íntegra estará disponível a partir de 09/12/2026 no mural de publicações oficiais da Prefeitura Municipal e Site do Município. Tunas, 04 de dezembro de 2026 . Paulo He\n\nFonte: Diário Oficial dos Municípios do Estado do Rio Grande do Sul, 07/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.diariomunicipal.com.br/famurs/materia/A83F055C",
-  "linkKind": "diario",
-  "kind": "processo_seletivo",
-  "source": "diario_municipal",
-  "city": "Tunas",
-  "published": "2026-12-07",
-  "registrationStarts": "2026-12-09",
-  "registrationEnds": "2026-12-15",
-  "gazetteUrl": "https://www.diariomunicipal.com.br/famurs/materia/A83F055C",
-  "banca": null,
-  "roles": [
-   "Monitor Escolar"
-  ],
-  "education": null,
-  "areas": null,
-  "collector": "sigpub:famurs",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios do Estado do Rio Grande do Sul"
  },
  {
   "id": "38d1fc846f02",
@@ -2708,35 +2732,6 @@
   "areas": [
    "saude",
    "educacao"
-  ]
- },
- {
-  "id": "aecf7ad11df9",
-  "title": "Prefeitura Municipal de Mogi Guaçu - Concurso Público nº 1/2026 (retificação)",
-  "deadline": "Inscrições: 03/12/2026 a 15/12/2026",
-  "state": "SP",
-  "salary": "",
-  "vacancies": "",
-  "description": "AÇÃO N° 1 1 A PREFEITURA MUNICIPAL DE MOGI GUAÇU, Estado de São Paulo, por meio da Comissão Permanente e Organizadora de Concursos Públicos e Processos Seletivos, no uso de suas atribuições legais e com fundamento no item 13.2 do Edital de Abertura de Inscrições, TORNA PÚBLICA a RETIFICAÇÃO do Edital de Abertura de Inscrições do Concurso Público nº 1/2026, publicado em 14 de novembro de 2026, nos termos a seguir. CONSIDERANDO o Ofício nº 6.375/2026 – UGI Mogi Guaçu, de 25 de novembro de 2026, por meio do qual o Conselho Regional de Engenharia e Agronomia do Estado de São Paulo (CREA-SP) requereu a adequação da remuneração inicial prevista para o emprego público de Engenheiro de Segurança do Trabalho ao salário-mínimo profissional estabelecido pela Lei Federal nº 4.950-A, de 22 de abril de 1966, e pelo art. 82 da Lei Federal nº 5.194, de 24 de dezembro de 1966; CONSIDERANDO que o vencimento básico do referido emprego é fixado em lei municipal, não sendo possível sua alt\n\nFonte: Diário Oficial de Mogi Guaçu/SP, 04/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.publiconsult.com.br",
-  "linkKind": "banca",
-  "kind": "concurso",
-  "source": "querido_diario",
-  "city": "Mogi Guaçu",
-  "published": "2026-12-04",
-  "registrationStarts": "2026-12-03",
-  "registrationEnds": "2026-12-15",
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/3530706/2026-12-04/8e6ff43c754da01609c3a8e4d8b5461a3bec8c31.pdf",
-  "banca": "Publiconsult",
-  "roles": [
-   "Engenheiro de Segurança do Trabalho (código 4)",
-   "Ficam Suprimidas Todas As Referências a Ele No",
-   "Engenheiro de Segurança do Trabalho)\"",
-   "Engenheiro de Segurança do Trabalho"
-  ],
-  "education": null,
-  "areas": [
-   "engenharia"
   ]
  },
  {
@@ -3460,31 +3455,6 @@
    "superior"
   ],
   "areas": null
- },
- {
-  "id": "35f5db4a0f41",
-  "title": "Município de Cotiporã - Processo Seletivo nº 016/2026",
-  "deadline": "Inscrições: 02/12/2026 a 15/12/2026",
-  "state": "RS",
-  "salary": "",
-  "vacancies": "",
-  "description": "GABINETE DO PREFEITO - PROCESSO SELETIVO SIMPLIFICADO Nº 016/2026 CONTRATAÇÃO TEMPORÁRIA DE AGENTE DE COMBATE A ENDEMIAS JOSÉ CARLOS BREDA, Prefeito Municipal, no uso de suas atribuições legais, torna público a realização do Processo Seletivo Simplificado 016/2026, na contratação temporária de excepcional interesse público para a função de agente de combate a endemias com carga horária de 40 horas semanais. As inscrições serão recebidas no período de 02 a 15 de dezembro de 2026, das 8h00min às 11h e das 13h30min às 16h, junto a Secretaria Municipal de Saúde e Assistência Social, sita a Rua Padre Eugênio Medicheski, nº 90, Bairro Centro. Informações pelo telefone (54) 3446-2820 e/ou no site www.cotipora.rs.gov.br. COTIPORÃ, 30 de novembro de 2026 JOSÉ CARLOS BREDA Prefeito Municipal Publicado por: Letícia Frizon\n\nFonte: Diário Oficial dos Municípios do Estado do Rio Grande do Sul, 02/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.cotipora.rs.gov.br",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "diario_municipal",
-  "city": "Cotiporã",
-  "published": "2026-12-02",
-  "registrationStarts": "2026-12-02",
-  "registrationEnds": "2026-12-15",
-  "gazetteUrl": "https://www.diariomunicipal.com.br/famurs/materia/2B215901",
-  "banca": null,
-  "roles": null,
-  "education": null,
-  "areas": null,
-  "collector": "sigpub:famurs",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios do Estado do Rio Grande do Sul"
  },
  {
   "id": "2ea059c70cb3",
@@ -4740,32 +4710,6 @@
   ]
  },
  {
-  "id": "045fe2073ce6",
-  "title": "Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais - Processo Seletivo (Edital nº 1224/2026)",
-  "deadline": "Inscrições: 25/11/2026 a 15/12/2026",
-  "state": "MG",
-  "salary": "Faixa salarial: R$ 1.679,26 - R$ 8.340,33",
-  "vacancies": "",
-  "description": "EDITAL Nº 1224/2026 PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO DE PROFESSOR VISITANTE O DIRETOR-GERAL SUBSTITUTO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA MINAS GERAIS - IFMG-CAMPUS OURO BRANCO, nos termos da Lei nº 8.745/1993, com alterações dadas pela Lei nº 9.849/99; considerando a Orientação Normativa SRH/MP nº 5, de 28/10/2009, publicada no DOU de 29/10/2009, Seção I, página 112 e Nota Técnica SRH-MP nº 487/2009; conforme a Resolução CONSUP-IFMG nº 029/2016; no uso das atribuições que lhe são conferidas pela PORTARIA Nº 4349/IFMG, DE 19 DE AGOSTO DE 2026, publicada no DOU de 20 de agosto de 2026, Seção 2, página 17, torna pública a abertura de inscrições ao PROCESSO SELETIVO SIMPLIFICADO, destinado à seleção de candidatos para contratação como PROFESSOR VISITANTE, conforme inciso IV do art. 2º da Lei 8745/93, por tempo determinado e conforme o que se segue. Área\n\nFonte: Diário Oficial da União, Seção 3, 24/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/11/2026&jornal=530&pagina=29",
-  "linkKind": "diario",
-  "kind": "processo_seletivo",
-  "source": "dou",
-  "city": null,
-  "published": "2026-11-24",
-  "registrationStarts": "2026-11-25",
-  "registrationEnds": "2026-12-15",
-  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=24/11/2026&jornal=530&pagina=29",
-  "banca": null,
-  "roles": null,
-  "education": [
-   "superior"
-  ],
-  "areas": [
-   "educacao"
-  ]
- },
- {
   "id": "f7fe1f5b2f81",
   "title": "Fundação Universidade Federal de Viçosa - Concurso Público (Edital nº 65/2026)",
   "deadline": "Inscrições: veja o edital",
@@ -5368,33 +5312,6 @@
   ],
   "areas": [
    "educacao"
-  ],
-  "collector": "sigpub:amm-mg",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios Mineiros"
- },
- {
-  "id": "f7bcaffd528b",
-  "title": "Município de Catas Altas - Processo Seletivo nº 17/2026",
-  "deadline": "Inscrições: 10/12/2026 a 15/12/2026",
-  "state": "MG",
-  "salary": "",
-  "vacancies": "",
-  "description": "cipal de Administração, no uso de suas atribuições legais e regulamentares, em consonância com o art. 37, IX da Constituição Federal, da autorização Legislativa contida na Lei Municipal nº 512/2016 e do Decreto Nº 218/2021, resolve tornar público as inscrições para o Processo Seletivo Público (PSP) Nº 17/2026, destinado ao recrutamento de pessoal, para atender à necessidade temporária e excepcional de interesse público da Secretaria Municipal de Agricultura e Meio Ambiente 1. DISPOSIÇÕES PRELIMINARES 1.1. O presente PSP visa a seleção, contratação por prazo determinado para atender necessidade das funções públicas de: AUXILIAR DE SERVIÇOS GERAIS. 1.2. A descrição da função pública, a habilitação mínima, a remuneração, a carga horária e a quantidade de vagas encontram-se previstas no ANEXO I deste edital; 1.3. A coordenação de todas as etapas do PSP, inclusive o julgamento de quaisquer recursos, será de responsabili\n\nFonte: Diário Oficial dos Municípios Mineiros, 17/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://portaltransparencia.catasaltas.mg.gov.br/",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "diario_municipal",
-  "city": "Catas Altas",
-  "published": "2026-11-17",
-  "registrationStarts": "2026-12-10",
-  "registrationEnds": "2026-12-15",
-  "gazetteUrl": "https://www.diariomunicipal.com.br/amm-mg/materia/49B614CE",
-  "banca": null,
-  "roles": null,
-  "education": null,
-  "areas": [
-   "operacional"
   ],
   "collector": "sigpub:amm-mg",
   "sphere": "municipal",
@@ -6424,33 +6341,6 @@
   "gazetteName": "Diário Oficial dos Municípios Mineiros"
  },
  {
-  "id": "04bf6c52baf7",
-  "title": "Instituto de Previdência do Município de Jundiaí - Concurso Público",
-  "deadline": "Inscrições: 16/11/2026 a 15/12/2026",
-  "state": "SP",
-  "salary": "Salário: R$ 1.300,00",
-  "vacancies": "",
-  "description": "96 | 29 de outubro de 2026 jundiai.sp.gov.br Assinado Digitalmente Página 9 IPREJUN IPREJUN - INSTITUTO DE PREVIDÊNCIA DO MUNICÍPIO DE JUNDIAI EDITAL N° 015 DE 29 DE OUTUBRO DE 2026 O IPREJUN - Instituto de Previdência do Município de Jundiaí, TORNA PÚBLICO a abertura de Concurso Público, regido pelas Instruções Especiais, parte integrante deste Edital, para provimento das vagas e dos cargos adiante descritos, sob organização e aplicação da Fundação para o Vestibular da Universidade Estadual Paulista “Júlio de Mesquita Filho” – Fundação VUNESP. INSTRUÇÕES ESPECIAIS I – DAS DISPOSIÇÕES PRELIMINARES 1.1. A organização, a aplicação e a avaliação das provas deste Concurso Público ficarão a cargo da Fundação para o Vestibular da Universidade Estadual Paulista “Júlio de Mesquita Filho” – Fundação VUNESP, obedecidas as normas deste Edital. 1.2. O Concurso Público destina-se ao provimento de vagas existentes, constantes no\n\nFonte: Diário Oficial de Jundiaí/SP, 29/10/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.vunesp.com.br",
-  "linkKind": "banca",
-  "kind": "concurso",
-  "source": "querido_diario",
-  "city": "Jundiaí",
-  "published": "2026-10-29",
-  "registrationStarts": "2026-11-16",
-  "registrationEnds": "2026-12-15",
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/3525904/2026-10-29/37f163be2793c8a6054476510a0371878d8d4eff.pdf",
-  "banca": "Medicina do Trabalho da Administração",
-  "roles": null,
-  "education": [
-   "medio",
-   "superior"
-  ],
-  "areas": [
-   "ti"
-  ]
- },
- {
   "id": "e4de18690c68",
   "title": "Município de Laranjal - Concurso Público nº 01/2026",
   "deadline": "Inscrições: 06/01/2027 a 04/02/2027",
@@ -6496,33 +6386,5 @@
   "banca": "Cebraspe",
   "sphere": "estadual",
   "collector": "cebraspe"
- },
- {
-  "id": "26c7bc938bcc",
-  "title": "Fundação Universidade Federal de Pelotas - Processo Seletivo (Edital nº 29/2026)",
-  "deadline": "Inscrições: 15/11/2026 a 15/12/2026",
-  "state": "RS",
-  "salary": "Faixa salarial: R$ 9.190,03 - R$ 24.802,62",
-  "vacancies": "",
-  "description": "EDITAL Nº 29/2026, DE 8 DE OUTUBRO DE 2026 PROCESSO SELETIVO SIMPLIFICADO PARA PROFESSOR VISITANTE A UNIVERSIDADE FEDERAL DE PELOTAS (UFPEL), no uso de suas atribuições legais e estatutárias, torna pública a abertura de inscrições para processo seletivo simplificado de Professor Visitante (Nacional ou Estrangeiro), de acordo com a Lei N. 12.772, de 28/12/2012, DOU de 31/12/12, a Lei N. 8.745, de 09/12/1993, DOU de 10/12/1993, Resolução N. 066/2024-UFPel e remuneração conforme Art. 4º § 2º da Orientação Normativa SRH/MP Nº 5, de 28 de outubro de 2009, conforme descrito a seguir: As inscrições para o processo seletivo simplificado estarão abertas para o cargo de Professor Visitante (Nacional ou Estrangeiro), para atuação no Programa de Pós-Graduação em Biotecnologia da Universidade Federal de Pelotas, conforme Art. 9 e Art. 10 da Resolução COCEPE n° 066/2024: Professor Visitante 1: par\n\nFonte: Diário Oficial da União, Seção 3, 09/10/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/10/2026&jornal=530&pagina=71",
-  "linkKind": "diario",
-  "kind": "processo_seletivo",
-  "source": "dou",
-  "city": null,
-  "published": "2026-10-09",
-  "registrationStarts": "2026-11-15",
-  "registrationEnds": "2026-12-15",
-  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/10/2026&jornal=530&pagina=71",
-  "banca": null,
-  "roles": [
-   "Professor Visitante (Nacional Ou Estrangeiro)"
-  ],
-  "education": [
-   "superior"
-  ],
-  "areas": [
-   "educacao"
-  ]
  }
 ]
