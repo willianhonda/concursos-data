@@ -82,6 +82,7 @@ jobs:
             echo "Sem mudanças no feed."
           else
             git commit -m "Atualiza concursos ($(date -u +%Y-%m-%d))"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
             git push
             echo "publicado=true" >> "$GITHUB_OUTPUT"
           fi
