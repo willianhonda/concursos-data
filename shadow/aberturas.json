@@ -195,6 +195,19 @@
   "published": "2026-12-16"
  },
  {
+  "id": "eb90a9cc2959",
+  "source": "querido_diario",
+  "territoryId": "3503158",
+  "city": "Arapeí",
+  "state": "SP",
+  "organization": "Prefeitura Municipal de Arapeí",
+  "orgType": "prefeitura",
+  "kind": "processo_seletivo",
+  "number": "3/2026",
+  "title": "Prefeitura Municipal de Arapeí - Processo Seletivo nº 003/2026",
+  "published": "2026-12-15"
+ },
+ {
   "id": "df8e42dc3767",
   "source": "dou",
   "territoryId": null,
@@ -205,6 +218,19 @@
   "kind": "processo_seletivo",
   "number": "161/2026",
   "title": "Universidade Federal Fluminense - Processo Seletivo (Edital nº 161/2026)",
+  "published": "2026-12-15"
+ },
+ {
+  "id": "dd97d66c427a",
+  "source": "querido_diario",
+  "territoryId": "3501202",
+  "city": "Álvares Florence",
+  "state": "SP",
+  "organization": "Prefeitura Municipal de Álvares Florence",
+  "orgType": "prefeitura",
+  "kind": "processo_seletivo",
+  "number": "1/2026",
+  "title": "Prefeitura Municipal de Álvares Florence - Processo Seletivo nº 001/2026",
   "published": "2026-12-15"
  },
  {
