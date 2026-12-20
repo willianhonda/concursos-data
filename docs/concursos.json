@@ -118,6 +118,33 @@
   ]
  },
  {
+  "id": "ecbc28197b79",
+  "title": "Município de Valparaíso - Processo Seletivo nº 02/2026",
+  "deadline": "Inscrições: 06/01/2027 a 08/01/2027",
+  "state": "SP",
+  "salary": "Salário: R$ 2.397,23",
+  "vacancies": "Vagas 10",
+  "description": "VIDA ESCOLAR A Secretaria Municipal de Educação de Valparaíso/SP, com fundamento no artigo 37, inciso IX, da Constituição Federal, na legislação municipal vigente e nos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência, torna pública a abertura de Processo Seletivo Simplificado de Títulos e Experiência Profissional, visando à contratação temporária e excepcional de AUXILIAR DE VIDA ESCOLAR, para atendimento de necessidade temporária de excepcional interesse público na Rede Municipal de Ensino, diante da insuficiência do quadro de apoio nas unidades de Educação Infantil. 1. DAS DISPOSIÇÕES PRELIMINARES 1.1. O presente Processo Seletivo Simplificado terá caráter exclusivamente classificatório, mediante análise objetiva de experiência profissional, formação acadêmica e cursos de qualificação. 1.2. A contratação será temporária, em regime celetista, vinculada ao Regime Geral de Previdência Social – RGPS, p\n\nFonte: Diário Oficial de Valparaíso/SP, 18/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://data.queridodiario.ok.org.br/3556305/2026-12-18/528bf12935458ff39671f5daed50b171c3d705f3.pdf",
+  "linkKind": "diario",
+  "kind": "processo_seletivo",
+  "source": "querido_diario",
+  "city": "Valparaíso",
+  "published": "2026-12-18",
+  "registrationStarts": "2027-01-06",
+  "registrationEnds": "2027-01-08",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3556305/2026-12-18/528bf12935458ff39671f5daed50b171c3d705f3.pdf",
+  "banca": null,
+  "roles": null,
+  "education": [
+   "medio",
+   "superior"
+  ],
+  "areas": [
+   "educacao"
+  ]
+ },
+ {
   "id": "dfcd77524cc5",
   "title": "Secretaria Especial da Receita Federal do Brasil - Concurso Público (Edital nº 1/2026)",
   "deadline": "Inscrições: 21/12/2026 a 04/02/2027",
@@ -275,6 +302,43 @@
   ]
  },
  {
+  "id": "8f3f3a7bab39",
+  "title": "Município de Vera Cruz - Concurso Público nº 03/2026",
+  "deadline": "Inscrições: 19/12/2026 a 17/01/2027",
+  "state": "SP",
+  "salary": "",
+  "vacancies": "",
+  "description": "INSCRIÇÕES Nº 01/2026 O Município de Vera Cruz, aqui representado pelo Prefeito Municipal Senhor RODOLFO SILVA DAVOLI, no uso de suas atribuições legais e em observância ao artigo 37 da Constituição da República Federativa do Brasil de 1988, TORNA PÚBLICO o presente Edital de abertura de inscrições do CONCURSO PÚBLICO, destinado ao provimento de cargos públicos sob o regime estatutário – Estatuto dos Funcionários Públicos Municipais de Vera Cruz (Lei nº 2.009, de 20 de fevereiro de 1992, e suas alterações) –, com vinculação ao Regime Geral de Previdência Social (RGPS), na forma discriminada abaixo: I – PREÂMBULO DO EDITAL – DISPOSIÇÕES INICIAIS 1.1. O Concurso Público, observada a legislação específica, será regido pelas regras estabelecidas no presente Edital e executado pelo INSTITUTO BRASILEIRO DE ENSINO, PESQUISA E EXTENSÃO DO PODER PÚBLICO – (INSTITUTO IBEPP), com sede na Rua Espírito Santo nº 634, Centro, Echaporã/SP, endereço elet\n\nFonte: Diário Oficial de Vera Cruz/SP, 18/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://portal.institutoibepp.com.br/",
+  "linkKind": "banca",
+  "kind": "concurso",
+  "source": "querido_diario",
+  "city": "Vera Cruz",
+  "published": "2026-12-18",
+  "registrationStarts": "2026-12-19",
+  "registrationEnds": "2027-01-17",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3556602/2026-12-18/820f210e2c8a12962603867eff0b142619576971.pdf",
+  "banca": "Instituto Brasileiro de Ensino",
+  "roles": [
+   "Operador de Máquinas Encontram-se No Anexo V Deste",
+   "Agente Comunitário de Saúde",
+   "Além dos Requisitos Previstos No Item 3",
+   "Auxiliar de Saúde Bucal",
+   "O(a) Candidato(a) Deverá Apresentar",
+   "Por Ocasião da Nomeação",
+   "Operador de Máquinas",
+   "“d” Ou “e”"
+  ],
+  "education": [
+   "fundamental",
+   "medio"
+  ],
+  "areas": [
+   "saude",
+   "operacional"
+  ]
+ },
+ {
   "id": "87468ff402b1",
   "title": "Universidade Federal de Jataí - Processo Seletivo",
   "deadline": "Inscrições: 23/01/2027 a 24/01/2027",
@@ -380,6 +444,58 @@
   "roles": null,
   "education": null,
   "areas": null
+ },
+ {
+  "id": "5f80f377a541",
+  "title": "Prefeitura Municipal de Lagoinha - Processo Seletivo nº 001/2026",
+  "deadline": "Inscrições: veja o edital",
+  "state": "SP",
+  "salary": "",
+  "vacancies": "",
+  "description": "al nº 001/2026 - Processo Seletivo Simplificado 2027 ERRATA Nº 01 AO EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026 A PREFEITURA MUNICIPAL de Lagoinha, através da Secretaria Municipal no uso de suas atribuições legais e regimentais, torna pública a presente Errata ao Edital de Abertura do Processo Seletivo Simplificado nº 001/2026, destinado às contratações temporárias para o exercício de 2027, conforme segue: 1. No Anexo I (Cronograma Previsto), no item referente à Homologação:  ONDE SE LÊ: Homologação: 14/12/2027  LEIA-SE: Homologação: 14/01/2027  2. Permanecem inalteradas e em pleno vigor as demais disposições, datas e condições estabelecidas no Edital nº 001/2026 e seus anexos. Registre-se, publique-se e cumpra-se. Lagoinha,17 de dezembro de 2026. Lucila Maria de Godoy Secretária Municipal de Lagoinha LUCILA MARIA DE GODOY:28474349842 Assinado de forma digital por\n\nFonte: Diário Oficial de Lagoinha/SP, 18/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://data.queridodiario.ok.org.br/3526308/2026-12-18/f52d4c65ada8d13ed5312efd03011efd0bf50f82.pdf",
+  "linkKind": "diario",
+  "kind": "processo_seletivo",
+  "source": "querido_diario",
+  "city": "Lagoinha",
+  "published": "2026-12-18",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3526308/2026-12-18/f52d4c65ada8d13ed5312efd03011efd0bf50f82.pdf",
+  "banca": null,
+  "roles": null,
+  "education": null,
+  "areas": null
+ },
+ {
+  "id": "52c61a833ac4",
+  "title": "Câmara Municipal de Sertãozinho - Concurso Público nº 002/2026",
+  "deadline": "Inscrições: veja o edital",
+  "state": "SP",
+  "salary": "",
+  "vacancies": "",
+  "description": "HO Estado de São Paulo 1 CONCURSO PÚBLICO N° 002/2026 EDITAL DE ANULAÇÃO PARCIAL – CARGO DE CONTADOR A Câmara Municipal de Sertãozinho, Estado de São Paulo, considerando o acolhimento da impugnação apresentada ao item 2.1 do Edital de Abertura de Inscrições do Concurso Público nº 002/2026, quanto à incompatibilidade jurídica apontada, e os fundamentos constantes do Parecer Jurídico nº 005/2026 – RH, torna pública a anulação parcial do referido Concurso Público, exclusivamente em relação ao cargo de Contador, nos seguintes termos: 1. DA ANULAÇÃO PARCIAL 1.1. Fica anulada a realização do Concurso Público nº 002/2026 exclusivamente em relação ao cargo de Contador, ficando canceladas as respectivas inscrições. 2. DA RESTITUIÇÃO DA TAXA DE INSCRIÇÃO 2.1. Fica assegurada aos candidatos inscritos para o cargo de Contador a restituição integral do valor efetivamente pago a título de taxa de inscrição. 2.\n\nFonte: Diário Oficial de Sertãozinho/SP, 18/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.vunesp.com.br",
+  "linkKind": "banca",
+  "kind": "concurso",
+  "source": "querido_diario",
+  "city": "Sertãozinho",
+  "published": "2026-12-18",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3551702/2026-12-18/e165b8d78686b2c17e3e9b449f42abf97134aa48.pdf",
+  "banca": "Vunesp",
+  "roles": [
+   "Contador a Câmara Municipal de Sertãozinho",
+   "Estado de São Paulo",
+   "Contador",
+   "Nos Seguintes Termos: 1",
+   "Ficando Canceladas As Respectivas"
+  ],
+  "education": null,
+  "areas": [
+   "administrativa"
+  ]
  },
  {
   "id": "51a25f04051e",
