@@ -1,5 +1,344 @@
 [
  {
+  "id": "e63f83b2af66",
+  "title": "Comando da Marinha - Processo Seletivo",
+  "deadline": "Inscrições: 08/01/2027 a 14/01/2027",
+  "state": "RJ",
+  "salary": "",
+  "vacancies": "Vagas 50",
+  "description": "EDITAL DE 17 DE DEZEMBRO DE 2026 PROCESSO SELETIVO DE ADMISSÃO AOS CURSOS DE FORMAÇÃO DE AQUAVIÁRIOS MOÇO DE MÁQUINAS (CFAQ-MOM-01/2027) O Centro de Instrução Almirante Graça Aranha (CIAGA) torna público que, designado pela Diretoria de Portos e Costas (DPC), representante da Autoridade Marítima para a Marinha Mercante, como órgão coordenador e executor do Processo Seletivo (PS) de Admissão aos Cursos de Formação de Aquaviários Moço de Máquinas (CFAQ-MOM-01/2027), estarão abertas as inscrições no período de 08 a 14 de Janeiro de 2027, para o doravante denominado Processo Seletivo (PS), o qual será regido pelo presente Edital. 1 - O Edital completo, com seus anexos, estará à disposição dos candidatos na Internet, no endereço www.marinha.mil.br/ciaga 2 - O PS destina-se a selecionar candidatos para o preenchimento de 50 vagas, conforme abaixo: CURSO LOCAL VAGAS INÍCIO TÉRMINO CF\n\nFonte: Diário Oficial da União, Seção 3, 21/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.marinha.mil.br/ciaga",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "dou",
+  "city": null,
+  "published": "2026-12-21",
+  "registrationStarts": "2027-01-08",
+  "registrationEnds": "2027-01-14",
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=28",
+  "banca": null,
+  "roles": null,
+  "education": [
+   "fundamental"
+  ],
+  "areas": [
+   "saude"
+  ]
+ },
+ {
+  "id": "b3ecd4933d55",
+  "title": "Universidade Federal Fluminense - Processo Seletivo (Edital nº 173/2026)",
+  "deadline": "Inscrições: 18/01/2027 a 27/01/2027",
+  "state": "RJ",
+  "salary": "",
+  "vacancies": "",
+  "description": "EDITAL Nº 173/2026 PROCESSO SELETIVO SIMPLIFICADO PARA PROFESSOR SUBSTITUTO O Reitor da Universidade Federal Fluminense, no uso de suas atribuições, torna público que estarão abertas as inscrições no Processo Seletivo Simplificado para contratação de Professor Substituto. A Seleção será realizada de acordo com a Lei nº. 8.745 de 09/12/93, alterada pela Lei nº. 9.849 de 26/10/99, Lei nº 12.425 de 17/06/11, Decreto nº 7.485 de 18/05/2011, Orientação Normativa SRH/MP nº 05, de 28/10/2009, Resolução CEP/UFF nº 264/2015, de 17/06/2015 e Resolução CEPEx n° 6.129/2026 de 08/07/2026. DEPARTAMENTO DE ENGENHARIA AGRÍCOLA E MEIO AMBIENTE - TER; Área de Concentração: MODELAGEM DE SISTEMAS AMBIENTAIS. Número de Vagas: 01 (UMA); Regime de Trabalho: 40 (QUARENTA) horas semanais; Classe: ASSISTENTE COM MESTRADO. Período de inscrição: 18/01/2027 a 27/01/2027. O Edital completo, acima mencionado\n\nFonte: Diário Oficial da União, Seção 3, 21/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://app.uff.br/cpd/processoSeletivo/listarTodos.cpd",
+  "linkKind": "edital",
+  "kind": "processo_seletivo",
+  "source": "dou",
+  "city": null,
+  "published": "2026-12-21",
+  "registrationStarts": "2027-01-18",
+  "registrationEnds": "2027-01-27",
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=90",
+  "banca": null,
+  "roles": null,
+  "education": null,
+  "areas": [
+   "educacao"
+  ]
+ },
+ {
+  "id": "7706a4e73051",
+  "title": "Agência Nacional de Proteção de Dados - Concurso Público (Edital nº 1/2026)",
+  "deadline": "Inscrições: veja o edital",
+  "state": "DF",
+  "salary": "Salário: R$ 17.726,42",
+  "vacancies": "",
+  "description": "EDITAL Nº 1 - ANPD, DE 18 DE DEZEMBRO DE 2026 CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA EM CARGOS DE ESPECIALISTA EM REGULAÇÃO DE PROTEÇÃO DE DADOS O Diretor-Presidente Interino da Agência Nacional de Proteção de Dados, tendo em vista a autorização por meio da Portaria MGI nº 5.092, de 22 de junho de 2026, e o disposto na Lei nº 8.112, de 11 de dezembro de 1990, na Lei nº 10.871, de 20 de maio de 2004, na Lei nº 13.848, de 25 de junho de 2019, na Lei nº 15.352, de 25 de fevereiro de 2026, no Decreto nº 9.739, de 28 de março de 2019, e no Decreto nº 12.881, de 18 de março de 2026, e suas respectivas alterações, torna pública a realização de concurso público para o provimento de vagas e a formação de cadastro de reserva em cargos de Especialista em Regulação de Proteção de Dados da Carreira de Regulação e Fiscalização de Proteção de Dados, mediante a\n\nFonte: Diário Oficial da União, Seção 3, 21/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "http://www.cebraspe.org.br/concursos/anpd_26",
+  "linkKind": "edital",
+  "kind": "concurso",
+  "source": "dou",
+  "city": null,
+  "published": "2026-12-21",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=161",
+  "banca": "Cebraspe",
+  "roles": [
+   "Tendo em Vista a Autorização",
+   "Que Trata Este Edital Compreenderá As Seguintes Etapas",
+   "Todas de Responsabilidade do Cebrasp",
+   "Inspeção",
+   "Fiscalização e Controle de Proteção dos Dados Pessoais",
+   "À Implementação de Políticas e À Realização de"
+  ],
+  "education": [
+   "superior"
+  ],
+  "areas": null
+ },
+ {
+  "id": "59804136be4b",
+  "title": "Município de Cotiporã - Processo Seletivo nº 015/2026",
+  "deadline": "Inscrições: 21/12/2026 a 04/01/2027",
+  "state": "RS",
+  "salary": "",
+  "vacancies": "",
+  "description": "GABINETE DO PREFEITO - PROCESSO SELETIVO SIMPLIFICADO Nº 015/2026 - EDITAL DE PROCESSO SELETIVO SIMPLIFICADO JOSÉ CARLOS BREDA, Prefeito de Cotiporã, no uso de suas atribuições legais, torna pública a realização do Processo Seletivo Simplificado 015/2026, na contratação temporária de excepcional interesse público para a função de PROFESSOR DE ANOS INICIAIS, PROFESSOR DE EDUCAÇÃO INFANTIL, PROFESSOR DE ATENDIMENTO EDUCACIONAL ESPECIALIZADO, PROFESSOR DE MATEMÁTICA, PROFESSOR DE LÍNGUA INGLESA, PROFESSOR DE ARTES, PROFESSOR DE EDUCAÇÃO FÍSICA E MONITOR ESCOLAR II (NÍVEL SUPERIOR). As inscrições serão recebidas no período de 21 de dezembro de 2026 a 04 de janeiro de 2027, das 7h30min às 11h30min e das 13h00min às 17h00min, junto à Prefeitura Municipal de Cotiporã, na Secretaria Municipal de Educação, sita a Rua Silveira Martins, nº 163. Informações pelo telefone (54) 3446-\n\nFonte: Diário Oficial dos Municípios do Estado do Rio Grande do Sul, 21/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.cotipora.rs.gov.br",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "diario_municipal",
+  "city": "Cotiporã",
+  "published": "2026-12-21",
+  "registrationStarts": "2026-12-21",
+  "registrationEnds": "2027-01-04",
+  "gazetteUrl": "https://www.diariomunicipal.com.br/famurs/materia/AA39BCBF",
+  "banca": null,
+  "roles": [
+   "Professor de ANOS Iniciais",
+   "Professor de Educação Infantil",
+   "Professor de Atendimento Educacional Especializado",
+   "Professor de Matemática",
+   "Professor de Língua Inglesa",
+   "Professor de Artes",
+   "Professor de Educação Física e Monitor Escolar II (nív"
+  ],
+  "education": [
+   "superior"
+  ],
+  "areas": [
+   "educacao"
+  ],
+  "collector": "sigpub:famurs",
+  "sphere": "municipal",
+  "gazetteName": "Diário Oficial dos Municípios do Estado do Rio Grande do Sul"
+ },
+ {
+  "id": "5250de6009bf",
+  "title": "Secretaria Nacional dos Direitos da Pessoa com Deficiência - Processo Seletivo (Edital nº 7/2026)",
+  "deadline": "Inscrições: veja o edital",
+  "state": "BR",
+  "salary": "",
+  "vacancies": "Vagas 1",
+  "description": "EDITAL Nº 7, DE 18 DE DEZEMBRO DE 2026 PROCESSO SELETIVO PARA CONTRATAÇÃO DE CONSULTORIA TÉCNICA A SECRETARIA NACIONAL DOS DIREITOS DA PESSOA COM DEFICIÊNCIA DO MINISTÉRIO DOS DIREITOS HUMANOS E DA CIDADANIA (MDHC), em parceria com a UNESCO-ORGANIZAÇÃO DAS NAÇÕES UNIDAS PARA EDUCAÇÃO, A CIÊNCIA E A CULTURA, no âmbito do Projeto 914BRZ3062 - Fortalecimento das ações de reparação a pessoas e comunidades afetadas pela política de internação e isolamento compulsórios de pessoas com hanseníase, torna pública a abertura de processo seletivo para contratação de consultoria técnica a seguir: PROCESSO Nº 00135.225611/2026-81. OBJETO: Contratação de consultoria de pessoa física, na modalidade produto, em referências culturais, usos sociais e análises territorializadas, para elaborar abordagens metodológicas participativas destinadas a identificar, organizar e analisar pontos de memória, percur\n\nFonte: Diário Oficial da União, Seção 3, 21/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://roster.brasilia.unesco.org/app/selection-process-list",
+  "linkKind": "edital",
+  "kind": "processo_seletivo",
+  "source": "dou",
+  "city": null,
+  "published": "2026-12-21",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=35",
+  "banca": null,
+  "roles": null,
+  "education": null,
+  "areas": null
+ },
+ {
+  "id": "4d5474adb71f",
+  "title": "Universidade Federal de São Paulo - Processo Seletivo (Edital nº 893/2026)",
+  "deadline": "Inscrições: 05/01/2027 a 03/02/2027",
+  "state": "SP",
+  "salary": "Faixa salarial: R$ 1.192,00 - R$ 6.157,29",
+  "vacancies": "",
+  "description": "EDITAL Nº 893, DE 17 DE DEZEMBRO DE 2026 PROCESSO SELETIVO SIMPLIFICADO PARA PROVIMENTO DE VAGA NO CARGO DE PROFESSOR DE MAGISTÉRIO SUPERIOR SUBSTITUTO Processo n° 23089.036945/2026-80 A PRÓ-REITORA DE GESTÃO COM PESSOAS DA UNIVERSIDADE FEDERAL DE SÃO PAULO, no uso de suas atribuições legais e estatutárias e considerando o que dispõe a Constituição Federal de 1988, as Leis Federais nº 7.853/1989, de 24/10/1989, nº 8.112/90, de 11/12/1990; nº 9.784, de 29/01/1999, nº 12.772, de 28/12/2012, com alterações da Lei nº 12.863, de 24/09/2013, nº 12.990/2014; nº 13.325/2016, de 29/7/2016; nº 13.656, de 30/4/2018; nº 13.709/2018, de 14/08/2018; Lei nº 13.872, de 17/9/2019; os Decretos nº 3.298/1999, de 20/12/1999; nº 6.593/2008, de 2/1/2008; nº 8.727, 28/4/2016, 9.199, de 20/11/2017, nº 9.508/2018, de 24/09/2018 e nº 9.739/2019, de 28/03/2019; as Portarias nº 243 do Ministério da Educação, de\n\nFonte: Diário Oficial da União, Seção 3, 21/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "http://concursos.unifesp.br/",
+  "linkKind": "banca",
+  "kind": "processo_seletivo",
+  "source": "dou",
+  "city": "São Paulo",
+  "published": "2026-12-21",
+  "registrationStarts": "2027-01-05",
+  "registrationEnds": "2027-02-03",
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=115",
+  "banca": null,
+  "roles": [
+   "Professor de Magistério Superior Substituto",
+   "Professor(a) Substituto(a) do Magistério Superior",
+   "Professor do Magistério Superior Substituto"
+  ],
+  "education": [
+   "superior"
+  ],
+  "areas": [
+   "educacao"
+  ]
+ },
+ {
+  "id": "3c62ef2c0900",
+  "title": "Prefeitura Municipal de Caparaó - Concurso Público nº 1/2026",
+  "deadline": "Inscrições: 22/02/2027 a 23/03/2027",
+  "state": "MG",
+  "salary": "",
+  "vacancies": "",
+  "description": "PREFEITURA MUNICIPAL DE CAPARAÓ - COMISSÃO ESPECIAL DE CONCURSO - EXTRATO DE EDITAL Nº 1/2026-CEC CONCURSO PÚBLICO PARA PROVIMENTO DE CARGOS PÚBLICOS PARA O QUADRO DE PESSOAL DO MUNICÍPIO DE CAPARAÓ/MG Concurso Público nº 1/2026 - Edital nº 1/2026-CEC EXTRATO DE PUBLICAÇÃO DO EDITAL DIÓGENIS DA SILVA MIRANDA, Prefeito do Município de Caparaó-MG, torna público a realização do Concurso Público nº 1/2026 - Edital nº 1/2026-CEC, de Prova Objetiva de Múltipla Escolha, de caráter eliminatório e classificatório, seguida, conforme o cargo, das etapas de Prova Discursiva (peça jurídica ou redação), Prova de Títulos e Prova Prática, de caráter eliminatório e/ou classificatório, para os cargos e critérios especificados no Edital, destinado a selecionar candid\n\nFonte: Diário Oficial dos Municípios Mineiros, 21/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.ibgpconcursos.com.br",
+  "linkKind": "banca",
+  "kind": "concurso",
+  "source": "diario_municipal",
+  "city": "Caparaó",
+  "published": "2026-12-21",
+  "registrationStarts": "2027-02-22",
+  "registrationEnds": "2027-03-23",
+  "gazetteUrl": "https://www.diariomunicipal.com.br/amm-mg/materia/65A4C724",
+  "banca": "IBGP",
+  "roles": null,
+  "education": null,
+  "areas": null,
+  "collector": "sigpub:amm-mg",
+  "sphere": "municipal",
+  "gazetteName": "Diário Oficial dos Municípios Mineiros"
+ },
+ {
+  "id": "3b2cbe26fbb9",
+  "title": "Universidade Federal de Rondonópolis - Concurso Público (Edital nº 19/2026)",
+  "deadline": "Inscrições: veja o edital",
+  "state": "MT",
+  "salary": "",
+  "vacancies": "",
+  "description": "EDITAL REITORIA/UFR Nº 19, DE 17 DE DEZEMBRO DE 2026 Processo nº 23853.016041/2026-20 A REITORA DA UNIVERSIDADE FEDERAL DE RONDONÓPOLIS - UFR, no uso de suas atribuições conferidas pelo Decreto Presidencial de 26 de dezembro de 2023, publicado no Diário Oficial da União (DOU), Seção 2, Edição nº 245, Página 1, em 27 de dezembro de 2023, tendo em vista o Processo nº 23853.016041/2026-20, a Constituição da República Federativa do Brasil de 1988, a Lei nº 8.112, de 11 de dezembro de 1990 e suas alterações, a Lei nº 9.784, de 29 de janeiro de 1999, a Lei nº 12.772, de 28 de dezembro de 2012 e suas alterações, a Lei nº 13.709, de 14 de agosto de 2018 e suas alterações, a Lei nº 15.142, de 3 de junho de 2025, a Portaria Interministerial MGI/MEC nº 29, de 22 de maio de 2024, o Decreto nº 9.508, de de 24 de setembro de 2018 e suas alterações, o Decreto nº 9.739, de 28 de março de 2019 e suas a\n\nFonte: Diário Oficial da União, Seção 3, 21/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://ufr.edu.br/concursos/",
+  "linkKind": "edital",
+  "kind": "concurso",
+  "source": "dou",
+  "city": null,
+  "published": "2026-12-21",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=104",
+  "banca": null,
+  "roles": [
+   "Professor do Magistério Superior",
+   "À Pesquisa e À Extensão",
+   "Bem Como As Inerentes Ao Exercício de Direção",
+   "Assessoramento",
+   "Chefia",
+   "Coordenação e Assistência Na Própria Instituição",
+   "Além Daquelas Previstas",
+   "Sendo Assim Distribuídas",
+   "Pessoas Candidatas Deverão Atender",
+   "Simultaneamente"
+  ],
+  "education": null,
+  "areas": [
+   "educacao"
+  ]
+ },
+ {
+  "id": "258d8104a2d3",
+  "title": "Instituto Federal de Educação, Ciência e Tecnologia Baiano - Processo Seletivo (Edital nº 259/2026)",
+  "deadline": "Inscrições: 23/12/2026 a 10/01/2027",
+  "state": "BA",
+  "salary": "",
+  "vacancies": "",
+  "description": "EDITAL Nº 259, DE 18 DE DEZEMBRO DE 2026 PROCESSO SELETIVO SIMPLIFICADO PARA A CONTRATAÇÃO DE PROFESSOR SUBSTITUTO A REITORA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA BAIANO, no uso das suas atribuições delegadas pelo Decreto de 20/05/2026, publicado no DOU de 21/05/2026, Seção 2, página 1,e de acordo com as disposições contidas na Lei nº 11.892, de 29/12/2008; na Lei nº 8.112/1990, de 11/12/1990; nos termos da Lei nº 8.745/93, de 9/12/1993, e suas alterações e nas demais legislações que regem a matéria, torna pública a realização de Processo Seletivo Simplificado, objetivando a contratação de Professor Substituto, por tempo determinado, conforme condições estabelecidas neste Edital, para atuar no Campus Bom Jesus da Lapa, conforme quadro abaixo: Área de atuação Nº de vagas Habilitação mínima requerida Tempo de contrato Carga horária semanal INFORMÁTICA 01 Graduaçã\n\nFonte: Diário Oficial da União, Seção 3, 21/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=39",
+  "linkKind": "diario",
+  "kind": "processo_seletivo",
+  "source": "dou",
+  "city": null,
+  "published": "2026-12-21",
+  "registrationStarts": "2026-12-23",
+  "registrationEnds": "2027-01-10",
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=39",
+  "banca": null,
+  "roles": null,
+  "education": [
+   "superior"
+  ],
+  "areas": [
+   "educacao",
+   "ti"
+  ]
+ },
+ {
+  "id": "1d34fe798e6e",
+  "title": "Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Processo Seletivo (Edital nº 357/2026)",
+  "deadline": "Inscrições: 23/12/2026 a 06/01/2027",
+  "state": "MA",
+  "salary": "",
+  "vacancies": "Vagas 1",
+  "description": "EDITAL Nº357/2026, de 18 de dezembro de 2026 PROCESSO SELETIVO PÚBLICO SIMPLIFICADO PARA CONTRATAÇÃO DE PROFESSOR SUBSTITUTO DO ENSINO BÁSICO, TÉCNICO E TECNOLÓGICO A DIRETORA-GERAL DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO MARANHÃO - CAMPUS SANTA INÊS, nomeada nos termos da Portaria n.º 5.114/2024, de 18 de novembro de 2024, publicada no Diário Oficial da União (DOU) em 19 de novembro de 2024,no uso de suas atribuições legais, torna pública a Abertura do Processo Seletivo Simplificado destinado à contratação de Professor Substituto para o Magistério do Ensino Básico, Técnico e Tecnológico, nos termos do art. 37, inciso IX, da Constituição Federal, da Lei nº 8.745, de 1993, e suas alterações, considerando o que consta no Processo nº 23249.054070.2026-18, Área/Disciplina: Engenharia Mecânica, para o IFMA-Campus Santa Inês, com provimento de 01 (uma) vaga para contratação\n\nFonte: Diário Oficial da União, Seção 3, 21/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.ifma.edu.br",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "dou",
+  "city": null,
+  "published": "2026-12-21",
+  "registrationStarts": "2026-12-23",
+  "registrationEnds": "2027-01-06",
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=47",
+  "banca": null,
+  "roles": [
+   "Professor EBTT"
+  ],
+  "education": null,
+  "areas": [
+   "educacao"
+  ]
+ },
+ {
+  "id": "1a8702c8cba0",
+  "title": "Município de Cotiporã - Processo Seletivo nº 017/2026",
+  "deadline": "Inscrições: 21/12/2026 a 04/01/2027",
+  "state": "RS",
+  "salary": "",
+  "vacancies": "",
+  "description": "/2026 - EDITAL DE PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO AUXILIAR DE EDUCAÇÃO INFANTIL, MONITOR ESCOLAR I E MONITOR ESCOLAR II (NÍVEL MÉDIO) POR PRAZO DETERMINADO. JOSÉ CARLOS BREDA, Prefeito de Cotiporã, no uso de suas atribuições legais, torna pública a realização do Processo Seletivo Simplificado 017/2026, na contratação temporária de excepcional interesse público para a função de AUXILIAR DE EDUCAÇÃO INFANTIL, MONITOR ESCOLAR I E MONITOR ESCOLAR II (NÍVEL MÉDIO). As inscrições serão recebidas no período de 21 de dezembro de 2026 a 04 de janeiro de 2027, das 7h30min às 11h30min e das 13h00min às 17h00min, junto à Prefeitura Municipal de Cotiporã, na Secretaria Municipal de Educação, sita a Rua Silveira Martins, nº 163. Informações pelo telefone (54) 3446-2831 e/ou no site www.cotipora.rs.gov.br. COTIPORÃ , 18 de dezembro de 2026. JOSÉ CARLOS BREDA Prefeito de Cotiporã Publicado por: Letícia Frizon\n\nFonte: Diário Oficial dos Municípios do Estado do Rio Grande do Sul, 21/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.cotipora.rs.gov.br",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "diario_municipal",
+  "city": "Cotiporã",
+  "published": "2026-12-21",
+  "registrationStarts": "2026-12-21",
+  "registrationEnds": "2027-01-04",
+  "gazetteUrl": "https://www.diariomunicipal.com.br/famurs/materia/3677D619",
+  "banca": null,
+  "roles": [
+   "Auxiliar de Educação Infantil",
+   "Monitor Escolar I e Monitor Escolar II (nível Médio)"
+  ],
+  "education": [
+   "medio"
+  ],
+  "areas": null,
+  "collector": "sigpub:famurs",
+  "sphere": "municipal",
+  "gazetteName": "Diário Oficial dos Municípios do Estado do Rio Grande do Sul"
+ },
+ {
+  "id": "04cd7497c658",
+  "title": "Comando da Marinha - Processo Seletivo",
+  "deadline": "Inscrições: 18/01/2027 a 29/01/2027",
+  "state": "BR",
+  "salary": "",
+  "vacancies": "Vagas 240",
+  "description": "EDITAL PROCESSO SELETIVO DE ADMISSÃO AOS CURSOS DE FORMAÇÃO DE AQUAVIÁRIOS MOÇO DE MÁQUINAS (CFAQ-MOM-1 e 2/2027 e 2028) E MARINHEIRO FLUVIAL DE MÁQUINAS - NÍVEL 3 (CFAQ-MFM-1 e 2 /2027 e 2028) O Centro de Instrução Almirante Braz de Aguiar (CIABA) torna público que, designado pela Diretoria de Portos e Costas (DPC), representante da Autoridade Marítima para a Marinha Mercante, como Órgão Executor do Processo Seletivo (PS) de Admissão aos Cursos de Formação de Aquaviários - Moço de Máquinas (CFAQ-MOM-1e2/2027 e 2028) e Curso de Formação de Aquaviários - Marinheiro Fluvial de Máquinas - Nível 3 (CFAQ-MFM-1 e 2/2027 e 2028) do ano de 2027, estarão abertas as inscrições no período de 18 a 29 de Janeiro de 2027, para o doravante denominado Processo Seletivo (PS), o qual será regido pelo presente Edital. 1 - O Edital completo, com seus anexos, estará à disposição dos candidatos na Interne\n\nFonte: Diário Oficial da União, Seção 3, 21/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.marinha.mil.br/ciaba",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "dou",
+  "city": null,
+  "published": "2026-12-21",
+  "registrationStarts": "2027-01-18",
+  "registrationEnds": "2027-01-29",
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=26",
+  "banca": null,
+  "roles": null,
+  "education": [
+   "fundamental"
+  ],
+  "areas": [
+   "saude"
+  ]
+ },
+ {
   "id": "a06d85eacd8a",
   "title": "Prefeitura de Barão de Cocais - Processo Seletivo nº 04/2026",
   "deadline": "Inscrições: 07/12/2026 a 21/12/2026",
@@ -2827,32 +3166,6 @@
   ]
  },
  {
-  "id": "ae97782b2fa5",
-  "title": "Instituto Federal de Educação, Ciência e Tecnologia Catarinense - Processo Seletivo (Edital nº 103/2026)",
-  "deadline": "Inscrições: 10/12/2026 a 20/12/2026",
-  "state": "SC",
-  "salary": "",
-  "vacancies": "Vagas 96",
-  "description": "EDITAL Nº 103/CAMDP/IFC, DE 7 DE DEZEMBRO DE 2026 EXTRATO DE EDITAL N° 103/CAMDP/IFC/2026, DE 07/12/2026 O Pró-Reitor substituto de Desenvolvimento, Inclusão, Diversidade e Assistência à Pessoa do Instituto Federal de Educação, Ciência e Tecnologia Catarinense - IFC, no uso de suas atribuições legais, da competência que foi subdelegada pela Portaria nº 334/2024 e nos termos da Lei n° 8.745 de 09/12/1993 e da Resolução nº 048-CONSUPER/2014, torna pública a abertura de inscrições com vista ao Processo Seletivo Simplificado para contratação de Professor Substituto, por tempo determinado, para atender as demandas do Instituto Federal Catarinense - Campus Fraiburgo Período de Inscrição: 10/12/2026 a 20/12/2026. Caso não haja candidatos inscritos no período acima especificado, o prazo de inscrição poderá ser prorrogado, iniciando em dia útil. Locais e horário: A inscrição será efetuada exc\n\nFonte: Diário Oficial da União, Seção 3, 09/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://editais.ifc.edu.br",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "dou",
-  "city": null,
-  "published": "2026-12-09",
-  "registrationStarts": "2026-12-10",
-  "registrationEnds": "2026-12-20",
-  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09/12/2026&jornal=530&pagina=103",
-  "banca": null,
-  "roles": null,
-  "education": [
-   "superior"
-  ],
-  "areas": [
-   "educacao"
-  ]
- },
- {
   "id": "acd21a5b5773",
   "title": "Prefeitura Municipal de Goioxim - Processo Seletivo nº 002/2026",
   "deadline": "Inscrições: 10/12/2026 a 03/01/2027",
@@ -3187,32 +3500,6 @@
   ]
  },
  {
-  "id": "a1587b55f606",
-  "title": "Fundação Universidade Federal de Sergipe - Processo Seletivo (Edital nº 10/2026)",
-  "deadline": "Inscrições: 09/12/2026 a 20/12/2026",
-  "state": "SE",
-  "salary": "",
-  "vacancies": "Vagas 14",
-  "description": "EDITAL Nº 10, DE 7 DE DEZEMBRO DE 2026 A Pró-Reitoria de Gestão com Pessoas da Universidade Federal de Sergipe comunica que estarão abertas as inscrições para o Processo Seletivo Simplificado para contratação de Professor Substituto. Período de inscrições: 09/12/2026 a 20/12/2026. Total de vagas: 14 vagas. Departamentos/Núcleos: Campus do Sertão: Agroindústria, Medicina Veterinária; Campus de Itabaiana: Letras; Campus de Lagarto: Medicina, Terapia Ocupacional; Campus de São Cristóvão: Biologia, Ciências da Informação, Geologia, Música, Psicologia; Campus de Aracaju: Odontologia. Edital na íntegra no endereço eletrônico: cmop.ufs.br (menu \"Concursos e Seleções\"). Jailton de Jesus Costa Pró-Reitor de Gestão com Pessoas\n\nFonte: Diário Oficial da União, Seção 3, 08/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=92",
-  "linkKind": "diario",
-  "kind": "processo_seletivo",
-  "source": "dou",
-  "city": null,
-  "published": "2026-12-08",
-  "registrationStarts": "2026-12-09",
-  "registrationEnds": "2026-12-20",
-  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=92",
-  "banca": null,
-  "roles": null,
-  "education": null,
-  "areas": [
-   "saude",
-   "educacao",
-   "engenharia"
-  ]
- },
- {
   "id": "a0a0ea6a874c",
   "title": "Universidade Federal do Cariri - Concurso Público (Edital nº 63/2026)",
   "deadline": "Inscrições: 14/12/2026 a 30/12/2026",
@@ -3339,32 +3626,6 @@
   "registrationStarts": "2026-12-08",
   "registrationEnds": "2027-01-16",
   "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=43",
-  "banca": null,
-  "roles": null,
-  "education": [
-   "superior"
-  ],
-  "areas": [
-   "educacao"
-  ]
- },
- {
-  "id": "1d24b0966527",
-  "title": "Instituto Federal de Educação, Ciência e Tecnologia Baiano - Processo Seletivo (Edital nº 243/2026)",
-  "deadline": "Inscrições: 10/12/2026 a 20/12/2026",
-  "state": "BA",
-  "salary": "",
-  "vacancies": "",
-  "description": "EDITAL Nº 243, DE 7 DE DEZEMBRO DE 2026 PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO DE PROFESSOR SUBSTITUTO - CAMPUS VALENÇA ESPÉCIE: A REITORA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA BAIANO, no uso das suas atribuições delegadas pelo Decreto de 20/05/2026, publicado no DOU de 21/05/2026, Seção 2, página 1, e de acordo com as disposições contidas na Lei nº 11.892, de 29/12/2008 e Lei nº 8.112/1990, e de acordo com o disposto no artigo 37, inciso IX da Constituição Federal, dos preceitos específicos da Lei nº 8.745, de 09.12.93 (DOU de 10/12/93) com suas alterações e do disposto no artigo 07, inciso II do Decreto nº 7.312, de 22.09.10 (DOU de 23/09/10), TORNA PÚBLICA a realização de Processo Seletivo Simplificado, dirigido à contratação, por tempo determinado, de Professor Substituto para o Campus Valença, Área Língua Portuguesa e Educação Física, Processo n° 23336.25\n\nFonte: Diário Oficial da União, Seção 3, 08/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=37",
-  "linkKind": "diario",
-  "kind": "processo_seletivo",
-  "source": "dou",
-  "city": null,
-  "published": "2026-12-08",
-  "registrationStarts": "2026-12-10",
-  "registrationEnds": "2026-12-20",
-  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=37",
   "banca": null,
   "roles": null,
   "education": [
@@ -4221,34 +4482,6 @@
   "roles": null,
   "education": null,
   "areas": null
- },
- {
-  "id": "0d9cd0c81042",
-  "title": "Prefeitura Municipal de Charqueada - Concurso Público nº 004/2026",
-  "deadline": "Inscrições: 04/12/2026 a 20/12/2026",
-  "state": "SP",
-  "salary": "Faixa salarial: R$ 2.500,00 - R$ 9.000,00",
-  "vacancies": "",
-  "description": "/ Processo Seletivo PREFEITURA DO MUNICÍPIO DE CHARQUEADA ESTADO DE SÃO PAULO 1 EDITAL DE ABERTURA CONCURSO PÚBLICO Nº 004/2026 A Prefeitura Municipal de Charqueada, Estado de São Paulo, torna público que realizará, na forma prevista no artigo 37 da Constituição Federal, a abertura de inscrições ao CONCURSO PÚBLICO DE PROVAS para o preenchimento de vagas dos empregos abaixo especificados providos pelo Regime Celetista. O Concurso Público será regido pelas instruções especiais constantes do presente instrumento elaborado em conformidade com os ditames da Legislação Federal e Municipal, vigentes e pertinentes. CAPÍTULO 1 - DAS DISPOSIÇÕES PRELIMINARES 1.1- A organização, aplicação e correção do Concurso Público serão de responsabilidade da CONSESP – Concursos, Residências Médicas, Avaliações e Pesquisas Ltda. 1.2- É de responsabilidade exclusiva do candidato acompanhar as publicações de TODOS os atos, editais, resultados, convocações\n\nFonte: Diário Oficial de Charqueada/SP, 04/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.consesp.com.br",
-  "linkKind": "banca",
-  "kind": "concurso",
-  "source": "querido_diario",
-  "city": "Charqueada",
-  "published": "2026-12-04",
-  "registrationStarts": "2026-12-04",
-  "registrationEnds": "2026-12-20",
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/3511706/2026-12-04/ffe2da2ed122a5500dd2f5879731a9a857c67392.pdf",
-  "banca": "Consesp",
-  "roles": null,
-  "education": [
-   "medio"
-  ],
-  "areas": [
-   "saude",
-   "educacao",
-   "assistencia_social"
-  ]
  },
  {
   "id": "c584eab81a4e",
@@ -5841,38 +6074,6 @@
   ]
  },
  {
-  "id": "328efd10c9d0",
-  "title": "Prefeitura Municipal de Iepê - Concurso Público nº 001/2026 (retificação)",
-  "deadline": "Inscrições: 23/11/2026 a 20/12/2026",
-  "state": "SP",
-  "salary": "Faixa salarial: R$ 1.732,90 - R$ 6.520,36",
-  "vacancies": "",
-  "description": "................................................................. RETIFICAÇÃO 1 EDITAL DE ABERTURA CONCURSO PÚBLICO Nº 001/2026 ANEXO IV MAPA – LOCALIDADES PSF I, PSF II E PSF III A Prefeitura Municipal de Iepê, Estado de São Paulo, torna pública a Retificação 1 do edital de abertura de inscrições ao CONCURSO PÚBLICO DE PROVAS E PROVAS E TÍTULOS para o preenchimento de vagas dos cargos abaixo especificados providos pelo Regime Jurídico Estatuário, de acordo com o art. 2° da Lei Complementar n° 013/2009, de 19 outubro de 2009 e o Inciso II, do Art. 50 da Lei Complementar n° 050/2019 de 17/10/2019. A presente retificação ALTERA o item 9.1 – Pontuação para Doutorado, 11.6.1 e o Anexo IV – Mapa de divisão territorial para os cargos de Agentes Comunitários de Saúde, conforme segue: 9.1- (...) ESPECIFICAÇÃO DOS TÍTULOS VALOR Doutorado 04 (quatro) pontos - máximo um título 11.6.1- O(a) candidato(a) que não alcançar a nota mínima prevista no it\n\nFonte: Diário Oficial de Iepê/SP, 24/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.consesp.com.br",
-  "linkKind": "banca",
-  "kind": "concurso",
-  "source": "querido_diario",
-  "city": "Iepê",
-  "published": "2026-11-24",
-  "registrationStarts": "2026-11-23",
-  "registrationEnds": "2026-12-20",
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/3519907/2026-11-24/7af49e4cc3ef016230a039a53422c6b0582c6056.pdf",
-  "banca": "Consesp",
-  "roles": [
-   "Agentes Comunitários de Saúde",
-   "Agente Comunitário de Saúde Deverão Se Inscrever"
-  ],
-  "education": [
-   "fundamental",
-   "medio",
-   "tecnico",
-   "superior"
-  ],
-  "areas": [
-   "saude"
-  ]
- },
- {
   "id": "13bebfd32d93",
   "title": "Tribunal Regional do Trabalho da 15ª Região - Concurso Público (Edital nº 31/2026)",
   "deadline": "Inscrições: veja o edital",
@@ -7321,34 +7522,6 @@
   "collector": "sigpub:amp",
   "sphere": "municipal",
   "gazetteName": "Diário Oficial dos Municípios do Paraná"
- },
- {
-  "id": "d24f0aa826cf",
-  "title": "Município de Contagem - Concurso Público nº 01/2025 (retificação)",
-  "deadline": "Inscrições: veja o edital",
-  "state": "MG",
-  "salary": "",
-  "vacancies": "",
-  "description": "da o arredondamento das frações resultantes da aplicação dos percentuais definidos para cada cota; e considerando que é prerrogativa da Administração Pública, sob o princípio da autotutela administrativa, corrigir os atos administrativos editados, torna pública a presente Retificação ao Edital de Abertura do Concurso Público. 1 - O quadro de vagas do subitem 2.1 do Edital nº 01/2025 passa a viger com as seguintes alterações relacionadas à distribuição das vagas por modalidade de concorrência: Cargo Total AC PcD PP IND QUI Observação Cargos de Nível Fundamental e Médio Auxiliar de Laboratório 1 1 - - - - Sem alteração Auxiliar de Saúde Bucal 23 13 2 7 1 - Ajuste Assistente Administrativo – 30hs 15 8 2 4 - 1 Ajuste Assistente Administrativo – 40hs 70 39 8 19 3 1 Ajuste Cargos de Nível Médio Técnico Técnico em Enfermagem – 30hs 64 36 7 16 3 2 Ajuste Técnico em Enfermagem – 40hs 73 41 9 18 3 2 Ajuste Técnico em Laboratório 1 1 - - - - Sem alteraçã\n\nFonte: Diário Oficial de Contagem/MG, 05/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.contagem.mg.gov.br",
-  "linkKind": "orgao",
-  "kind": "concurso",
-  "source": "querido_diario",
-  "city": "Contagem",
-  "published": "2026-11-05",
-  "registrationStarts": null,
-  "registrationEnds": null,
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/3118601/2026-11-05/05ebe90985050a7665222228d1603923b8c4f1a4.pdf",
-  "banca": null,
-  "roles": [
-   "Associar Uma Pessoa Ou Entidade a Uma Chave Pública"
-  ],
-  "education": [
-   "fundamental",
-   "medio",
-   "superior"
-  ],
-  "areas": null
  },
  {
   "id": "082379fbdc6c",
