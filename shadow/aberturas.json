@@ -1,5 +1,96 @@
 [
  {
+  "id": "b3ecd4933d55",
+  "source": "dou",
+  "territoryId": null,
+  "city": null,
+  "state": "RJ",
+  "organization": "Universidade Federal Fluminense",
+  "orgType": null,
+  "kind": "processo_seletivo",
+  "number": "173/2026",
+  "title": "Universidade Federal Fluminense - Processo Seletivo (Edital nº 173/2026)",
+  "published": "2026-12-21"
+ },
+ {
+  "id": "7706a4e73051",
+  "source": "dou",
+  "territoryId": null,
+  "city": null,
+  "state": "DF",
+  "organization": "Agência Nacional de Proteção de Dados",
+  "orgType": null,
+  "kind": "concurso",
+  "number": "1/2026",
+  "title": "Agência Nacional de Proteção de Dados - Concurso Público (Edital nº 1/2026)",
+  "published": "2026-12-21"
+ },
+ {
+  "id": "5250de6009bf",
+  "source": "dou",
+  "territoryId": null,
+  "city": null,
+  "state": "BR",
+  "organization": "Secretaria Nacional dos Direitos da Pessoa com Deficiência",
+  "orgType": null,
+  "kind": "processo_seletivo",
+  "number": "7/2026",
+  "title": "Secretaria Nacional dos Direitos da Pessoa com Deficiência - Processo Seletivo (Edital nº 7/2026)",
+  "published": "2026-12-21"
+ },
+ {
+  "id": "4d5474adb71f",
+  "source": "dou",
+  "territoryId": null,
+  "city": "São Paulo",
+  "state": "SP",
+  "organization": "Universidade Federal de São Paulo",
+  "orgType": null,
+  "kind": "processo_seletivo",
+  "number": "893/2026",
+  "title": "Universidade Federal de São Paulo - Processo Seletivo (Edital nº 893/2026)",
+  "published": "2026-12-21"
+ },
+ {
+  "id": "3b2cbe26fbb9",
+  "source": "dou",
+  "territoryId": null,
+  "city": null,
+  "state": "MT",
+  "organization": "Universidade Federal de Rondonópolis",
+  "orgType": null,
+  "kind": "concurso",
+  "number": "19/2026",
+  "title": "Universidade Federal de Rondonópolis - Concurso Público (Edital nº 19/2026)",
+  "published": "2026-12-21"
+ },
+ {
+  "id": "258d8104a2d3",
+  "source": "dou",
+  "territoryId": null,
+  "city": null,
+  "state": "BA",
+  "organization": "Instituto Federal de Educação, Ciência e Tecnologia Baiano",
+  "orgType": null,
+  "kind": "processo_seletivo",
+  "number": "259/2026",
+  "title": "Instituto Federal de Educação, Ciência e Tecnologia Baiano - Processo Seletivo (Edital nº 259/2026)",
+  "published": "2026-12-21"
+ },
+ {
+  "id": "1d34fe798e6e",
+  "source": "dou",
+  "territoryId": null,
+  "city": null,
+  "state": "MA",
+  "organization": "Instituto Federal de Educação, Ciência e Tecnologia do Maranhão",
+  "orgType": null,
+  "kind": "processo_seletivo",
+  "number": "357/2026",
+  "title": "Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Processo Seletivo (Edital nº 357/2026)",
+  "published": "2026-12-21"
+ },
+ {
   "id": "f1e3877c4533",
   "source": "dou",
   "territoryId": null,
@@ -10,6 +101,19 @@
   "kind": "processo_seletivo",
   "number": "170/2026",
   "title": "Universidade Federal Fluminense - Processo Seletivo (Edital nº 170/2026)",
+  "published": "2026-12-18"
+ },
+ {
+  "id": "ecbc28197b79",
+  "source": "querido_diario",
+  "territoryId": "3556305",
+  "city": "Valparaíso",
+  "state": "SP",
+  "organization": "Município de Valparaíso",
+  "orgType": "prefeitura",
+  "kind": "processo_seletivo",
+  "number": "2/2026",
+  "title": "Município de Valparaíso - Processo Seletivo nº 02/2026",
   "published": "2026-12-18"
  },
  {
@@ -91,6 +195,19 @@
   "published": "2026-12-18"
  },
  {
+  "id": "8f3f3a7bab39",
+  "source": "querido_diario",
+  "territoryId": "3556602",
+  "city": "Vera Cruz",
+  "state": "SP",
+  "organization": "Município de Vera Cruz",
+  "orgType": "prefeitura",
+  "kind": "concurso",
+  "number": "3/2026",
+  "title": "Município de Vera Cruz - Concurso Público nº 03/2026",
+  "published": "2026-12-18"
+ },
+ {
   "id": "7db59b2981ea",
   "source": "dou",
   "territoryId": null,
@@ -114,6 +231,32 @@
   "kind": "processo_seletivo",
   "number": "20/2026",
   "title": "Fundação Universidade do Amazonas - Processo Seletivo (Edital nº 20/2026)",
+  "published": "2026-12-18"
+ },
+ {
+  "id": "5f80f377a541",
+  "source": "querido_diario",
+  "territoryId": "3526308",
+  "city": "Lagoinha",
+  "state": "SP",
+  "organization": "Prefeitura Municipal de Lagoinha",
+  "orgType": "prefeitura",
+  "kind": "processo_seletivo",
+  "number": "1/2026",
+  "title": "Prefeitura Municipal de Lagoinha - Processo Seletivo nº 001/2026",
+  "published": "2026-12-18"
+ },
+ {
+  "id": "52c61a833ac4",
+  "source": "querido_diario",
+  "territoryId": "3551702",
+  "city": "Sertãozinho",
+  "state": "SP",
+  "organization": "Câmara Municipal de Sertãozinho",
+  "orgType": "camara",
+  "kind": "concurso",
+  "number": "2/2026",
+  "title": "Câmara Municipal de Sertãozinho - Concurso Público nº 002/2026",
   "published": "2026-12-18"
  },
  {

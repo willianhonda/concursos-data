@@ -1,5 +1,33 @@
 [
  {
+  "id": "upd-e7f8a74ad180",
+  "examId": "994866ff21dd",
+  "type": "homologacao",
+  "title": "Concurso homologado",
+  "organization": "Instituto Benjamin Constant",
+  "edital": "Processo Seletivo (Edital nº 39/2026)",
+  "state": "RJ",
+  "city": null,
+  "published": "2026-12-21",
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=36",
+  "excerpt": "EDITAL EDITAL HOMOLOGAÇÃO DO RESULTADO FINAL DO PROCESSO SELETIVO A DIRETORA-GERAL SUBSTITUTA DO INSTITUTO BENJAMIN CONSTANT, no uso de suas atribuições legais, mediante as condições estipuladas neste Edital, seus anexos e demais disposições legais aplicáveis, TORNA PÚBLICO o EDITAL DE HOMOLOGAÇÃO DO RESULTADO FINAL DO PROCESSO SELETIVO aberto pelo Edital nº 39/2026: Especialidade: Glaucoma Ordem classificatória: 1º Documento: 102.xxx.xxx-43 Nota AV. I: 15 / Nota AV. II: 15 / Nota AV. III: 24 / ",
+  "source": "dou"
+ },
+ {
+  "id": "upd-81f2340f7e5f",
+  "examId": "e125656a4e15",
+  "type": "homologacao",
+  "title": "Concurso homologado",
+  "organization": "Instituto Federal de Educação, Ciência e Tecnologia do Ceará",
+  "edital": "Processo Seletivo (Edital nº 4/2026)",
+  "state": "CE",
+  "city": null,
+  "published": "2026-12-21",
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=44",
+  "excerpt": "EDITAL Nº 35 DE 18 DE DEZEMBRO DE 2026 EDITAL Nº 35 DE 18 DE DEZEMBRO DE 2026 HOMOLOGAÇÃO DO RESULTADO FINAL DO PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO DE PROFESSOR SUBSTITUTO CAMPUS LIMOEIRO DO NORTE O DIRETOR-GERAL DO CAMPUS LIMOEIRO DO NORTE DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO CEARÁ (IFCE), nomeado pela Portaria nº 1.185/GABR/REITORIA, de 25 de fevereiro de 2025, publicada no Diário Oficial da União (DOU) de 26 de fevereiro de 2025, Seção 2, página 19 Resolve: Ho",
+  "source": "dou"
+ },
+ {
   "id": "upd-ed5943b474ba",
   "examId": "ea85cb59f2b8",
   "type": "homologacao",
@@ -40,6 +68,20 @@
   "gazetteUrl": "https://data.queridodiario.ok.org.br/4320701/2026-12-18/5c983dba93eb70dc6f6d08f95e3067f47d985c92.pdf",
   "excerpt": "026. Luiz Affonso Trevisan, Prefeito Municipal. Registre-se e publique-se em 17/12/2026. Diego Batista da Silva, Secretário de Administração e Finanças. Edital Edital 196/2026, de 18/12/2026 EDITAL Nº 196/2026 DE PUBLICAÇÃO DO RESULTADO PRELIMINAR DO PROCESSO SELETIVO SIMPLIFICADO – EDITAL Nº 167/2026, PARA CONTRATAÇÃO POR TEMPO DETERMINADO DE PROFESSORES DE ANOS FINAIS. O Prefeito Municipal de Sobradinho, Estado do Rio Grande do Sul, no uso de suas atribuições legais, torna pública a divulgação",
   "source": "querido_diario"
+ },
+ {
+  "id": "upd-39dafaf20d25",
+  "examId": "49c60193c298",
+  "type": "homologacao",
+  "title": "Concurso homologado",
+  "organization": "Instituto Federal de Educação, Ciência e Tecnologia do Ceará",
+  "edital": "Processo Seletivo (Edital nº 30/2026)",
+  "state": "CE",
+  "city": null,
+  "published": "2026-12-18",
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=530&pagina=69",
+  "excerpt": "EDITAL Nº 33, DE 17 DE DEZEMBRO DE 2026 EDITAL Nº 33, DE 17 DE DEZEMBRO DE 2026 HOMOLOGAÇÃO DO RESULTADO FINAL DO PROCESSO SELETIVO SIMPLIFICADO O DIRETOR GERAL DO CAMPUS PARACURU DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO CEARÁ (IFCE), no uso de suas atribuições conferidas pela Portaria Normativa nº 81/GABR/REITORIA, de 08 de agosto de 2023, resolve: Homologar o resultado final do Processo Seletivo Simplificado para contratação de professor substituto do Instituto Federal de Educ",
+  "source": "dou"
  },
  {
   "id": "upd-a8b1aab30ac6",
