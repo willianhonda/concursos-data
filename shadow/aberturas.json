@@ -1,5 +1,18 @@
 [
  {
+  "id": "cfdc9694f300",
+  "source": "querido_diario",
+  "territoryId": "3301504",
+  "city": "Cordeiro",
+  "state": "RJ",
+  "organization": "Município de Cordeiro",
+  "orgType": "prefeitura",
+  "kind": "processo_seletivo",
+  "number": "1/2026",
+  "title": "Município de Cordeiro - Processo Seletivo nº 001/2026",
+  "published": "2026-12-24"
+ },
+ {
   "id": "9e79bb69a964",
   "source": "dou",
   "territoryId": null,
@@ -156,6 +169,19 @@
   "published": "2026-12-23"
  },
  {
+  "id": "169217bf00eb",
+  "source": "querido_diario",
+  "territoryId": "4320701",
+  "city": "Sobradinho",
+  "state": "RS",
+  "organization": "Município de Sobradinho",
+  "orgType": "prefeitura",
+  "kind": "processo_seletivo",
+  "number": "200/2026",
+  "title": "Município de Sobradinho - Processo Seletivo nº 200/2026",
+  "published": "2026-12-23"
+ },
+ {
   "id": "eba3ccfb5b2c",
   "source": "dou",
   "territoryId": null,
@@ -218,6 +244,19 @@
   "kind": "processo_seletivo",
   "number": "178/2026",
   "title": "Universidade Federal Fluminense - Processo Seletivo (Edital nº 178/2026)",
+  "published": "2026-12-22"
+ },
+ {
+  "id": "338a1a78448f",
+  "source": "querido_diario",
+  "territoryId": "3513603",
+  "city": "Cunha",
+  "state": "SP",
+  "organization": "Prefeitura Municipal da Estância Climática de Cunha",
+  "orgType": "prefeitura",
+  "kind": "processo_seletivo",
+  "number": "1/2025",
+  "title": "Prefeitura Municipal da Estância Climática de Cunha - Processo Seletivo nº 01/2025",
   "published": "2026-12-22"
  },
  {
