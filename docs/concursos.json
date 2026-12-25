@@ -31,6 +31,33 @@
   "gazetteName": "Diario Municipal de Goiás"
  },
  {
+  "id": "cfdc9694f300",
+  "title": "Município de Cordeiro - Processo Seletivo nº 001/2026",
+  "deadline": "Inscrições: 05/01/2027 a 06/01/2027",
+  "state": "RJ",
+  "salary": "",
+  "vacancies": "Vagas 55",
+  "description": "DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026 CONTRATAÇÃO TEMPORÁRIA DE PROFISSIONAIS DE APOIO ESCOLAR A PREFEITURA DO MUNICÍPIO DE CORDEIRO/RJ, por intermédio da Secretaria Municipal de Educação, no uso de suas atribuições legais, torna pública a realização do PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026, com fundamento no art. 37, inciso IX, da Constituição Federal de 1988, nas Leis Municipais nº 2.881/2025, nº 3.064/2026 e nº 3.065/2026, na Lei Federal nº 13.146/2015 (Lei Brasileira de Inclusão) e nos Decretos Federais nº 12.686/2025 e nº 12.773/2025, visando à contratação temporária por prazo determinado e à formação de cadastro de reserva para a função de Profissional de Apoio Escolar, mediante as normas e condições estabelecidas neste Edital. 1. DAS DISPOSIÇÕES PRELIMINARES 1.1. O presente Processo Seletivo Simplificado será regido por este Edital, por editais complementares ou re\n\nFonte: Diário Oficial de Cordeiro/RJ, 24/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.cordeiro.rj.gov.br",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "querido_diario",
+  "city": "Cordeiro",
+  "published": "2026-12-24",
+  "registrationStarts": "2027-01-05",
+  "registrationEnds": "2027-01-06",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3301504/2026-12-24/ea4e19065973471fe6a857565715ff7db5b296e1.pdf",
+  "banca": null,
+  "roles": [
+   "Profissional de Apoio Escolar",
+   "Profissional de Apoio Escolar Aplicar-se-ão"
+  ],
+  "education": [
+   "medio"
+  ],
+  "areas": null
+ },
+ {
   "id": "9e79bb69a964",
   "title": "Fundação Universidade de Brasília - Concurso Público (Edital nº 89/2026)",
   "deadline": "Inscrições: veja o edital",
@@ -627,6 +654,34 @@
   "areas": null
  },
  {
+  "id": "2db68202a628",
+  "title": "Prefeitura Municipal de Aparecida - Concurso Público (retificação)",
+  "deadline": "Inscrições: 28/12/2026 a 28/01/2027",
+  "state": "SP",
+  "salary": "Faixa salarial: R$ 3.177,69 - R$ 3.645,99",
+  "vacancies": "",
+  "description": "................................................................................................................................. PREFEITURA MUNICIPAL DE APARECIDA CONCURSO PÚBLICO 02/2026 Página 1 de 4 RETIFICAÇÃO Nº 1 DO EDITAL DE ABERTURA DE INSCRIÇÕES PARA CONCURSO PÚBLICO PREFEITURA MUNICIPAL DE APARECIDA – CONCURSO PÚBLICO 02/2026 O Prefeito do Município de Aparecida, Estado de São Paulo, no uso das atribuições que lhe são conferidas pela legislação em vigor, torna pública a retificação do Edital de Abertura de Inscrições para Concurso Público 02/2026, conforme segue. 1. DAS RETIFICAÇÕES 1.1 No Capítulo 2. DOS CARGOS, item 2.1, EXCLUI-SE: ENSINO SUPERIOR COMPLETO VALOR DA INSCRIÇÃO R$ 97,00 Benefícios: Vale Alimentação no valor de R$ 880,00 + Vale Transporte. Cargo Vagas Vencimento Base Carga Horária Semanal Requisitos Fonoaudi\n\nFonte: Diário Oficial de Aparecida/SP, 23/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.avancasp.org.br",
+  "linkKind": "banca",
+  "kind": "concurso",
+  "source": "querido_diario",
+  "city": "Aparecida",
+  "published": "2026-12-23",
+  "registrationStarts": "2026-12-28",
+  "registrationEnds": "2027-01-28",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3502507/2026-12-23/8daf59a0c53f6b4590dfd56b2bdb4a522b4b99d7.pdf",
+  "banca": "Avança SP",
+  "roles": null,
+  "education": [
+   "superior"
+  ],
+  "areas": [
+   "saude",
+   "educacao",
+   "assistencia_social"
+  ]
+ },
+ {
   "id": "216b01fb954a",
   "title": "Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul - Processo Seletivo (Edital nº 75/2026)",
   "deadline": "Inscrições: 23/12/2026 a 06/01/2027",
@@ -650,6 +705,34 @@
   ],
   "areas": [
    "educacao"
+  ]
+ },
+ {
+  "id": "169217bf00eb",
+  "title": "Município de Sobradinho - Processo Seletivo nº 200/2026",
+  "deadline": "Inscrições: 24/12/2026 a 06/01/2027",
+  "state": "RS",
+  "salary": "",
+  "vacancies": "",
+  "description": "Diário Oficial do Município Edição Nº 1037 - Ordinária Sobradinho - Rio Grande do Sul, 23 de Dezembro de 2026 MUNICIPIO DE SOBRADINHO Edital Edital 200/2026, de 22/12/2026 EXTRATO DO EDITAL Nº 200/2026 PROCESSO SELETIVO SIMPLIFICADO SELEÇÃO PÚBLICA Nº 26/2026 O Município de Sobradinho, Estado do Rio Grande do Sul, torna pública a realização de Processo Seletivo Simplificado para formação de cadastro reserva e eventual contratação temporária de pessoal para atuação junto à Secretaria Municipal da Saúde, nos cargos de Técnico em Enfermagem, Auxiliar de Saúde Bucal e Facilitador de Artes, todos com carga horária de 40 horas semanais. A contratação será pelo prazo de 10 (dez) meses, podendo ser prorrogada uma vez, por até igual período. As inscrições serão realizadas exclusivamente por meio eletrônic\n\nFonte: Diário Oficial de Sobradinho/RS, 23/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.sobradinho.rs.gov.br/portal/",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "querido_diario",
+  "city": "Sobradinho",
+  "published": "2026-12-23",
+  "registrationStarts": "2026-12-24",
+  "registrationEnds": "2027-01-06",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/4320701/2026-12-23/744aec0c19bff195a4a174b75509cf8a7f0fff65.pdf",
+  "banca": null,
+  "roles": [
+   "Técnico em Enfermagem",
+   "Auxiliar de Saúde Bucal e Facilitador de Artes",
+   "Todos com Carga Horária de 40 Horas Semanais"
+  ],
+  "education": null,
+  "areas": [
+   "saude"
   ]
  },
  {
@@ -688,6 +771,30 @@
   "collector": "sigpub:amp",
   "sphere": "municipal",
   "gazetteName": "Diário Oficial dos Municípios do Paraná"
+ },
+ {
+  "id": "f541f1960c02",
+  "title": "Município de São Francisco de Paula - Processo Seletivo",
+  "deadline": "Inscrições: veja o edital",
+  "state": "RS",
+  "salary": "",
+  "vacancies": "",
+  "description": "gos, previstas na Lei Municipais nº 3.877/2023, amparado em excepcional interesse público, em conformidade com a legislação municipal vigente, com fundamento no art. 37, IX, da Constituição Federal e artigos 195 a 200 da Lei Municipal n° 2.815/2012, TORNA PÚBLICO a realização de Processo Seletivo Simplificado que se regerá pelas normas estabelecidas neste Edital e no Decreto Municipal n° 1.913/2020. As inscrições serão realizadas de forma online através do endereço eletrônico https://www.saofranciscodepaula.rs.gov.br, entre os dias 04 de janeiro e 13 de janeiro do ano de 2027. EDITAL COMPLETO: Disponível a partir desta data, no site https://www.saofranciscodepaula.rs.gov.br/portal/editais/0/3/5832/. Gabinete do Prefeito, Município de São Francisco de Paula. Thiago Carniel Teixeira Prefeito PORTARIAS\n\nFonte: Diário Oficial de São Francisco de Paula/RS, 22/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.saofranciscodepaula.rs.gov.br",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "querido_diario",
+  "city": "São Francisco de Paula",
+  "published": "2026-12-22",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/4318200/2026-12-22/b201f8de762ac42082c8fdebb675a45053739eca.pdf",
+  "banca": null,
+  "roles": null,
+  "education": null,
+  "areas": [
+   "seguranca"
+  ]
  },
  {
   "id": "eba3ccfb5b2c",
@@ -822,6 +929,30 @@
   ]
  },
  {
+  "id": "338a1a78448f",
+  "title": "Prefeitura Municipal da Estância Climática de Cunha - Processo Seletivo nº 01/2025",
+  "deadline": "Inscrições: veja o edital",
+  "state": "SP",
+  "salary": "",
+  "vacancies": "",
+  "description": "permanecem regidos por seus respectivos instrumentos. Novas contratações dependem de necessidade comprovada, dotação orçamentária e observância dos limites de despesa com pessoal. 5.2. Ficam ratificadas todas as demais disposições do Edital de Abertura de Inscrições do Processo Seletivo nº 01/2025 e da Retificação nº 1, de 09 de setembro de 2025, não alteradas por este Edital. 5.3. Os casos omissos e os casos duvidosos serão resolvidos pela Prefeitura Municipal da Estância Climática de Cunha, nos termos do item 17.18 do Edital de Abertura. 5.4. Este Edital será publicado na imprensa oficial e no sítio eletrônico do Município, antes de 22/12/2026, dando-se ciência ao AVANÇASP, à Secretaria Municipal de Educação, Esporte e Lazer, às demais Secretarias e à Procuradoria-Geral do Município. 5.5. Este Edital entra em vigor na data de sua publicação. Cunha, 21 de dezembro de 2026. RODRIGO SÉRGIO DO NASCIMENTO\n\nFonte: Diário Oficial de Cunha/SP, 22/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://data.queridodiario.ok.org.br/3513603/2026-12-22/ca4b84c1fdf2713264f496b6094d8ba0bdede308.pdf",
+  "linkKind": "diario",
+  "kind": "processo_seletivo",
+  "source": "querido_diario",
+  "city": "Cunha",
+  "published": "2026-12-22",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3513603/2026-12-22/ca4b84c1fdf2713264f496b6094d8ba0bdede308.pdf",
+  "banca": null,
+  "roles": null,
+  "education": null,
+  "areas": [
+   "juridica"
+  ]
+ },
+ {
   "id": "2e43a97141ee",
   "title": "Município de Coronel Bicaco - Processo Seletivo nº 129/2018",
   "deadline": "Inscrições: 21/12/2026 a 30/12/2026",
@@ -899,6 +1030,33 @@
   ],
   "areas": [
    "saude"
+  ]
+ },
+ {
+  "id": "b6ac851be5db",
+  "title": "Instituto Municipal de Previdência de Sertãozinho - Concurso Público",
+  "deadline": "Inscrições: 22/12/2026 a 25/01/2027",
+  "state": "SP",
+  "salary": "Faixa salarial: R$ 1.030,00 - R$ 9.240,00",
+  "vacancies": "",
+  "description": "do digitalmente conforme MP nº 2.200-2, de 2001, e Lei 14.063, de 2020, garantindo autenticidade, validade jurídica e integridade. INSTITUTO MUNICIPAL DE PREVIDÊNCIA DE SERTÃOZINHO - SERTPREV CONCURSO PÚBLICO 01/2026 Página 1 de 34 EDITAL DE ABERTURA DE INSCRIÇÕES PARA CONCURSO PÚBLICO INSTITUTO MUNICIPAL DE PREVIDÊNCIA DE SERTÃOZINHO - SERTPREV - CONCURSO PÚBLICO 01/2026 O INSTITUTO MUNICIPAL DE PREVIDÊNCIA DE SERTÃOZINHO - SERTPREV, Estado de São Paulo, no uso das atribuições que lhe são conferidas pela legislação em vigor, torna pública a abertura das inscrições e estabelece normas para a realização do Concurso Público, para provimento de cargo do quadro permanente de servidores. 1. DAS DISPOSIÇÕES PRELIMINARES 1.1. O Concurso Público realizar-se-á sob a responsabilidade do AVANÇASP, obedecidas as normas deste Edital, seus anexos e eventuais retificações. 1.2. O Concurso destina-se ao preenchimento das\n\nFonte: Diário Oficial de Sertãozinho/SP, 21/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.avancasp.org.br",
+  "linkKind": "banca",
+  "kind": "concurso",
+  "source": "querido_diario",
+  "city": "Sertãozinho",
+  "published": "2026-12-21",
+  "registrationStarts": "2026-12-22",
+  "registrationEnds": "2027-01-25",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3551702/2026-12-21/452cb6ff14780c19a55a5f49922a4ba16c92a11a.pdf",
+  "banca": "Instituto Municipal de Previdência de Sertãozinho",
+  "roles": null,
+  "education": [
+   "medio",
+   "superior"
+  ],
+  "areas": [
+   "administrativa"
   ]
  },
  {
@@ -7869,146 +8027,6 @@
   "areas": [
    "seguranca"
   ]
- },
- {
-  "id": "e11533064735",
-  "title": "Prefeitura de São Manuel - Processo Seletivo",
-  "deadline": "Inscrições: veja o edital",
-  "state": "SP",
-  "salary": "",
-  "vacancies": "",
-  "description": "nicipal nº 11/2015 – Estatuto dos Servidores Públicos Municipais de São Manuel, o art. 20 da Lei Complementar Municipal nº 10/2015 – Estatuto do Magistério Municipal de São Manuel e demais legislações vigentes, divulga e estabelece normas para a abertura das inscrições para realização de PROCESSO SELETIVO DE PROVAS E TÍTULOS em datas, locais e horários a serem definidos, visando formação de cadastro de reserva para contratações por tempo determinado, para substituições eventuais de professores efetivos na rede municipal de ensino e demais projetos especiais da área, para o exercício de 2027. 1. DAS DISPOSIÇÕES PRELIMINARES 1.1 A organização, aplicação e correção do Processo seletivo serão de responsabilidade da CMM ASSESSORIA E CONSULTORIA EM GESTÃO PÚBLICA LTDA., supervisionada pela Comissão do Processo Seletivo da Prefeitura de São Manuel. 1.2 O PROCESSO SELETIVO destina-se à seleção de candidatos para as funções públicas r\n\nFonte: Diário Oficial de São Manuel/SP, 09/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://portal.cmmconcursos.com.br/",
-  "linkKind": "banca",
-  "kind": "processo_seletivo",
-  "source": "querido_diario",
-  "city": "São Manuel",
-  "published": "2026-11-09",
-  "registrationStarts": null,
-  "registrationEnds": null,
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/3550100/2026-11-09/bde4f35128572d813de10551efdd6e69bee1c750.pdf",
-  "banca": null,
-  "roles": null,
-  "education": [
-   "fundamental",
-   "medio",
-   "superior"
-  ],
-  "areas": [
-   "educacao"
-  ]
- },
- {
-  "id": "593de6322b8d",
-  "title": "Município de Dois Irmãos - Processo Seletivo nº 160/2026",
-  "deadline": "Inscrições: veja o edital",
-  "state": "RS",
-  "salary": "",
-  "vacancies": "",
-  "description": "Fundamento: LEI Nº 14.133/21, Art. 75 inciso VIII. Dois Irmãos, 09 de novembro de 2026. Outros 353/2026, de 09/11/2026 PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATOS POR TEMPO DETERMINADO EXTRATO DE EDITAL Nº. 160/2026 O MUNICÍPIO DE DOIS IRMÃOS TORNA PÚBLICA a realização de Processo Seletivo Simplificado, a ser conduzido por Comissão designada para este fim, para contratação por tempo determinado de PROFESSOR DE INFORMÁTICA EDUCATIVA. INSCRIÇÕES: A PARTIR DAS 7 HORAS E 30 MINUTOS DO DIA 09 DE NOVEMBRO DE 2026 ATÉ AS 23 HORAS E 59 MINUTOS DO DIA 20 DE NOVEMBRO DE 2026 pelo site www.doisirmaos.rs.gov.br. O Edital na íntegra encontra-se publicado no site oficial do Município www.doisirmaos.rs.gov.br. Mais informações pelo telefone nº. (51) 35648800. Dois Irmãos, em 09 de novembro de 2026. JERRI ADRIANI MENEGHETTI, Prefeito Municipal. Outros 354/2026, de 09/11/2026 AVISO DE RETIFICAÇÃO - PREGÃO ELETRÔNICO EDI\n\nFonte: Diário Oficial de Dois Irmãos/RS, 09/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.doisirmaos.rs.gov.br",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "querido_diario",
-  "city": "Dois Irmãos",
-  "published": "2026-11-09",
-  "registrationStarts": null,
-  "registrationEnds": null,
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/4306403/2026-11-09/dd5aa0dadfdae70f6efa3d46ce190e67c5ebcd2e.pdf",
-  "banca": null,
-  "roles": null,
-  "education": null,
-  "areas": [
-   "educacao",
-   "ti"
-  ]
- },
- {
-  "id": "492ff1defc61",
-  "title": "Prefeitura Municipal de Santo Antônio do Paraíso - Processo Seletivo nº 03/2026",
-  "deadline": "Inscrições: veja o edital",
-  "state": "PR",
-  "salary": "Faixa salarial: R$ 2.100,66 - R$ 2.956,26",
-  "vacancies": "",
-  "description": "EITURA MUNICIPAL. Medida Provisória 2200-2 do Art. 10º de 24/08/01 da ICP- Brasil. AVISO DE ABERTURA DO PROCESSO SELETIVO SIMPLIFICADO – PSS Nº 03/2026 O Município de Santo Antônio do Paraíso, Estado do Paraná, por meio do Prefeito Municipal, TORNA PÚBLICA a abertura do Processo Seletivo Simplificado – PSS nº 03/2026, destinado à contratação temporária de profissionais para atender às necessidades de excepcional interesse público da Administração Municipal, nos termos da legislação municipal vigente e do Decreto Municipal nº 3.604/2026. O Processo Seletivo Simplificado compreenderá avaliação de títulos e experiência profissional e, especificamente para o cargo de Motorista, também prova prática, conforme critérios estabelecidos no edital. CARGOS, VAGAS, CARGA HORÁRIA E REMUNERAÇÃO: Cargo Vagas Carga horária Remuneração Nutricionista CR 20 horas semanais R$ 2.604,47 Psicólogo(a) – Assistência Social 01 30 horas s\n\nFonte: Diário Oficial de Santo Antônio do Paraíso/PR, 09/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.pmsantoantoniodoparaiso.pr.gov.br",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "querido_diario",
-  "city": "Santo Antônio do Paraíso",
-  "published": "2026-11-09",
-  "registrationStarts": null,
-  "registrationEnds": null,
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/4124301/2026-11-09/424878fea7b392353595872f2509fe056aa6a486.pdf",
-  "banca": null,
-  "roles": [
-   "Motorista",
-   "Também Prova Prática"
-  ],
-  "education": null,
-  "areas": [
-   "operacional"
-  ]
- },
- {
-  "id": "45530c42e739",
-  "title": "Município de Jacuí - Processo Seletivo nº 08/2026",
-  "deadline": "Inscrições: veja o edital",
-  "state": "MG",
-  "salary": "Salário: R$ 2.559,52",
-  "vacancies": "",
-  "description": "CONTRATOS E LICITAÇÕES PROCESSO SELETIVO SIMPLIFICADO TEMPORÁRIO Nº 08/2026 O MUNICÍPIO DE JACUÍ – MG. TORNA PÚBLICO AS INSCRIÇÕES DO PROCESSO SELETIVO SIMPLIFICADO TEMPORÁRIO Nº 08/2026. Obj: Contratação Temporária de Assistente Social com remuneração mensal: R$ 2.559,52 Edital completo e demais informações: site www.jacui.mg.gov.br – telefone (35) 99734-2273. VIVIANA CRISTINA AGUIAR, Departamento Pessoal e RH. Publicado por: João Pedro Alves Clarismunde\n\nFonte: Diário Oficial dos Municípios Mineiros, 09/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.jacui.mg.gov.br",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "diario_municipal",
-  "city": "Jacuí",
-  "published": "2026-11-09",
-  "registrationStarts": null,
-  "registrationEnds": null,
-  "gazetteUrl": "https://www.diariomunicipal.com.br/amm-mg/materia/6B00FC38",
-  "banca": null,
-  "roles": null,
-  "education": null,
-  "areas": [
-   "assistencia_social"
-  ],
-  "collector": "sigpub:amm-mg",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios Mineiros"
- },
- {
-  "id": "338f81b55ad9",
-  "title": "Município de Tomazina - Processo Seletivo nº 03/2026",
-  "deadline": "Inscrições: veja o edital",
-  "state": "PR",
-  "salary": "Faixa salarial: R$ 1.736,46 - R$ 8.777,19",
-  "vacancies": "",
-  "description": "n.º 012/1997 e alterações posteriores; CONSIDERANDO a Lei Municipal n.º 347/2013, a Lei Municipal n.º 308/2011, a Lei Municipal n.° 678/2026, Lei Municipal n.º 702/2026 e alterações posteriores; e O MUNICÍPIO DE TOMAZINA, Estado do Paraná, resolve tornar público o presente EDITAL , que estabelece instruções destinadas à realização de Processo Seletivo visando contratações temporárias destinadas a suprir vacâncias temporárias e demais situações previstas nas leis municipais. Das Disposições Preliminares O Processo Seletivo Simplificado – PSS é destinado a selecionar profissionais dos seguintes cargos públicos: Auxiliar de Saúde Bucal, Auxiliar de Serviços Gerais (Barro Preto), Farmacêutico (40 horas), Fonoaudiólogo, Motorista, Operador de Máquinas Pesadas, Pedreiro, Professor (Urbano, Barra Mansa, Barro Preto e Sapé), Professor (atuação exclusiva no contraturno, nas lotações do Barro Preto e Urbano), Professor de Música (Urbano), Professor de Música em contraturno (Urbano), Professor de\n\nFonte: Diário Oficial dos Municípios do Paraná, 09/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.diariomunicipal.com.br/amp/materia/721671A6",
-  "linkKind": "diario",
-  "kind": "processo_seletivo",
-  "source": "diario_municipal",
-  "city": "Tomazina",
-  "published": "2026-11-09",
-  "registrationStarts": null,
-  "registrationEnds": null,
-  "gazetteUrl": "https://www.diariomunicipal.com.br/amp/materia/721671A6",
-  "banca": null,
-  "roles": null,
-  "education": [
-   "fundamental",
-   "medio",
-   "superior"
-  ],
-  "areas": [
-   "saude",
-   "educacao",
-   "operacional"
-  ],
-  "collector": "sigpub:amp",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios do Paraná"
  },
  {
   "id": "082379fbdc6c",
