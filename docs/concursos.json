@@ -355,6 +355,30 @@
   ]
  },
  {
+  "id": "db73f9252fd0",
+  "title": "Prefeitura de São Francisco de Paula - Processo Seletivo",
+  "deadline": "Inscrições: veja o edital",
+  "state": "RS",
+  "salary": "Salário: R$ 6.279,68",
+  "vacancies": "Vagas 1",
+  "description": ", N° 1441 CIPÓ - SÃO FRANCISCO DE PAULA/RS Página 1 https://www.saofranciscodepaula.rs.gov.br/diario-oficial/756/ PODER LEGISLATIVO LICITAÇÕES E CONTRATOS EDITAL DE PROCESSO SELETIVO SIMPLIFICADO A Câmara Municipal de São Francisco de Paula/RS torna pública a abertura do seguinte PROCESSO SELETIVO SIMPLIFICADO PARA PREENCHIMENTO DE 01 (UMA) VAGA TEMPORÁRIA DE CONTADOR, 20 HORAS SEMANAIS, PADRÃO 06 R$ 6.279,68 (Seis Mil Duzentos e Setenta e Nove Reais e Sessenta e Oito Centavos). As inscrições serão efetuadas somente pela Internet, a partir das 14 horas do dia 23 de dezembro de 2026 até às 17 horas do dia 04 de janeiro de 2027, no site https://www.camarasfp.rs.gov.br/. Demais informações no site https://www.camarasfp.rs.gov.br/ São Francisco de Paula, 22 de dezembro de 2026. Tayná Silva Velho - Presidente do Legislativo Municipal PODER EXECUTIVO LICITAÇÕES E CONTRATOS PREGÃO ELETRÔNICO Nº 89/2026 O Município de SÃO FRANCISCO DE PAU\n\nFonte: Diário Oficial de São Francisco de Paula/RS, 23/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.camarasfp.rs.gov.br/",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "querido_diario",
+  "city": "São Francisco de Paula",
+  "published": "2026-12-23",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/4318200/2026-12-23/ba094017e43ca79bf81524296298837bb2380be0.pdf",
+  "banca": null,
+  "roles": null,
+  "education": null,
+  "areas": [
+   "administrativa"
+  ]
+ },
+ {
   "id": "d2dbcc1b431f",
   "title": "Município de Capão Bonito do Sul - Concurso Público",
   "deadline": "Inscrições: 10/03/2027 a 12/03/2027",
@@ -734,43 +758,6 @@
   "areas": [
    "saude"
   ]
- },
- {
-  "id": "072614b68032",
-  "title": "Prefeitura do Município de Sengés - Concurso Público nº 007/2026 (retificação)",
-  "deadline": "Inscrições: 23/12/2026 a 25/12/2026",
-  "state": "PR",
-  "salary": "Faixa salarial: R$ 1.416,04 - R$ 5.097,76",
-  "vacancies": "",
-  "description": "RSO PÚBLICO 001/2026 GUARDA CIVIL MUNICIPAL EDITAL DE REABERTURA PUBLICAÇÃO Nº 007/2026 A PREFEITURA DO MUNICÍPIO DE SENGÉS, ESTADO DO PARANÁ, por intermédio do Prefeito Municipal Gerson Nunes da Silva, e conforme orientações da Procuradoria Geral, torna público aos interessados a Retificação do Edital de Abertura e Reabertura das inscrições destinadas ao Concurso Público 001/2026, para preenchimento de vagas da Guarda Civil Municipal atualmente existentes, e que vierem a surgir dentro da validade do Concurso, pelo Regime Estatutário, com base No Estatuto dos Servidores Públicos Municipais de Sengés, nas Leis Municipal nº 572/2022, nº 711/2024, nº 840/2026 e nº 846/2026 e mediante as condições estipuladas neste Edital, a Constituição Federal, Lei Federal n° 14.965/2024 e demais disposições. 1. DAS DISPOSIÇÕES PRELIMINARES 1.1 O Concurso Público será regido por este Edital, seus anexos, suas posteriores retificações, caso haja, e por editais complementares. 1.1.1 O Concurso Público será executado sob a resp\n\nFonte: Diário Oficial dos Municípios do Paraná, 23/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.institutounifil.com.br",
-  "linkKind": "orgao",
-  "kind": "concurso",
-  "source": "diario_municipal",
-  "city": "Sengés",
-  "published": "2026-12-23",
-  "registrationStarts": "2026-12-23",
-  "registrationEnds": "2026-12-25",
-  "gazetteUrl": "https://www.diariomunicipal.com.br/amp/materia/F3AC7E24",
-  "banca": "Instituição Organizadora",
-  "roles": [
-   "Presidente Marcos Roberto Molda",
-   "Na Função de Membros",
-   "Thiago Sampaio Mariano",
-   "Bernardo Rolim de Mello Martins",
-   "Rosemara Neves",
-   "Fabiano de Jesus Mariano",
-   "Guarda Civil Municipal Deverão Ser Ocupados por Mulheres"
-  ],
-  "education": [
-   "medio"
-  ],
-  "areas": [
-   "seguranca"
-  ],
-  "collector": "sigpub:amp",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios do Paraná"
  },
  {
   "id": "f541f1960c02",
@@ -7954,53 +7941,6 @@
   "areas": [
    "seguranca"
   ]
- },
- {
-  "id": "62c1c78fee71",
-  "title": "Município de Saquarema - Processo Seletivo",
-  "deadline": "Inscrições: veja o edital",
-  "state": "RJ",
-  "salary": "",
-  "vacancies": "",
-  "description": "segundo dia útil, após a publicação do mesmo. 10.19.1. Para fazer jus ao pedido de im- pugnação, a pessoa deverá encaminhar, por meio do endereço eletrônico concur- so@ibam.org.br, a fundamentação do pe- dido nos dois primeiros dias úteis, após a publicação do Edital, colocando no assun- to da mensagem Pedido de Impugnação - Saquarema - Edital 001/2026 - Processo Seletivo Público. 10.20. O presente Edital estará disponível nos sites do IBAM www.ibam-concursos. org.br e do Município de Saquarema www. saquarema.rj.gov.br, e posteriormente no Diário Oficial do Município de Saquarema. 10.21. A publicidade de todos os atos re- lativos ao Processo Seletivo Público será feita nos sites do IBAM www.ibam-concur- sos.org.br e do Município de Saquarema www.saquarema.rj.gov.br. Saquarema, 10 de novembro de 2026. Lucimar Pereira Vidal da Costa Prefeita. 26 Ano IX ● Nº 2031 Terça-feira, 10 de novembro de 2026\n\nFonte: Diário Oficial de Saquarema/RJ, 10/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.saquarema.rj.gov.br",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "querido_diario",
-  "city": "Saquarema",
-  "published": "2026-11-10",
-  "registrationStarts": null,
-  "registrationEnds": null,
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/3305505/2026-11-10/75efa17ab02e4b03b9934497d265129dbcd27704.pdf",
-  "banca": null,
-  "roles": null,
-  "education": null,
-  "areas": null
- },
- {
-  "id": "1cd9b9f0a6e4",
-  "title": "Prefeitura Municipal de Goianira - Processo Seletivo nº 003/2026",
-  "deadline": "Inscrições: veja o edital",
-  "state": "GO",
-  "salary": "",
-  "vacancies": "",
-  "description": "és do Decreto Municipal nº 255/2026, no uso de suas atribuições que lhe são conferidas pela Lei Orgânica, e considerando a previsão do artigo 37, inciso IX da Constituição Federal, e considerando o disposto na Lei Complementar Municipal nº 138/2026, torna público a abertura das inscrições ao Processo Seletivo Simplificado destinado a selecionar candidatos para contratação temporária, visando o provimento de vagas e cadastro de reserva, para as funções relacionadas em linhas abaixo, nas Secretarias de Educação, Cultura, Desporto e Lazer, Administração e Finanças e Saúde, em conformidade com as condições estabelecidas no presente Edital. Mais informações poderão ser acessadas pelo site www.goianira.go.gov.br ou presencialmente na Avenida Goiás nº 516, Centro, Goianira-GO. CARLA DAYANNA SANTOS NUNES Presidente da Comissão do Processo Seletivo Publicado por: Claudia Giovanna Alves Martins\n\nFonte: Diario Municipal de Goiás, 10/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.goianira.go.gov.br",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "diario_municipal",
-  "city": "Goianira",
-  "published": "2026-11-10",
-  "registrationStarts": null,
-  "registrationEnds": null,
-  "gazetteUrl": "https://www.diariomunicipal.com.br/agm/materia/8D5FA87C",
-  "banca": null,
-  "roles": null,
-  "education": null,
-  "areas": null,
-  "collector": "sigpub:agm",
-  "sphere": "municipal",
-  "gazetteName": "Diario Municipal de Goiás"
  },
  {
   "id": "f5687636c3d7",
