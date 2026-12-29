@@ -1,5 +1,340 @@
 [
  {
+  "id": "f76cdddc8462",
+  "title": "Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais - Processo Seletivo (Edital nº 266/2026)",
+  "deadline": "Inscrições: 04/01/2027 a 17/01/2027",
+  "state": "MG",
+  "salary": "",
+  "vacancies": "",
+  "description": "EDITAL Nº 266, DE 23 DE DEZEMBRO DE 2026 PROCESSO SELETIVO SIMPLIFICADO DE PROFESSOR SUBSTITUTO O DIRETOR-GERAL DO CAMPUS ARAÇUAÍ, DO INSTITUTO FEDERAL DO NORTE DE MINAS GERAIS, no uso de suas atribuições legais, torna público a abertura de inscrições para o Processo Seletivo Simplificado, objetivando a contratação de Professor Substituto, por prazo determinado, na forma da Lei nº 8.745/1993, conforme abaixo especificado: 1 - DA ÁREA / VAGA / CARGA HORÁRIA SEMANAL / HABILITAÇÃO EXIGIDA Área de Atuação Nº de Vagas C.H Habilitação Exigida Administração 01 40h Graduação em Administração ou Graduação em Tecnologia em Processos Gerenciais; ou Graduação em Administração ou Graduação em Tecnologia em Processos Gerenciais; com Aperfeiçoamento; ou Graduação em Administração ou Graduação em Tecnologia em Processos Gerenciais; com Especialização; ou Graduação em Administração ou Gradu\n\nFonte: Diário Oficial da União, Seção 3, 29/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.ifnmg.edu.br/professor-substituto",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "dou",
+  "city": null,
+  "published": "2026-12-29",
+  "registrationStarts": "2027-01-04",
+  "registrationEnds": "2027-01-17",
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=40",
+  "banca": null,
+  "roles": null,
+  "education": [
+   "superior"
+  ],
+  "areas": [
+   "educacao"
+  ]
+ },
+ {
+  "id": "eb98c0c44489",
+  "title": "Município de Laranjal - Processo Seletivo",
+  "deadline": "Inscrições: 11/01/2027 a 15/01/2027",
+  "state": "MG",
+  "salary": "",
+  "vacancies": "",
+  "description": "LICITAÇÃO - EDITAL DE PROCESSO SELETIVO PÚBLICO N º 013/2026 SECRETARIA MUNICIPAL DE EDUCAÇÃO O Município de Laranjal, Estado de Minas Gerais, por intermédio do Prefeito Municipal Fernando Gonçalves dos Santos e da Secretaria Municipal de Educação, torna pública a abertura das inscrições, de 11 a 15 de janeiro de 2027 , para o Processo Seletivo Público Simplificado destinado à formação de cadastro de reserva para eventual contratação por tempo determinado de Acompanhante Especializado Escolar, para atuação no C.E.M. Norberto Berno e na Creche Municipal Gabriela de Souza Queiroz, em atendimento a necessidades temporárias de excepcional interesse público, nos termos deste Edital. A seleção observará o art. 37, incisos II, VIII e IX, da Constituição Federal; a Lei Municipal nº 838/2006, nos casos efetivamente abrangidos pela autorização legal; as disposições pertinentes dos arts. 233 a 249 da Lei Complementar Municipal nº 28/2010; a Lei Complementar nº 36/2014 e alterações, especialm\n\nFonte: Diário Oficial dos Municípios Mineiros, 29/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://laranjal.mg.gov.br",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "diario_municipal",
+  "city": "Laranjal",
+  "published": "2026-12-29",
+  "registrationStarts": "2027-01-11",
+  "registrationEnds": "2027-01-15",
+  "gazetteUrl": "https://www.diariomunicipal.com.br/amm-mg/materia/EE6749FC",
+  "banca": null,
+  "roles": [
+   "Profissional de Apoio Escolar"
+  ],
+  "education": [
+   "medio"
+  ],
+  "areas": null,
+  "collector": "sigpub:amm-mg",
+  "sphere": "municipal",
+  "gazetteName": "Diário Oficial dos Municípios Mineiros"
+ },
+ {
+  "id": "e71c3cabbbd1",
+  "title": "Município de Niterói - Concurso Público nº 01/2026",
+  "deadline": "Inscrições: veja o edital",
+  "state": "RJ",
+  "salary": "",
+  "vacancies": "Vagas 24",
+  "description": "ÚBLICO DE MOTORISTA DA CLIN - COMPANHIA MUNICIPAL DE LIMPEZA URBANA DE NITERÓI EDITAL CLIN Nº 01/2026 APRESENTAÇÃO O Diretor-Presidente da Companhia Municipal de Limpeza Urbana de Niterói – CLIN, no uso de suas atribuições legais e estatutárias, torna pública a realização de Concurso Público para o preenchimento de vagas e a formação de cadastro de reserva para o emprego público de Motorista, de nível fundamental incompleto, sob o regime da Consolidação das Leis do Trabalho – CLT, mediante as condições estabelecidas neste Edital, a ser organizado e executado pelo Instituto Nacional de Seleções e Concursos – Instituto Selecon. HISTÓRICO DA COMPANHIA MUNICIPAL DE LIMPEZA URBANA DE NITERÓI – CLIN A Companhia Municipal de Limpeza Urbana de Niterói – CLIN, criada em 1989, é uma sociedade de economia mista integrante da Administração Pública Indireta do Município de Niterói, responsável pela execução dos serviços de limpeza ur\n\nFonte: Diário Oficial de Niterói/RJ, 29/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.selecon.org.br",
+  "linkKind": "banca",
+  "kind": "concurso",
+  "source": "querido_diario",
+  "city": "Niterói",
+  "published": "2026-12-29",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3303302/2026-12-29/beaa0e34ba8da0dcf20f6050785d4590fff71ff7.pdf",
+  "banca": "Instituto Nacional de Seleções e Concursos",
+  "roles": [
+   "Motorista",
+   "De Nível Fundamental Incompleto",
+   "Motorista a Ser Provido Constam do Anexo IV Deste",
+   "Motorista Na CLIN",
+   "Motorista: 3"
+  ],
+  "education": [
+   "fundamental"
+  ],
+  "areas": [
+   "operacional"
+  ]
+ },
+ {
+  "id": "a608b8cae72c",
+  "title": "Município de São Nicolau - Concurso Público nº 01/2026",
+  "deadline": "Inscrições: 06/01/2027 a 04/02/2027",
+  "state": "RS",
+  "salary": "",
+  "vacancies": "",
+  "description": "EDITAL - CONCURSO PÚBLICO Nº 01/2026 ESTADO DO RIO GRANDE DO SUL MUNICÍPIO DE SÃO NICOLAU/RS AVISO DE EDITAL - CONCURSO PÚBLICO Nº 01/2026 Realização: INSTITUTO OBJETIVA O representante legal do Poder Executivo de São Nicolau/RS faz saber a publicação do Edital nº 01/2026, referente ao Concurso Público nº 01/2026, para provimento de cargos públicos pelo Regime Estatutário . Inscrições : de 06/01/2027 a 04/02/2027, no site do INSTITUTO OBJETIVA. O edital completo consta do Painel de Publicações Oficiais da Prefeitura Municipal, no sítio eletrônico do Poder Executivo de São Nicolau/RS, www.saonicolau.rs.gov.br , e no sítio eletrônico do INSTITUTO OBJETIVA, www.objetivas.com.br . Rafael Godois da Silva , Prefeito Municipal. Publicado por: Fernanda Neves da Silva\n\nFonte: Diário Oficial dos Municípios do Estado do Rio Grande do Sul, 29/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.objetivas.com.br",
+  "linkKind": "banca",
+  "kind": "concurso",
+  "source": "diario_municipal",
+  "city": "São Nicolau",
+  "published": "2026-12-29",
+  "registrationStarts": "2027-01-06",
+  "registrationEnds": "2027-02-04",
+  "gazetteUrl": "https://www.diariomunicipal.com.br/famurs/materia/D66E4D47",
+  "banca": "Objetiva",
+  "roles": null,
+  "education": null,
+  "areas": null,
+  "collector": "sigpub:famurs",
+  "sphere": "municipal",
+  "gazetteName": "Diário Oficial dos Municípios do Estado do Rio Grande do Sul"
+ },
+ {
+  "id": "9c314c05d8ae",
+  "title": "Município de Niterói - Concurso Público nº 02/2026",
+  "deadline": "Inscrições: veja o edital",
+  "state": "RJ",
+  "salary": "",
+  "vacancies": "Vagas 2",
+  "description": "TÉCNICO DE SEGURANÇA DO TRABALHO DA CLIN - COMPANHIA MUNICIPAL DE LIMPEZA URBANA DE NITERÓI EDITAL CLIN Nº 02/2026 APRESENTAÇÃO O Diretor Presidente da Companhia Municipal de Limpeza Urbana de Niterói – CLIN, no uso de suas atribuições legais, torna pública a realização de Concurso Público para o preenchimento de vagas e formação de cadastro reserva para para o emprego público de Técnico de Segurança do Trabalho de Nível Médio Técnico, mediante as condições estabelecidas neste edital, a ser organizado pelo Instituto Nacional de Seleções e Concursos – Instituto Selecon HISTÓRICO DA COMPANHIA MUNICIPAL DE LIMPEZA URBANA DE NITERÓI – CLIN A Companhia Municipal de Limpeza Urbana de Niterói – CLIN, criada em 1989, é uma sociedade de economia mista integrante da Administração Pública Indireta do Município de Niterói, responsável pela execução dos serviços de limpeza urbana e pela destinação dos resíduos sólidos no âmbito muni\n\nFonte: Diário Oficial de Niterói/RJ, 29/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.selecon.org.br",
+  "linkKind": "banca",
+  "kind": "concurso",
+  "source": "querido_diario",
+  "city": "Niterói",
+  "published": "2026-12-29",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3303302/2026-12-29/beaa0e34ba8da0dcf20f6050785d4590fff71ff7.pdf",
+  "banca": "Instituto Nacional de Seleções e Concursos",
+  "roles": [
+   "Técnico de Segurança do Trabalho de Nível Médio Técnico",
+   "Técnico de Segurança do Trabalho",
+   "Técnico de Segurança do Trabalho: 3"
+  ],
+  "education": [
+   "medio"
+  ],
+  "areas": null
+ },
+ {
+  "id": "8e6754ff646d",
+  "title": "Município de Volta Grande - Processo Seletivo nº 03/2026",
+  "deadline": "Inscrições: veja o edital",
+  "state": "MG",
+  "salary": "Salário: R$ 1.621,00",
+  "vacancies": "",
+  "description": "ípio de Volta Grande, Estado de Minas Gerais, por intermédio da Secretaria Municipal de Educação e da Comissão Organizadora instituída pela Portaria n.º 097, de 23 de dezembro de 2026, publicada em 24 de dezembro de 2026, no uso de suas atribuições, torna pública a abertura de Processo Seletivo Simplificado (PSS), exclusivamente para formação de cadastro de reserva, destinado à contratação por tempo determinado de Profissionais de Apoio à Inclusão para o ano letivo de 2027, nos termos do art. 37, caput , incisos I, II, VIII e IX, da Constituição Federal; da Lei Municipal n.º 1.360, de 22 de março de 2011; dos arts. 11 a 19 e 23 da Lei Municipal n.º 1.781/2026, publicada em 22 de dezembro de 2026, que institui a Política Municipal de Educação Especial Inclusiva; da Lei Federal n.º 13.146/2015; da Lei Federal n.º 9.394/1996; da Lei Federal n.º 12.764/2012; do Decreto Federal n.º 12.686/2025, alterado pelo Decreto n.º 12.773/2025; e d\n\nFonte: Diário Oficial dos Municípios Mineiros, 29/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.voltagrande.mg.gov.br",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "diario_municipal",
+  "city": "Volta Grande",
+  "published": "2026-12-29",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "https://www.diariomunicipal.com.br/amm-mg/materia/C2069458",
+  "banca": null,
+  "roles": null,
+  "education": [
+   "medio",
+   "superior"
+  ],
+  "areas": null,
+  "collector": "sigpub:amm-mg",
+  "sphere": "municipal",
+  "gazetteName": "Diário Oficial dos Municípios Mineiros"
+ },
+ {
+  "id": "7c35fbef0104",
+  "title": "Fundação Universidade Federal de Mato Grosso - Processo Seletivo (Edital nº 3/2026)",
+  "deadline": "Inscrições: 08/01/2027 a 12/01/2027",
+  "state": "MT",
+  "salary": "Faixa salarial: R$ 4.326,60 - R$ 8.058,29",
+  "vacancies": "",
+  "description": "EDITAL Nº 3, DE 24 DE DEZEMBRO DE 2026 PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO DE PROFESSOR SUBSTITUTO A Universidade Federal de Mato Grosso, por meio do Departamento de Engenharia Civil, da Faculdade de Arquitetura, Engenharia e Tecnologia do Campus de Cuiabá, torna público o presente Edital de abertura de inscrição de Processo Seletivo para contratação de PROFESSOR SUBSTITUTO, sob a égide da Lei nº 8.745/93 de 09/12/93, e de acordo com as informações do quadro abaixo: Área de Conhecimento: Engenharia Civil/ Subárea Estruturas - Regime de Trabalho: 40 (quarenta) horas semanais / CADASTRO DE RESERVA. Requisito básico: Graduação em Engenharia Civil, com ou sem especialização, ou mestrado, ou doutorado em qualquer área de conhecimento. Remuneração (VB+RT): Graduação: Remuneração (VB+RT): Graduação: R$ 4.326,60 / Especialização: R$ 4.975,59 / Mestrado: R$ 5.949,07 / Doutorado:\n\nFonte: Diário Oficial da União, Seção 3, 29/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://tinyurl.com/inscricaoprofsubstitutoufmt",
+  "linkKind": "edital",
+  "kind": "processo_seletivo",
+  "source": "dou",
+  "city": null,
+  "published": "2026-12-29",
+  "registrationStarts": "2027-01-08",
+  "registrationEnds": "2027-01-12",
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=65",
+  "banca": null,
+  "roles": null,
+  "education": [
+   "superior"
+  ],
+  "areas": [
+   "educacao",
+   "engenharia"
+  ]
+ },
+ {
+  "id": "6ce035573c80",
+  "title": "Instituto Federal de Educação, Ciência e Tecnologia de Rondônia - Processo Seletivo (Edital nº 53/2026)",
+  "deadline": "Inscrições: veja o edital",
+  "state": "RO",
+  "salary": "",
+  "vacancies": "",
+  "description": "EDITAL Nº 53, DE 28 DE DEZEMBRO DE 2026 PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO DE PROFESSOR SUBSTITUTO A DIRETORA-GERAL DO CAMPUS JI-PARANÁ DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE RONDÔNIA ‒ IFRO, no uso de suas atribuições legais e regimentais estabelecidas pelo Art. 177 do Regimento Geral do Instituto Federal de Educação, Ciência e Tecnologia de Rondônia - IFRO, aprovado pela Resolução nº 65/CONSUP/IFRO, de 29/12/2015, e posteriores; e considerando a Lei nº 8.745/1993 e suas alterações, Lei nº 12.772/2012, Decreto nº 7.312/2010, TORNA PÚBLICA a abertura do Processo Seletivo Simplificado para contratação por tempo determinado de PROFESSOR SUBSTITUTO para atender a necessidade temporária de excepcional interesse do Campus Ji-Paraná do Instituto Federal de Educação, Ciência e Tecnologia de Rondônia ‒ IFRO, de acordo com as definições deste Edital. Área Jorna\n\nFonte: Diário Oficial da União, Seção 3, 29/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://selecao.ifro.edu.br/prof-temp-ji-parana",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "dou",
+  "city": null,
+  "published": "2026-12-29",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=46",
+  "banca": null,
+  "roles": null,
+  "education": [
+   "superior"
+  ],
+  "areas": [
+   "educacao"
+  ]
+ },
+ {
+  "id": "461056c8103b",
+  "title": "Câmara Municipal de Timbaúba - Concurso Público nº 001/2026",
+  "deadline": "Inscrições: 29/12/2026 a 01/01/2027",
+  "state": "PE",
+  "salary": "",
+  "vacancies": "Vagas 5",
+  "description": "aúba, Estado de Pernambuco, por intermédio do Instituto de Administração e Tecnologia – ADM&TEC, nos termos da Dispensa de Licitação nº 003/2026, vinculada ao Processo Administrativo nº 006/2026, e do Contrato de Prestação de Serviços nº 004/2026, torna pública a abertura do presente Concurso Público, destinado ao provimento de cargos constantes deste Edital, observadas as normas e condições nele estabelecidas. O certame ofertará 05 (cinco) vagas, distribuídas entre 04 (quatro) cargos, conforme os requisitos, atribuições e demais disposições previstas neste instrumento convocatório. CAPÍTULO 1. DAS DISPOSIÇÕES INICIAIS ............................... 2 1.A. FASES DO CERTAME .............................................................. 2 CAPÍTULO 2. DOS DIREITOS E DEVERES DO CANDIDATO. 2 2.A. DOS DIREITOS DO CANDIDATO ......................................... 2 2.B. DOS DEVERES DO CANDIDATO ........................................\n\nFonte: Diário Oficial dos Municípios do Estado de Pernambuco, 29/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.admtec.org.br",
+  "linkKind": "orgao",
+  "kind": "concurso",
+  "source": "diario_municipal",
+  "city": "Timbaúba",
+  "published": "2026-12-29",
+  "registrationStarts": "2026-12-29",
+  "registrationEnds": "2027-01-01",
+  "gazetteUrl": "https://www.diariomunicipal.com.br/amupe/materia/B6B83117",
+  "banca": "Instituto de Administração e Tecnologia",
+  "roles": [
+   "Assessor Jurídico",
+   "De Caráter Eliminatório e Classificatório",
+   "Composta por",
+   "Constarão do"
+  ],
+  "education": [
+   "medio",
+   "superior"
+  ],
+  "areas": [
+   "juridica"
+  ],
+  "collector": "sigpub:amupe",
+  "sphere": "municipal",
+  "gazetteName": "Diário Oficial dos Municípios do Estado de Pernambuco"
+ },
+ {
+  "id": "31fa8a4a90c1",
+  "title": "Instituto Federal de Educação, Ciência e Tecnologia do Ceará - Processo Seletivo (Edital nº 19/2026)",
+  "deadline": "Inscrições: 08/01/2027 a 14/01/2027",
+  "state": "CE",
+  "salary": "",
+  "vacancies": "",
+  "description": "Edital Nº 19/2026 PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO DE PROFESSOR SUBSTITUTO Edital Nº 19/2026 DG-SOB/SOBRAL-IFCE O DIRETOR-GERAL DO CAMPUS SOBRAL DO INSTITUTO FEDERAL DE EDUCAÇÃO. CIÊNCIA E TECNOLOGIA DO CEARÁ (IFCE), no uso de suas atribuições regimentais, por meio da Portaria nº 1187/GABR/REITORIA, de 25 de fevereiro de 2025, publicada na seção 2 do Diário Oficial da União em 26 de fevereiro de 2025, torna pública a abertura de inscrições para o Processo Seletivo Simplificado visando selecionar candidatos para contratação por tempo determinado, como professor substituto para o Campus Sobral do IFCE, nos termos da Lei nº 8.745/93 e suas alterações. INSCRIÇÕES: Período: 08/01/2027 a 14/01/2027. Inscrição somente via internet, pelo sítio https://qselecao.ifce.edu.br/; Taxa: R$ 150,00 (cento e cinquenta reais) paga por meio de boleto eletrônico, em qualquer agência bancár\n\nFonte: Diário Oficial da União, Seção 3, 29/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://qselecao.ifce.edu.br/",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "dou",
+  "city": null,
+  "published": "2026-12-29",
+  "registrationStarts": "2027-01-08",
+  "registrationEnds": "2027-01-14",
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=37",
+  "banca": null,
+  "roles": null,
+  "education": null,
+  "areas": [
+   "educacao"
+  ]
+ },
+ {
+  "id": "1c7b02a5db3c",
+  "title": "Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul - Processo Seletivo (Edital nº 5/2026)",
+  "deadline": "Inscrições: 29/12/2026 a 14/01/2027",
+  "state": "MS",
+  "salary": "",
+  "vacancies": "",
+  "description": "EDITAL Nº 5/2026 PROCESSO SELETIVO SIMPLIFICADO PARA PROFESSOR SUBSTITUTO EDITAL CAMPUS NOVA ANDRADINA/IFMS Nº 5/2026 A DIRETORA-GERAL DO CAMPUS NOVA ANDRADINA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE MATO GROSSO DO SUL (IFMS), no uso das atribuições legais que lhe confere o inciso XIV, art. 12 do Regimento Geral, a Portaria/IFMS n° 1522, publicada no DOU em 13 de dezembro de 2023; a Portaria/IFMS n° 322, de 28 de fevereiro de 2024, nos termos da Lei nº 8.745, de 9 de dezembro de 1993; Lei nº 9.849, de 27 de outubro de 1999; Lei n° 10.667, de 14 de maio de 2003; Orientação Normativa SRH/MP nº 5, de 28 de outubro de 2009, publicada no DOU de 29 subsequente; Decreto nº 9.739, de 28 de março de 2019; Lei n° 12.425, de 17 de junho de 2011; e no Processo n° 23347.009082.2026-80, torna pública a abertura de inscrições ao PROCESSO SELETIVO SIMPLIFICADO, destinado à seleção d\n\nFonte: Diário Oficial da União, Seção 3, 29/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.ifms.edu.br/centraldeselecao",
+  "linkKind": "edital",
+  "kind": "processo_seletivo",
+  "source": "dou",
+  "city": null,
+  "published": "2026-12-29",
+  "registrationStarts": "2026-12-29",
+  "registrationEnds": "2027-01-14",
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=29/12/2026&jornal=530&pagina=39",
+  "banca": null,
+  "roles": null,
+  "education": [
+   "superior"
+  ],
+  "areas": [
+   "educacao"
+  ]
+ },
+ {
+  "id": "041ddef2c6f1",
+  "title": "Município de Ceará-mirim - Processo Seletivo nº 002/2026",
+  "deadline": "Inscrições: 06/01/2027 a 07/01/2027",
+  "state": "RN",
+  "salary": "",
+  "vacancies": "Vagas 5",
+  "description": "e 21 de dezembro de 2026, que disciplina o regime jurídico da contratação temporária para atender à necessidade temporária de excepcional interesse público, de forma a não interromper a prestação dos serviços públicos essenciais na área de Educação, tornam pública a abertura do PROCESSO SELETIVO SIMPLIFICADO Nº 002/2026 destinado à contratação, por tempo determinado, conforme necessidade, de profissionais para atuação na Rede Municipal de Educação Básica de Ceará-Mirim/RN, nos termos dispostos neste instrumento convocatório. 1. DAS DISPOSIÇÕES PRELIMINARES GERAIS 1.1. O Processo Seletivo Simplificado (PSS) será realizado sob a responsabilidade da Secretaria Municipal de Educação Básica – SMEB, por intermédio de Comissão composta por 05 (cinco) membros, designados pela Portaria nº 189/2026 – SMEB, com o objetivo de coordenar, avaliar e julgar os atos necessários ao certame, tendo esta Secretaria a incumbência de sua direção. 1.1.\n\nFonte: Diário Oficial dos Municípios do Estado do Rio Grande do Norte, 29/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://forms.gle/JtYidMizvgb35Lj28",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "diario_municipal",
+  "city": "Ceará-mirim",
+  "published": "2026-12-29",
+  "registrationStarts": "2027-01-06",
+  "registrationEnds": "2027-01-07",
+  "gazetteUrl": "https://www.diariomunicipal.com.br/femurn/materia/36F5F752",
+  "banca": null,
+  "roles": null,
+  "education": [
+   "fundamental",
+   "medio",
+   "superior"
+  ],
+  "areas": null,
+  "collector": "sigpub:femurn",
+  "sphere": "municipal",
+  "gazetteName": "Diário Oficial dos Municípios do Estado do Rio Grande do Norte"
+ },
+ {
   "id": "e897bb8ca8ba",
   "title": "Área de Administração - Concurso Público (Edital nº 1/2026)",
   "deadline": "Inscrições: 04/01/2027 a 04/02/2027",
@@ -2236,31 +2571,6 @@
   "collector": "ibgp"
  },
  {
-  "id": "8242a09f270b",
-  "title": "Município de Quartel Geral - Processo Seletivo nº 001/2026",
-  "deadline": "Inscrições: 21/12/2026 a 28/12/2026",
-  "state": "MG",
-  "salary": "",
-  "vacancies": "",
-  "description": "COMISSÃO PERMANENTE DE LICITAÇÃO - EXTRATO DO EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026 PREFEITURA MUNICIPAL DE QUARTEL GERAL/MG EXTRATO DO EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026 O Município de Quartel Geral/MG torna pública a abertura do Processo Seletivo Simplificado nº 001/2026, destinado ao preenchimento de vagas e à formação de cadastro de reserva para contratação de profissionais por tempo determinado, visando ao atendimento de necessidade temporária de excepcional interesse público, nos termos do art. 37, inciso IX, da Constituição Federal, da Lei Municipal nº 1.292/2017 e do Decreto Municipal nº 094/2022. Período de inscrições: de 21/12/2026 até as 17h do dia 28/12/2026. Forma de i\n\nFonte: Diário Oficial dos Municípios Mineiros, 17/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.quartelgeral.mg.gov.br/processo-seletivo-simplificado-no-001-2026",
-  "linkKind": "edital",
-  "kind": "processo_seletivo",
-  "source": "diario_municipal",
-  "city": "Quartel Geral",
-  "published": "2026-12-17",
-  "registrationStarts": "2026-12-21",
-  "registrationEnds": "2026-12-28",
-  "gazetteUrl": "https://www.diariomunicipal.com.br/amm-mg/materia/EF8FCDD3",
-  "banca": null,
-  "roles": null,
-  "education": null,
-  "areas": null,
-  "collector": "sigpub:amm-mg",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios Mineiros"
- },
- {
   "id": "648deda7f5cb",
   "title": "Universidade Federal de Juiz de Fora - Processo Seletivo (Edital nº 71/2026)",
   "deadline": "Inscrições: veja o edital",
@@ -2394,32 +2704,6 @@
   "areas": [
    "educacao",
    "juridica"
-  ]
- },
- {
-  "id": "137549917ffa",
-  "title": "Instituto Federal de Educação, Ciência e Tecnologia Farroupilha - Processo Seletivo (Edital nº 182/2026)",
-  "deadline": "Inscrições: 21/12/2026 a 28/12/2026",
-  "state": "RS",
-  "salary": "",
-  "vacancies": "",
-  "description": "EDITAL Nº 182, DE 16 DE DEZEMBRO DE 2026 A DIRETORA GERAL DO INSTITUTO FEDERAL FARROUPILHA - CAMPUS FREDERICO WESTPHALEN, torna pública a abertura das inscrições para o Processo Seletivo Simplificado, regido por este edital e executado pela Comissão Organizadora dos Processos de Seleção de Professor Substituto do Campus Frederico Westphalen, designada pela Portaria Eletrônica Nº 245, de 30 de novembro de 2026. Faz saber, aos interessados, que estarão abertas as inscrições, no período de 21/12/2026 a 28/12/2026, para seleção e posterior contratação de professor substituto para atuar no ensino básico, técnico e tecnológico, para atender à necessidade temporária de excepcional interesse público. 1. DAS VAGAS Área Requisito para Ingresso Nº de Vagas Administração Graduação em Administração e Pós-Graduação Lato Sensu ou Stricto Sensu em Administração ou Áreas Afins 01 2. DAS INSCRIÇÕ\n\nFonte: Diário Oficial da União, Seção 3, 17/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "http://proseletivo.iffarroupilha.edu.br/professores-substitutos/",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "dou",
-  "city": null,
-  "published": "2026-12-17",
-  "registrationStarts": "2026-12-21",
-  "registrationEnds": "2026-12-28",
-  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=17/12/2026&jornal=530&pagina=59",
-  "banca": null,
-  "roles": null,
-  "education": [
-   "superior"
-  ],
-  "areas": [
-   "educacao"
   ]
  },
  {
@@ -4894,33 +5178,6 @@
   ]
  },
  {
-  "id": "250a1b8cdfad",
-  "title": "Prefeitura de Carmo da Mata - Processo Seletivo nº 002/2026",
-  "deadline": "Inscrições: 14/12/2026 a 28/12/2026",
-  "state": "MG",
-  "salary": "",
-  "vacancies": "",
-  "description": "PREFEITURA DE CARMO DA MATA - PROCESSO SELETIVO 002/2026 PREFEITURA DE CARMO DA MATA – PROCESSO SELETIVO Nº 002/2026 A Prefeitura Municipal de Carmo da Mata/MG torna pública a abertura do Processo Seletivo nº 002/2026, destinado à contratação temporária de profissionais para atender às necessidades da Secretaria Municipal de Educação. O certame contempla as funções de Monitor de Apoio (06 vagas), Professor de PII – Artes (01 vaga), Professor de PII – Educação Física (01 vaga), Professor Regente (02 vagas) e Supervisor Escolar (cadastro reserva). As inscrições deverão ser realizadas exclusivamente pela internet, por meio do site www.inepam.org.br , no período de 14 a 28 de dezembro de 2026 . A seleção será realizada por meio de prova objetiva, prevista para o dia 10 de janeiro de 2027 . Os interessados deverão consultar o edital completo, d\n\nFonte: Diário Oficial dos Municípios Mineiros, 07/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.inepam.org.br",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "diario_municipal",
-  "city": "Carmo da Mata",
-  "published": "2026-12-07",
-  "registrationStarts": "2026-12-14",
-  "registrationEnds": "2026-12-28",
-  "gazetteUrl": "https://www.diariomunicipal.com.br/amm-mg/materia/19E5598A",
-  "banca": null,
-  "roles": [
-   "Monitor de Apoio (06"
-  ],
-  "education": null,
-  "areas": null,
-  "collector": "sigpub:amm-mg",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios Mineiros"
- },
- {
   "id": "025b0f450283",
   "title": "Universidade Federal de São Paulo - Processo Seletivo (Edital nº 831/2026)",
   "deadline": "Inscrições: 09/12/2026 a 07/01/2027",
@@ -5977,33 +6234,6 @@
   ]
  },
  {
-  "id": "124b8a71e3c5",
-  "title": "Município de Piraquara - Concurso Público nº 126/2026 (retificação)",
-  "deadline": "Inscrições: 27/11/2026 a 28/12/2026",
-  "state": "PR",
-  "salary": "",
-  "vacancies": "",
-  "description": "SECRETARIA DE ADMINISTRAÇÃO - PROCESSO DE SELEÇÃO DE PESSOAL – PSP EDITAL DE CONCURSO PÚBLICO N° 126/2026 O MUNICÍPIO DE PIRAQUARA , ESTADO DO PARANÁ , torna público aos interessados a Primeira Retificação do Edital de Abertura do Concurso Público nº 126/2026. Art. 1º Fica retificado o Edital de Concurso Público nº 126/2026 conforme abaixo. Art. 2º Altera-se as datas do item 1. CRONOGRAMA DAS ATIVIDADES A SEREM DESENVOLVIDAS no Edital de Abertura. ONDE SE LÊ: 1. CRONOGRAMA DAS ATIVIDADES A SEREM DESENVOLVIDAS Subitem Evento Data 1.1 Publicação do Edital 1.2 Período de inscrição 1.3 Último dia para pagamento do valor da taxa de inscrição. 1.4 Período para solicitação de isenção da taxa de inscrição. 1.5 Edital de Deferimento das Isenções das Taxas de Inscrição. 1.6 Prazo para recurso contra o indeferimento da isenção da taxa de inscrição. 1.7 Resposta recurso\n\nFonte: Diário Oficial dos Municípios do Paraná, 02/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.diariomunicipal.com.br/amp/materia/8903CCF7",
-  "linkKind": "diario",
-  "kind": "concurso",
-  "source": "diario_municipal",
-  "city": "Piraquara",
-  "published": "2026-12-02",
-  "registrationStarts": "2026-11-27",
-  "registrationEnds": "2026-12-28",
-  "gazetteUrl": "https://www.diariomunicipal.com.br/amp/materia/8903CCF7",
-  "banca": null,
-  "roles": null,
-  "education": null,
-  "areas": [
-   "saude"
-  ],
-  "collector": "sigpub:amp",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios do Paraná"
- },
- {
   "id": "fa402fc25f4e",
   "title": "Universidade Federal do Oeste do Pará - Concurso Público (Edital nº 1/2026)",
   "deadline": "Inscrições: veja o edital",
@@ -6809,35 +7039,6 @@
   ]
  },
  {
-  "id": "243949a73d2a",
-  "title": "Fundação Fafipa - Concurso Público nº 001/2026",
-  "deadline": "Inscrições: 03/12/2026 a 28/12/2026",
-  "state": "PR",
-  "salary": "Faixa salarial: R$ 14.623,83 - R$ 20.845,24",
-  "vacancies": "",
-  "description": "dições estipuladas neste Edital, em conformidade com a Constituição Federal e com as demais normas infraconstitucionais atinentes à matéria, em especial, a Lei Municipal n.º 315/1977 – Dispõe sobre o regime jurídico dos funcionários públicos [...] , TORNA PÚBLICA a realização do Concurso Público n.º 001/2026 , sob o regime estatutário, visando o provimento de vagas do quadro de servidores efetivos da Administração Pública Municipal. 1. DAS DISPOSIÇÕES PRELIMINARES 1.1 O Concurso Público a que se refere o presente Edital será executado pela Fundação FAFIPA – Campus de Paranavaí, CNPJ: 05.566.804/0001-76, com sede administrativa na Av. Paraná, 794 A - Esquina com Rua Guaporé, 1° Andar – Centro, CEP: 87.705-190, Paranavaí – PR, endereço eletrônico www.fundacaofafipa.org.br e correio eletrônico candidato@fundacaofafipa.org.br. 1.2 A seleção visa o preenchimento de vagas, sob o regime estatutário, para suprir a necessidade de servid\n\nFonte: Diário Oficial dos Municípios do Paraná, 25/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.fundacaofafipa.org.br",
-  "linkKind": "banca",
-  "kind": "concurso",
-  "source": "diario_municipal",
-  "city": "Salto do Lontra",
-  "published": "2026-11-25",
-  "registrationStarts": "2026-12-03",
-  "registrationEnds": "2026-12-28",
-  "gazetteUrl": "https://www.diariomunicipal.com.br/amp/materia/D1DD6C68",
-  "banca": "Fundação Fafipa",
-  "roles": null,
-  "education": [
-   "superior"
-  ],
-  "areas": [
-   "saude"
-  ],
-  "collector": "sigpub:amp",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios do Paraná"
- },
- {
   "id": "0cfa370f7a78",
   "title": "Município de Macatuba - Processo Seletivo nº 01/2026 (retificação)",
   "deadline": "Inscrições: veja o edital",
@@ -7127,31 +7328,6 @@
   "roles": null,
   "education": null,
   "areas": null
- },
- {
-  "id": "8ee788e5202b",
-  "title": "Câmara Municipal de Ipubi - Concurso Público nº 001/2026 (retificação)",
-  "deadline": "Inscrições: 26/11/2026 a 28/12/2026",
-  "state": "PE",
-  "salary": "",
-  "vacancies": "",
-  "description": "GABINETE DO PREFEITO - EXTRATO DE EDITAL DE RETIFICAÇÃO DE CONCURSO PÚBLICO Nº 001/2026 A Câmara Municipal de Ipubi, Estado de Pernambuco, no uso de suas atribuições legais, torna público o Edital de Abertura das Inscrições nº 001/2026 , referente ao Concurso Público regido pelo Edital nº 001/2026, destinado ao provimento de cargos efetivos do seu quadro de pessoal. Inscrições no período de 26 de novembro a 28 de dezembro de 2026. O edital de abertura, na íntegra, encontra-se disponível no endereço eletrônico: www.idhtec.org.br Câmara Municipal de Ipubi, PE, 19 de novembro de 2026. Damázio Siqueira Silva Publicado por: Denis Fernando Silva de Magalhães Mudo\n\nFonte: Diário Oficial dos Municípios do Estado de Pernambuco, 23/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.idhtec.org.br",
-  "linkKind": "orgao",
-  "kind": "concurso",
-  "source": "diario_municipal",
-  "city": "Ipubi",
-  "published": "2026-11-23",
-  "registrationStarts": "2026-11-26",
-  "registrationEnds": "2026-12-28",
-  "gazetteUrl": "https://www.diariomunicipal.com.br/amupe/materia/A2E4220B",
-  "banca": null,
-  "roles": null,
-  "education": null,
-  "areas": null,
-  "collector": "sigpub:amupe",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios do Estado de Pernambuco"
  },
  {
   "id": "8b9250bfc3fc",
@@ -7627,116 +7803,6 @@
   "collector": "sigpub:famurs",
   "sphere": "municipal",
   "gazetteName": "Diário Oficial dos Municípios do Estado do Rio Grande do Sul"
- },
- {
-  "id": "a4e5fbde5a9c",
-  "title": "Município de Ourinhos - Concurso Público",
-  "deadline": "Inscrições: veja o edital",
-  "state": "SP",
-  "salary": "",
-  "vacancies": "",
-  "description": "SCRIÇÃO DAS ATRIBUIÇÕES (…) 1. CARGO DE AGENTE COMUNITÁRIO DE SAÚDE - ESF 2. Requisitos para provimento: • Instrução - Ensino Médio Completo. Residência na área de abrangência da Unidade de Saúde a que estiver vinculada à equipe, desde a data da publicação do Edital do Concurso Público. Conclusão, com aproveitamento, do curso de formação inicial, com carga horária mínima de quarenta horas. Parágrafo único. Na hipótese de inexistência de candidato inscrito que atenda ao requisito de escolaridade previsto neste item, poderá ser admitida a contratação de candidato com ensino fundamental, que deverá comprovar a conclusão do ensino médio no prazo máximo de 3 (três) anos. (...) 1. CARGO DE AGENTE DE COMBATE ÀS ENDEMIAS - ESF: 2. Requisitos para provimento: • Instrução - Ensino Médio Completo e conclusão, com aproveitamento, do curso de formação inicial, com carga horária mínima de quarenta horas. Parágrafo único. Na h\n\nFonte: Diário Oficial de Ourinhos/SP, 13/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://data.queridodiario.ok.org.br/3534708/2026-11-13/3312a4a2ab55308e7287c03066c13badf66a6d63.pdf",
-  "linkKind": "diario",
-  "kind": "concurso",
-  "source": "querido_diario",
-  "city": "Ourinhos",
-  "published": "2026-11-13",
-  "registrationStarts": null,
-  "registrationEnds": null,
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/3534708/2026-11-13/3312a4a2ab55308e7287c03066c13badf66a6d63.pdf",
-  "banca": null,
-  "roles": [
-   "Agente Comunitário de Saúde - ESF 2",
-   "Agente de Combate ÀS Endemias - Esf: 2"
-  ],
-  "education": [
-   "fundamental",
-   "medio"
-  ],
-  "areas": [
-   "saude"
-  ]
- },
- {
-  "id": "8bcf25bf46c3",
-  "title": "Município de Paulínia - Processo Seletivo",
-  "deadline": "Inscrições: veja o edital",
-  "state": "SP",
-  "salary": "",
-  "vacancies": "",
-  "description": "o e com os dados atualizados no Programa de Assistência Social – PAS, nos termos e prazos estabelecidos neste Edital. 3.2. Residir efetivamente no Município de Paulínia há, no mínimo, 10 (dez) anos ininterruptos, imediatamente anteriores à data de abertura das inscrições deste Processo Seletivo, mediante comprovação na forma estabelecida neste Edital. 3.2.1. Para fins deste Edital, considera-se residência o local em que o candidato efetivamente reside, de forma habitual e permanente, não sendo suficiente, isoladamente, a existência de endereço cadastral, fiscal, eleitoral, propriedade de imóvel ou outro vínculo meramente formal com o Município. 3.3. Não possuir diploma de curso de nível igual ou superior ao nível de ensino para o qual pretende concorrer ao benefício, observadas as disposições deste Edital. 3.3.1. Para fins do disposto no item 3.3, os cursos de Bacharelado, Licenciatura e Tecnólogo são considerados cursos de n\n\nFonte: Diário Oficial de Paulínia/SP, 13/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://data.queridodiario.ok.org.br/3536505/2026-11-13/7b93e406bdd8342057e3a701e039b186a2e4fc60.pdf",
-  "linkKind": "diario",
-  "kind": "processo_seletivo",
-  "source": "querido_diario",
-  "city": "Paulínia",
-  "published": "2026-11-13",
-  "registrationStarts": null,
-  "registrationEnds": null,
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/3536505/2026-11-13/7b93e406bdd8342057e3a701e039b186a2e4fc60.pdf",
-  "banca": null,
-  "roles": null,
-  "education": [
-   "tecnico",
-   "superior"
-  ],
-  "areas": null
- },
- {
-  "id": "1610e2d5eaf1",
-  "title": "Prefeitura Municipal de Santos - Concurso Público nº 164/2026 (retificação)",
-  "deadline": "Inscrições: veja o edital",
-  "state": "SP",
-  "salary": "Faixa salarial: R$ 3.747,00 - R$ 7.806,38",
-  "vacancies": "",
-  "description": "RETIFICAÇÃO DO EDITAL DE ABERTURA A PREFEITURA MUNICIPAL DE SANTOS, Estado de São Paulo, por intermédio da SEFIN e do Departamento de Gestão de Pessoas e Ambiente de Trabalho, nos termos da legislação vigente, e com fundamento no item 14.17, torna pública a RETIFICAÇÃO DO EDITAL DE ABERTURA do Concurso Público 74/2026-SEPLA-RH, nos seguintes termos: Alterar-se-á o cronograma disponível no Anexo III, para inserção das datas relativas à fase de Avaliação Psicológica para o cargo de Auditor Fiscal de Tributos Municipais O cronograma estimado para o presente Concurso Público observará o seguinte: Evento Data / Período Da Publicação e Inscrições Publicação do Edital 17/07/2026 Inscrições 22/07 a 20/08/2026 Último dia para emissão do boleto e/ou pagamento com cartão de crédito 20/08/2026 Vencimento do boleto 21/08/2026 Da Solicitação de Isenção Período de Pedido de Isenções 22/07 e 23/07/2026 Lista de Deferimento de Isenções 05/\n\nFonte: Diário Oficial de Santos/SP, 13/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://data.queridodiario.ok.org.br/3548500/2026-11-13/78365a97421e9f986838d96f2630c4b17b4d632d.pdf",
-  "linkKind": "diario",
-  "kind": "concurso",
-  "source": "querido_diario",
-  "city": "Santos",
-  "published": "2026-11-13",
-  "registrationStarts": null,
-  "registrationEnds": null,
-  "gazetteUrl": "https://data.queridodiario.ok.org.br/3548500/2026-11-13/78365a97421e9f986838d96f2630c4b17b4d632d.pdf",
-  "banca": null,
-  "roles": [
-   "Auditor Fiscal de Tributos Municipais o Cronograma Estimado"
-  ],
-  "education": null,
-  "areas": [
-   "administrativa"
-  ]
- },
- {
-  "id": "0e970691fcc4",
-  "title": "Prefeitura Municipal de Upanema - Processo Seletivo nº 001/2026",
-  "deadline": "Inscrições: veja o edital",
-  "state": "RN",
-  "salary": "",
-  "vacancies": "Vagas 92",
-  "description": "legais e considerando a necessidade temporária de excepcional interesse público, nos termos do inciso IX do art. 37 da Constituição Federal, da Lei Municipal nº 848, de 18 de fevereiro de 2025, e do Decreto Municipal nº 043, de 29 de julho de 2026, torna pública a realização de Processo Seletivo Simplificado para contratação temporária de profissionais e formação de Cadastro de Reserva para atuação na Rede Municipal de Ensino, conforme as condições estabelecidas neste Edital e seus anexos. Este Processo Seletivo Simplificado será organizado e executado sob a responsabilidade técnica e operacional do Instituto Euvaldo Lodi – Núcleo Regional do Rio Grande do Norte – IEL/RN. A supervisão, a fiscalização, a homologação e as contratações caberão à Prefeitura Municipal de Upanema/RN. DAS DISPOSIÇÕES PRELIMINARES 1.1. O Processo Seletivo Simplificado visa ao preenchimento de 92 (noventa e duas) vagas imediatas, distribuídas em 19 opç\n\nFonte: Diário Oficial dos Municípios do Estado do Rio Grande do Norte, 13/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.rn.iel.org.br/processos-seletivos/",
-  "linkKind": "edital",
-  "kind": "processo_seletivo",
-  "source": "diario_municipal",
-  "city": "Upanema",
-  "published": "2026-11-13",
-  "registrationStarts": null,
-  "registrationEnds": null,
-  "gazetteUrl": "https://www.diariomunicipal.com.br/femurn/materia/A034A545",
-  "banca": null,
-  "roles": null,
-  "education": [
-   "medio",
-   "tecnico",
-   "superior"
-  ],
-  "areas": null,
-  "collector": "sigpub:femurn",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios do Estado do Rio Grande do Norte"
  },
  {
   "id": "c7b3688d6e06",
