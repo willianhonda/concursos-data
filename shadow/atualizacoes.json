@@ -1,5 +1,47 @@
 [
  {
+  "id": "upd-7d4a7480e19d",
+  "examId": "a266eabedcac",
+  "type": "homologacao",
+  "title": "Concurso homologado",
+  "organization": "Município de Sobradinho",
+  "edital": "Processo Seletivo nº 167/2026",
+  "state": "RS",
+  "city": "Sobradinho",
+  "published": "2026-12-29",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/4320701/2026-12-29/807d83f1a9349cd148938b9ba533452303d70f7c.pdf",
+  "excerpt": "icas Municipais da Rede Municipal de Ensino de Sobradinho/RS, conforme estabelece o Edital nº 181/2026: Edital 209.2026 - Relação Definitiva dos Inscritos.pdf Edital 210/2026, de 29/10/2026 EDITAL Nº 210/2026 DE PUBLICAÇÃO DA HOMOLOGAÇÃO FINAL DO PROCESSO SELETIVO SIMPLIFICADO – EDITAL Nº 167/2026, SELEÇÃO PÚBLICA Nº 23/2026 DE CONTRATAÇÃO POR https://sobradinho.atende.net/atende.php?rot=25021&aca=114&processo=processaDadosSemTela&chave=%7B%22Ic6TogUs7Fqn57DlNGsNitiknKKhVxeeeObAKtajuRSOmOLHlJmOp",
+  "source": "querido_diario"
+ },
+ {
+  "id": "upd-398e1e7e7d8f",
+  "examId": "f76eb2e71292",
+  "type": "resultado",
+  "title": "Resultado publicado",
+  "organization": "Município de Cachoeira do Sul",
+  "edital": "Concurso Público nº 01/2026",
+  "state": "RS",
+  "city": "Cachoeira do Sul",
+  "published": "2026-12-29",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/4303004/2026-12-29/b1ebb88bead7b8a3fc54d91868f462c1d68a94b7.pdf",
+  "excerpt": "de Abreu, 347, Bela Vista, Porto Alegre/RS www.objetivas.com.br Seriedade e ética: nós acreditamos nesses valores. ANOS DE EXPERIÊNCIA E CREDIBILIDADE Pág. 1 de 1 Edital nº 11/2026 – Dispõe sobre a classificação e homologação final O representante legal do Poder Executivo de Cachoeira do Sul/RS, no exercício das atribuições que lhe são conferidas pela legislação vigente e no âmbito do Concurso Público nº 01/2026, faz saber o que segue: 1. Da classificação e da homologação final: depois de proces",
+  "source": "querido_diario"
+ },
+ {
+  "id": "upd-8836393cd15e",
+  "examId": "ed93abc3b2e7",
+  "type": "gabarito",
+  "title": "Gabarito publicado",
+  "organization": "Prefeitura Municipal de Sebastianópolis do Sul",
+  "edital": "Processo Seletivo nº 003/2026",
+  "state": "SP",
+  "city": "Sebastianópolis do Sul",
+  "published": "2026-12-28",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3551306/2026-12-28/be7d7e94e725c129afc0308f34201fb13259af3d.pdf",
+  "excerpt": ".................................................................................................. 1 PROCESSO SELETIVO Nº 003/2026 – PREFEITURA MUNICIPAL DE SEBASTIANÓPOLIS DO SUL (SP) EDITAL DE DIVULGAÇÃO DE GABARITOS E PRAZO DE RECURSO JOSÉ ANTÔNIO ABREU DO VALLE, Prefeito do município de Sebastianópolis do Sul, Estado de São Paulo, no uso das suas atribuições que lhe são conferidas por lei, TORNA PÚBLICO o presente Edital para divulgar o que segue: 1. O Gabarito da Prova Objetiva, que foi rea",
+  "source": "querido_diario"
+ },
+ {
   "id": "upd-6169155da0ba",
   "examId": "1604cddeeb4f",
   "type": "resultado",
