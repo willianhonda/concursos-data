@@ -1,5 +1,19 @@
 [
  {
+  "id": "upd-cce445e1b47e",
+  "examId": "1fe474ba112b",
+  "type": "homologacao",
+  "title": "Concurso homologado",
+  "organization": "Instituto Federal de Educação, Ciência e Tecnologia de Goiás",
+  "edital": "Processo Seletivo (Edital nº 11/2026)",
+  "state": "GO",
+  "city": null,
+  "published": "2026-12-31",
+  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=31/12/2026&jornal=530&pagina=46",
+  "excerpt": "EDITAL Nº 12, DE 30 DE DEZEMBRO DE 2026 EDITAL Nº 12, DE 30 DE DEZEMBRO DE 2026 HOMOLOGAÇÃO DO RESULTADO FINAL - EDITAL Nº 11/2026 A Direção-Geral do Câmpus Senador Canedo do Instituto Federal de Educação, Ciência e Tecnologia de Goiás, no uso de suas atribuições legais e regimentais, conferidas pela Portaria 5331/2025, torna público e homologa o RESULTADO FINAL do Processo Seletivo Simplificado regido pelo Edital nº 11/2026, de 25 de novembro de 2026, conforme a seguir: Área/Disciplina: Engenha",
+  "source": "dou"
+ },
+ {
   "id": "upd-cedda69d3a28",
   "examId": "c40ba73387fb",
   "type": "resultado",
@@ -54,6 +68,34 @@
   "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=30/12/2026&jornal=530&pagina=2",
   "excerpt": "EDITAL Nº 23/2026 EDITAL Nº 23/2026 RESULTADO FINAL DA DISTRIBUIÇÃO DOS SERVIDORES PÚBLICOS FEDERAIS ORIUNDOS DO CONCURSO PÚBLICO NACIONAL UNIFICADO PARA AS VAGAS REGIONALIZADAS O SECRETÁRIO-EXECUTIVO DO MINISTÉRIO DA AGRICULTURA E PECUÁRIA, no uso da competência que lhe foi subdelegada pela Portaria MAPA nº 548, de 16 de janeiro de 2023, e tendo em vista o disposto no art. 9º, caput, inciso I, e no art. 10 da Lei nº 8.112, de 11 de dezembro de 1990, na Portaria MGI Nº 3.114, de 25 de abril de 2",
   "source": "dou"
+ },
+ {
+  "id": "upd-5de6491a390a",
+  "examId": "c9d7403bba5c",
+  "type": "homologacao",
+  "title": "Concurso homologado",
+  "organization": "Município de Sobradinho",
+  "edital": "Processo Seletivo nº 172/2026",
+  "state": "RS",
+  "city": "Sobradinho",
+  "published": "2026-12-30",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/4320701/2026-12-30/b0595cf89783d6ce9b55fdc282032f706f5138d3.pdf",
+  "excerpt": "026. Luiz Affonso Trevisan, Prefeito Municipal. Registre-se e publique-se em 30/12/2026. Diego Batista da Silva, Secretário de Administração e Finanças. Edital Edital 212/2026, de 30/12/2026 EDITAL Nº 212/2026 DE PUBLICAÇÃO DA HOMOLOGAÇÃO FINAL DO PROCESSO SELETIVO SIMPLIFICADO – EDITAL Nº 172/2026, SELEÇÃO PÚBLICA Nº 25/2026 PARA CONTRATAÇÃO POR PRAZO DETERMINADO DE PROFESSOR DE EDUCAÇÃO ESPECIAL. O Prefeito Municipal de Sobradinho, Estado do Rio Grande do Sul, no uso de suas atribuições legais",
+  "source": "querido_diario"
+ },
+ {
+  "id": "upd-57a8e7cb83d4",
+  "examId": "88d29ce44500",
+  "type": "homologacao",
+  "title": "Concurso homologado",
+  "organization": "Prefeitura Municipal de União Paulista",
+  "edital": "Concurso Público nº 01/2026",
+  "state": "SP",
+  "city": "União Paulista",
+  "published": "2026-12-30",
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/3555703/2026-12-30/055b2f7a0e662c74ac0fa3dea53848e71df3dfee.pdf",
+  "excerpt": ".......................................................... DIVERSOS 1 ................................................................................................................................................. EDITAL DE HOMOLOGAÇÃO DOS INSCRITOS A PREFEITURA MUNICIPAL DE UNIÃO PAULISTA, na forma prevista no artigo 37, II, da Constituição Federal, torna pública a HOMOLOGAÇÃO DOS INSCRITOS, nos termos do Edital de Abertura das Inscrições do Concurso Público nº 01/2026, da Prefeitura Municipa",
+  "source": "querido_diario"
  },
  {
   "id": "upd-51db57b042ba",
