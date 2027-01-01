@@ -169,6 +169,19 @@
   "published": "2026-12-29"
  },
  {
+  "id": "f347a4848490",
+  "source": "querido_diario",
+  "territoryId": "2312908",
+  "city": "Sobral",
+  "state": "CE",
+  "organization": "Município de Sobral",
+  "orgType": "prefeitura",
+  "kind": "processo_seletivo",
+  "number": "6/2026",
+  "title": "Município de Sobral - Processo Seletivo nº 06/2026",
+  "published": "2026-12-29"
+ },
+ {
   "id": "e71c3cabbbd1",
   "source": "querido_diario",
   "territoryId": "3303302",
