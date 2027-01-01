@@ -1,5 +1,25 @@
 [
  {
+  "id": "9b2a809b6fdf",
+  "title": "Prefeitura de Ouro Branco - Processo Seletivo nº 01/2026",
+  "deadline": "Inscrições: 23/12/2026 a 02/01/2027",
+  "state": "MG",
+  "salary": "",
+  "vacancies": "Vagas 72",
+  "description": "Prefeitura de Ouro Branco: processo seletivo nº 01/2026 com inscrições abertas, organizado por IBGP. Cargos, requisitos e valores no edital.\n\nFonte: IBGP Concursos, 01/01/2027. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "https://www.ibgpconcursos.com.br/",
+  "linkKind": "banca",
+  "kind": "processo_seletivo",
+  "source": "banca",
+  "city": "Ouro Branco",
+  "published": "2027-01-01",
+  "registrationStarts": "2026-12-23",
+  "registrationEnds": "2027-01-02",
+  "banca": "IBGP",
+  "sphere": "municipal",
+  "collector": "ibgp"
+ },
+ {
   "id": "f4ac328b8c20",
   "title": "Município de Cariús - Processo Seletivo nº 005/2026",
   "deadline": "Inscrições: 05/01/2027 a 07/01/2027",
@@ -563,6 +583,33 @@
   ],
   "areas": [
    "educacao"
+  ]
+ },
+ {
+  "id": "f347a4848490",
+  "title": "Município de Sobral - Processo Seletivo nº 06/2026",
+  "deadline": "Inscrições: veja o edital",
+  "state": "CE",
+  "salary": "",
+  "vacancies": "Vagas 20",
+  "description": "IVO SIMPLIFICADO REGIDO PELO EDITAL Nº 06/2026 - SEDISTRI, NO ÂMBITO DO PROJETO “QUALIFICA DISTRITOS”. O SECRETÁRIO DO DESENVOLVIMENTO DISTRITAL, no uso da suas atribuições legais, e CONSIDERANDO, o disposto no Edital nº 06/2026 - SEDISTRI, que torna pública a realização do Processo Seletivo Simplificado destinado ao preenchimento de vagas e formação de cadastro de reserva para o curso de Informática básica. CONSIDERANDO a necessidade de designar servidores para compor a Comissão Organizadora responsável pelo acompanhamento da execução do referido Processo Seletivo Simplificado; RESOLVE: Art. 1º Ficam designados os membros que irão compor a Comissão Organizadora do Processo Seletivo Simplificado regido pelo Edital nº 06/2026 - SEDISTRI, composta pelos seguintes servidores: - DAVI SOUSA VASCONCELOS - Matrícula nº 50.569 - - VITORIA DE SOUSA FARIAS - Matrícula nº 49.362 - - LAENA ADEODATO BASTOS - Matrícula nº 50.843. Ar\n\nFonte: Diário Oficial de Sobral/CE, 29/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
+  "url": "http://selecao.sobral.ce.gov.br",
+  "linkKind": "orgao",
+  "kind": "processo_seletivo",
+  "source": "querido_diario",
+  "city": "Sobral",
+  "published": "2026-12-29",
+  "registrationStarts": null,
+  "registrationEnds": null,
+  "gazetteUrl": "https://data.queridodiario.ok.org.br/2312908/2026-12-29/f0181614eba6160b091ced478929d5e27504f3e4.pdf",
+  "banca": "SENAC",
+  "roles": null,
+  "education": [
+   "fundamental"
+  ],
+  "areas": [
+   "ti",
+   "assistencia_social"
   ]
  },
  {
@@ -1518,46 +1565,6 @@
   "areas": [
    "educacao"
   ]
- },
- {
-  "id": "c58afa461041",
-  "title": "Município de Campo Bom - Processo Seletivo",
-  "deadline": "Inscrições: 24/12/2026 a 31/12/2026",
-  "state": "RS",
-  "salary": "",
-  "vacancies": "",
-  "description": "rovado na lista reservada; 4.4. O candidato, ao preencher o requerimento de inscrição, declara estar ciente das exigências e normas estabelecidas neste edital, e estar de acordo com elas; DO CRONOGRAMA DO PROCESSO SELETIVO PROCEDIMENTOS DATAS Publicação do Edital do Processo Seletivo 23/12/2026 Período de inscrições 24/12/2026 até 31/12/2026 (horários descritos no item 4.1 e 4.1.1 deste Edital) Lista preliminar de inscritos 22/01/2027 Período de recursos 25/01/2027 a 26/01/2027 Divulgação do resultado final 03/02/2027 Início da convocação dos candidatos aprovados 04/02/2027 6. DOS RECURSOS 6.1. Os pedidos de recurso devem ser encaminhados ao endereço eletrônico processoseletivo@smec.campobom.rs.gov.br, contendo os dados completos de identificação do candidato, quais sejam: nome completo, números do CPF e do RG e cargo pretendido. 6.2 . Nessa fase, não será permitido informar ou incluir documentos diferente\n\nFonte: Diário Oficial dos Municípios do Estado do Rio Grande do Sul, 23/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.campobom.rs.gov.br",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "diario_municipal",
-  "city": "Campo Bom",
-  "published": "2026-12-23",
-  "registrationStarts": "2026-12-24",
-  "registrationEnds": "2026-12-31",
-  "gazetteUrl": "https://www.diariomunicipal.com.br/famurs/materia/B39E6E8F",
-  "banca": null,
-  "roles": [
-   "Auxiliar Administrativo Escolar e Auxiliar de Ensino",
-   "Auxiliar Administrativo Escolar",
-   "Auxiliar Administrativo Escolar Dar-se-á",
-   "Auxiliar de Ensino",
-   "Auxiliar de Ensino Dar-se-á",
-   "Professor",
-   "Serviços de Cozinha e Serviços de Limpeza"
-  ],
-  "education": [
-   "fundamental",
-   "medio",
-   "superior"
-  ],
-  "areas": [
-   "educacao",
-   "administrativa"
-  ],
-  "collector": "sigpub:famurs",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios do Estado do Rio Grande do Sul"
  },
  {
   "id": "c2e775555671",
@@ -4393,32 +4400,6 @@
   "areas": null
  },
  {
-  "id": "d8e5feed6416",
-  "title": "Instituto Federal de Educação, Ciência e Tecnologia Catarinense - Processo Seletivo (Edital nº 104/2026)",
-  "deadline": "Inscrições: 14/12/2026 a 31/12/2026",
-  "state": "SC",
-  "salary": "",
-  "vacancies": "Vagas 20",
-  "description": "EDITAL Nº 104/CAMDP/IFC, DE 9 DE DEZEMBRO DE 2026 PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO DE PROFESSOR SUBSTITUTO POR TEMPO DETERMINADO EXTRATO DE EDITAL N° 104/CAMDP/IFC/2026, de 09/12/2026 O Pró-Reitor substituto de Desenvolvimento, Inclusão, Diversidade e Assistência à Pessoa do Instituto Federal de Educação, Ciência e Tecnologia Catarinense - IFC, no uso de suas atribuições legais, da competência que foi subdelegada pela Portaria nº 334/2024 e nos termos da Lei n° 8.745 de 09/12/1993 e da Resolução nº 048-CONSUPER/2014, torna pública a abertura de inscrições com vista ao Processo Seletivo Simplificado para contratação de Professor Substituto, por tempo determinado, para atender as demandas do Instituto Federal Catarinense - Campus Araquari Período de Inscrição: 14/12/2026 a 31/12/2026. Caso não haja candidatos inscritos no período acima especificado, o prazo de inscrição\n\nFonte: Diário Oficial da União, Seção 3, 11/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://editais.ifc.edu.br",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "dou",
-  "city": null,
-  "published": "2026-12-11",
-  "registrationStarts": "2026-12-14",
-  "registrationEnds": "2026-12-31",
-  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=530&pagina=66",
-  "banca": null,
-  "roles": null,
-  "education": [
-   "superior"
-  ],
-  "areas": [
-   "educacao"
-  ]
- },
- {
   "id": "d73b3259ff12",
   "title": "Prefeitura Municipal de Birigui-sp - Concurso Público nº 220/2026 (retificação)",
   "deadline": "Inscrições: veja o edital",
@@ -5394,32 +5375,6 @@
   ]
  },
  {
-  "id": "176b9826e768",
-  "title": "Instituto Federal de Educação, Ciência e Tecnologia Catarinense - Processo Seletivo (Edital nº 102/2026)",
-  "deadline": "Inscrições: 14/12/2026 a 31/12/2026",
-  "state": "SC",
-  "salary": "",
-  "vacancies": "Vagas 71",
-  "description": "EDITAL Nº 102/CAMDP/IFC/2026, DE 7 DE DEZEMBRO DE 2026 PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO DE PROFESSOR SUBSTITUTO POR TEMPO DETERMINADO EXTRATO DE EDITAL N° 102/CAMDP/IFC/2026, de 07/12/2026 O Pró-Reitor substituto de Desenvolvimento, Inclusão, Diversidade e Assistência à Pessoa do Instituto Federal de Educação, Ciência e Tecnologia Catarinense - IFC, no uso de suas atribuições legais, da competência que foi subdelegada pela Portaria nº 334/2024 e nos termos da Lei n° 8.745 de 09/12/1993 e da Resolução nº 048-CONSUPER/2014, torna pública a abertura de inscrições com vista ao Processo Seletivo Simplificado para contratação de Professor Substituto, por tempo determinado, para atender as demandas do Instituto Federal Catarinense - Campus Concórdia Período de Inscrição: 14/12/2026 a 31/12/2026. Caso não haja candidatos inscritos no período acima especificado, o prazo de insc\n\nFonte: Diário Oficial da União, Seção 3, 08/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://editais.ifc.edu.br",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "dou",
-  "city": null,
-  "published": "2026-12-08",
-  "registrationStarts": "2026-12-14",
-  "registrationEnds": "2026-12-31",
-  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=530&pagina=38",
-  "banca": null,
-  "roles": null,
-  "education": [
-   "superior"
-  ],
-  "areas": [
-   "educacao"
-  ]
- },
- {
   "id": "138c0b6b900a",
   "title": "Prefeitura Municipal de Araçariguama - Processo Seletivo (retificação)",
   "deadline": "Inscrições: 08/12/2026 a 08/01/2027",
@@ -5887,33 +5842,6 @@
    "superior"
   ],
   "areas": [
-   "educacao"
-  ]
- },
- {
-  "id": "b1f4f46601e7",
-  "title": "Instituto Federal de Educação, Ciência e Tecnologia Catarinense - Processo Seletivo (Edital nº 99/2026)",
-  "deadline": "Inscrições: 14/12/2026 a 31/12/2026",
-  "state": "SC",
-  "salary": "",
-  "vacancies": "",
-  "description": "EDITAL Nº 99/CAMDP/IFC, DE 2 DE DEZEMBRO DE 2026 PROCESSO SELETIVO SIMPLIFICADO PARA CONTRATAÇÃO DE PROFESSOR SUBSTITUTO POR TEMPO DETERMINADO EXTRATO DE EDITAL N° 99/CAMDP/IFC/2026, de 02/12/2026 O Pró-Reitor substituto de Desenvolvimento, Inclusão, Diversidade e Assistência à Pessoa do Instituto Federal de Educação, Ciência e Tecnologia Catarinense - IFC, no uso de suas atribuições legais, da competência que foi subdelegada pela Portaria nº 334/2024 e nos termos da Lei n° 8.745 de 09/12/1993 e da Resolução nº 048-CONSUPER/2014, torna pública a abertura de inscrições com vista ao Processo Seletivo Simplificado para contratação de Professor Substituto, por tempo determinado, para atender as demandas do Instituto Federal Catarinense - Campus Araquari Período de Inscrição: 14/12/2026 a 31/12/2026. Caso não haja candidatos inscritos no período acima especificado, o prazo de inscrição po\n\nFonte: Diário Oficial da União, Seção 3, 04/12/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://editais.ifc.edu.br",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "dou",
-  "city": null,
-  "published": "2026-12-04",
-  "registrationStarts": "2026-12-14",
-  "registrationEnds": "2026-12-31",
-  "gazetteUrl": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=04/12/2026&jornal=530&pagina=50",
-  "banca": null,
-  "roles": null,
-  "education": [
-   "superior"
-  ],
-  "areas": [
-   "saude",
    "educacao"
   ]
  },
@@ -8162,35 +8090,6 @@
   "collector": "sigpub:amm-mg",
   "sphere": "municipal",
   "gazetteName": "Diário Oficial dos Municípios Mineiros"
- },
- {
-  "id": "d413d5ec77a0",
-  "title": "Município de Crissiumal - Processo Seletivo nº 435/2026",
-  "deadline": "Inscrições: veja o edital",
-  "state": "RS",
-  "salary": "Salário: R$ 2.866,30",
-  "vacancies": "Vagas 1",
-  "description": "o Rio Grande do Sul, no uso de suas atribuições legais que lhe são conferidas pela Lei Orgânica Municipal, e considerando o disposto no artigo 37, inciso IX, da Constituição Federal, nas Leis Municipais nº 1.181/1993, nº 2.473/2.010 e nº 5.332/2026, torna público e estabelece normas para a realização do Processo Seletivo Simplificado destinado à seleção e contratação emergencial de 01 (um) servidor, por tempo determinado, para exercer a função/cargo de TÉCNICO DE REFERÊNCIA DO SERVIÇO DE PROTEÇÃO SOCIAL BÁSICA NO DOMICÍLIO PARA GESTANTES E CRIANÇAS DE 0 A 6 ANOS (SPSBD-GC) DE 20 (VINTE) HORAS , para atender à necessidade temporária de excepcional interesse público no âmbito da Secretaria Municipal de Assistência e Desenvolvimento Social, mediante as condições estabelecidas neste Edital. 1. DISPOSIÇÕES PRELIMINARES 1.1. O Processo Seletivo Simplificado será regido por este Edital, por seus anexos e eventuais retificações, sendo sua execução de responsabil\n\nFonte: Diário Oficial dos Municípios do Estado do Rio Grande do Sul, 16/11/2026. Informações extraídas automaticamente; confira sempre o edital oficial.",
-  "url": "https://www.crissiumal.rs.gov.br/",
-  "linkKind": "orgao",
-  "kind": "processo_seletivo",
-  "source": "diario_municipal",
-  "city": "Crissiumal",
-  "published": "2026-11-16",
-  "registrationStarts": null,
-  "registrationEnds": null,
-  "gazetteUrl": "https://www.diariomunicipal.com.br/famurs/materia/6DA8084D",
-  "banca": null,
-  "roles": null,
-  "education": [
-   "superior"
-  ],
-  "areas": [
-   "saude"
-  ],
-  "collector": "sigpub:famurs",
-  "sphere": "municipal",
-  "gazetteName": "Diário Oficial dos Municípios do Estado do Rio Grande do Sul"
  },
  {
   "id": "c7b3688d6e06",
